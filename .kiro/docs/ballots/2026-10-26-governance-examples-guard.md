@@ -84,7 +84,7 @@ Lina's text, byte-exact, from [LINA R1] items 1, 2 and 4 (L-1, L-2, L-3, the F-2
   - **Ada's 56**: `.kiro/issues/2026-10-25-token-docs-unvetted-name-hits.md`, whose vetted list is appended in `7442591a4` (her R-6).
   - **Lina's**: CDG L576, L956 and L1108 go to the CDG record, after her append (her R-f). Blend L88, Layering L76, and Token-Resolution-Patterns L204 and L247 go to Ada's record.
   - **Mine**: TDS L1556, L1583, L1620, L1659, L1884 and L1902, homed in a rule-10 record I file before the build PR.
-- **A baseline header (Stacy S-8)**: `adopted: <sha> <date>; entries: <N> (token-name <a>, declared-path <b>, shape <c>, import <d>)`. The test asserts that the entry count is at most the adopted count.
+- **A baseline header (Stacy S-8)**: `adopted: <sha> <date>; attribute half adopted: <sha> <date>; entries: <N> (token-name <a>, declared-path <b>, shape <c>, import <d>, tag <e>, attribute <f>, value <g>, css-self-reference <h>)`. The test asserts that the entry count is at most the adopted count. *(amended 2026-11-28 by ballot 2026-11-08-governance-examples-guard-attribute-predicate item 2, EXECUTION: that ballot gave both after-texts and its site 1a did not list § 8.6; prior text at e91332d94)*
 - **What is mechanical**: a new hit not on the list fails, and an entry that no longer fails is stale and fails. So the fixing PR removes its own entry.
 - **What is not**: growth of the list. A PR that adds an entry and raises the baseline turns its own hit green. **Growth is detectable, not preventable** (Stacy S-8; F-4, Peter: detect), and the text says so rather than "the list only shrinks".
 - **"Adopted", for the RELEASE pass (Stacy S-9)**: the register row reads `armed` at the build PR's merge M, **and** `pending.json` at M carries the baseline header. At each RELEASE phase 1 the pass reads:
@@ -131,9 +131,11 @@ Lina's text, byte-exact, from [LINA R1] items 1, 2 and 4 (L-1, L-2, L-3, the F-2
 
   **Why deferred**: each is a `canonical/agents/**` edit, LAW, Peter-merged, with a regeneration and a re-sign. Peter ratified this measure as presented, and none of these three was in it. Until they land, the baseline header makes growth visible in the diff, and Stacy has said she will read the report as a courtesy line.
 
-### 2.7 Attribute and value half (Lina's predicate, version 1)
+### 2.7 Attribute and value half (Lina's predicate, version 2)
 
-The attribute and value half reads a web example's tags, attributes, enumerated values and css custom-property declarations, by Lina's predicate version 1 (§ 8.11). *(added 2026-11-09 by ballot 2026-11-08-governance-examples-guard-attribute-predicate item 1.)*
+*(amended 2026-11-28 by ballot 2026-11-27-governance-examples-guard-a5-token-boundary-erratum item 1; prior text at e91332d94)*
+
+The attribute and value half reads a web example's tags, attributes, enumerated values and css custom-property declarations, by Lina's predicate version 2 (§ 8.11). *(added 2026-11-09 by ballot 2026-11-08-governance-examples-guard-attribute-predicate item 1.)*
 
 ## 3. Recommendation, counter-argument (fold-back applied), residual
 
@@ -649,12 +651,14 @@ A marker on the line directly before a fence covers that one fence. A marker pla
 
 ### 8.6 The report line and the pending-list header
 
+*(amended 2026-11-28 by ballot 2026-11-08-governance-examples-guard-attribute-predicate item 2, EXECUTION: that ballot gave both after-texts and its site 1a did not list § 8.6; prior text at e91332d94)*
+
 ````
-<N> candidates; <R> resolve (<k> key, <c> channel, <n> namespace, <d> dtcg-path, <g> glob); <f> file names; <dp> declared paths (<dpr> resolve); <s> token-file shapes (<sr> pass); <i> import lines (<ir> type-check); <M> opted out (<gn> generic, <cn> consumer; <K> would fail if read); <P> pending
+<N> candidates; <R> resolve (<k> key, <c> channel, <n> namespace, <d> dtcg-path, <g> glob); <f> file names; <dp> declared paths (<dpr> resolve); <s> token-file shapes (<sr> pass); <i> import lines (<ir> type-check); <t> tags (<tr> registered); <a> attributes (<ar> pass); <v> enumerated values (<vr> pass); <cs> css self-references; not read: <nr> of <tt>; <M> opted out (<gn> generic, <cn> consumer; <K> would fail if read); <P> pending
 ````
 
 ````
-adopted: <sha> <date>; entries: <N> (token-name <a>, declared-path <b>, shape <c>, import <d>)
+adopted: <sha> <date>; attribute half adopted: <sha> <date>; entries: <N> (token-name <a>, declared-path <b>, shape <c>, import <d>, tag <e>, attribute <f>, value <g>, css-self-reference <h>)
 ````
 
 ### 8.7 `.github/in-lane-guards.json`, the added entry (P1b additive)
@@ -708,9 +712,10 @@ The fence opening `# product/tokens/layout.yaml` (L699 at `a19481725`) is preced
 # product/tokens/layout.yaml
 ````
 
-### 8.11 The attribute and value predicate, version 1 (Lina's text, byte-exact; module header)
+### 8.11 The attribute and value predicate, version 2 (Lina's text, byte-exact; scripts/governance-examples/attribute-predicate.md)
 
 *(added 2026-11-09 by ballot 2026-11-08-governance-examples-guard-attribute-predicate item 1.)*
+*(amended 2026-11-28 by ballot 2026-11-27-governance-examples-guard-a5-token-boundary-erratum item 1; prior text at e91332d94)*
 
 ````
 - **A-1: scope.** Fenced blocks tagged `html`, or not tagged, and the JSX of blocks tagged `tsx` or `jsx`. Only elements whose tag name contains a hyphen are read. Inline code spans are out of scope in this version.
@@ -721,9 +726,9 @@ The fence opening `# product/tokens/layout.yaml` (L699 at `a19481725`) is preced
   (c) a global HTML attribute: `id`, `class`, `style`, `slot`, `part`, `hidden`, `title`, `lang`, `dir`, `tabindex`, `role`, `inert`, any `aria-*`, any `data-*`, or any `on[a-z]+` event-handler content attribute.
   An attribute that matches none fails. The check compares the hyphenated attribute names, never the schema's camelCase prop names: `borderRadius` is Container-Base's prop, and as an attribute it fails, because the element observes `border-radius`.
 - **A-4: enumerated values.** For an attribute that passes A-3 (a) or (b), find the element's schema prop: the prop whose name equals the attribute with hyphens removed, compared case-insensitively (`test-id` → `testID`). If that prop's `type` is a union of quoted string literals (`"'primary' | 'secondary' | 'tertiary'"`) or the prop carries `validation.enum`, the attribute's value must be one of them (`variant="danger"` fails). Boolean props, values containing `${` or `{{`, and attributes with no schema prop are not value-checked.
-- **A-5: CSS self-reference.** In fenced blocks tagged `css`, a declaration whose property is a custom property (`--name`) fails when its value contains `var(--name` for the same name: the declaration redeclares a token as itself (RL-31 (i)).
+- **A-5: CSS self-reference.** In fenced blocks tagged `css`, a declaration whose property is a custom property (`--name`) fails when its value contains `var(--name` for the same name and the character after it does not continue a custom-property name (it is not `A`–`Z`, `a`–`z`, `0`–`9`, `-` or `_`; the end of the value also ends the name): the declaration redeclares a token as itself (RL-31 (i)). `--a: var(--a)` and `--a: var(--a, 1px)` fail; `--a: var(--a-offset)` passes, because it names a longer property.
 - **A-6: the check reads syntax and does not render or run anything.** HTML is read by a tolerant tokenizer, with no DOM. The element sources are read by `ts.createSourceFile`, with no program and no `dist/`. An `observedAttributes` that is not an array literal (a spread, a computed list) is reported as **not read** for that element, counted in the report line, never as a pass. **A twin-agreement test** pins the syntax read to the running elements: for every registered tag whose `observedAttributes` is an array literal, the syntactic list equals the built class's runtime `observedAttributes` (jsdom, after `define`), and the test fails on any difference. For a not-read element, A-3 runs with (a) empty. The report line prints the count, e.g. `not read: 10 of 34`.
 - **A-7: markers and keys.** `<!-- example: generic -->` skips the block entirely. Key: doc, half (`tag`, `attribute`, `value` or `css-self-reference`), the failing string, and its occurrence index in the doc. The line number is informational only. Hits found at adoption go on the pending list, each homed in a record, as § 2.4 does for the existing halves.
 ````
 
-**Limits, stated**: A-3 cannot see an attribute the element reads some other way (a `dataset` read, a generic `attributeChangedCallback` loop), so such a valid attribute fails. That is the safe direction, and it is cleared by a marker or by naming the attribute in `observedAttributes`. A-4 reads values only through the schema, so an element that validates a value the schema does not list is not checked. *Signed: Lina, 2026-11-01.*
+**Limits, stated**: A-3 cannot see an attribute the element reads some other way (a `dataset` read, a generic `attributeChangedCallback` loop), so such a valid attribute fails. That is the safe direction, and it is cleared by a marker or by naming the attribute in `observedAttributes`. A-4 reads values only through the schema, so an element that validates a value the schema does not list is not checked. *Signed: Lina, 2026-11-01.* A-5 reads `var(` followed directly by the name, so `var( --a )`, which CSS allows, is not read; there is none in scope at `3a3bd072b`. *Signed: Lina, 2026-11-28.*

@@ -128,6 +128,8 @@ B (b) and (c) are 131's first unit (§ 9). A map row beyond them is admitted onl
 
 Where the values live is the values ballot's question (R1 ask (c)).
 
+*(Pointer, 2026-11-28, Thurgood, 131's formalizer; record-only, no ruling changed. The values ballot now exists, drafted outside 131 at Peter's "File the record; (b) draft it now." (2026-11-28T13:03:42Z): `.kiro/docs/ballots/2026-11-28-values-and-humorphism.md`, DRAFT, PR #896. Its obligation is `.kiro/issues/2026-11-28-values-ballot-owed.md`. The park line in § 13 is unchanged: R1 ask (c) never gated the ballot on 131's phases.)*
+
 **Two additions, kept after R1:**
 1. **Proportionality**: the effort to satisfy the values scales with irreversibility and blast radius; the values always apply (`[PETER R0]` 9).
 2. **One question per value** (`[SPARKY R1]` 2). A value is never cited as evidence, only its answer (`[STACY R1]` 18). Written answers are owed only where proportionality calls for them, or this becomes row 5 again. *Thorough*: is each named dependency verified? *Sustainable*: does this need another mechanism to work? *Holistic*: who is in the blast radius (consumers, the designer, Peter's time, future agents' context)? *Thoughtful*: what is the success check, and when is it re-run after shipping? **The rehearsal is that re-run's home** for consumer-facing changes.
@@ -207,6 +209,8 @@ Peter, 2026-10-24. **After the values ballot ratifies**, each seat reviews, thro
 - Each seam is reviewed from both sides, and the views are paired.
 - **Mechanical handoffs over prose protocols** (e.g. the reporter files the record when handing a defect to its owner, F17).
 - **One charter-free cross-check** reads the set for self-serving proposals (F31).
+
+*(Pointer, 2026-11-28, Thurgood, record-only: the values ballot's fork F-6 asks Peter when this review runs, now that the ballot can ratify while 131 is parked: (a) when 131's requirements round reopens, (b) at the ballot's application, or (c) a pilot of the orchestrator seam at application and the rest when 131 reopens. Until he rules, this section reads as written. Ballot: `.kiro/docs/ballots/2026-11-28-values-and-humorphism.md` § 11 and § 15.)*
 
 Outputs feed each charter rewrite (P7), the OWNERS file and Agent-Directory's routing table. It precedes design.md, so design starts from the seats' evidence.
 

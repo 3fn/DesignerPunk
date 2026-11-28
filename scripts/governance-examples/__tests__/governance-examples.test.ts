@@ -18,8 +18,10 @@
  *   7. The real corpus against pending.json: no unlisted hit, no stale entry, no unknown marker; the
  *      baseline header holds; every entry's home is an open record that names the doc.
  *   8. Lina's attribute and value half (§ 8.11, ballot 2026-11-08-governance-examples-guard-attribute-
- *      predicate): the A-block's sibling file byte-exact (site-1b erratum); one red and one green per
- *      rule A-2 to A-5; A-6's not-read case (A-3 runs with (a) empty, counted); A-7's markers.
+ *      predicate, as amended by ballot 2026-11-27-governance-examples-guard-a5-token-boundary-erratum,
+ *      version 2): the A-block's sibling file byte-exact (site-1b erratum); one red and one green per
+ *      rule A-2 to A-5, with A-5's name boundary; A-6's not-read case (A-3 runs with (a) empty,
+ *      counted); A-7's markers.
  *      The twin-agreement test (A-6) is governance-examples.twin.test.ts, which needs jsdom.
  *
  * The import surface needs the built types (`npm run build`); the lane builds before test:scripts.
@@ -73,7 +75,7 @@ const nameSet = loadNameSet(path.join(REPO, 'token-index'));
 const exportsMap = loadExportsMap(REPO);
 const tracked = trackedFiles(REPO);
 const elements = loadElements(REPO, tracked);
-const ATTRIBUTE_BALLOT = path.join(REPO, '.kiro/docs/ballots/2026-11-08-governance-examples-guard-attribute-predicate.md');
+const ATTRIBUTE_BALLOT = path.join(REPO, '.kiro/docs/ballots/2026-11-27-governance-examples-guard-a5-token-boundary-erratum.md');
 const ATTRIBUTE_FILE = path.join(REPO, 'scripts/governance-examples/attribute-predicate.md');
 
 /** A token candidate that resolves, so a synthetic doc never trips the zero-candidate floor. */
@@ -134,7 +136,7 @@ describe('the module header carries the ballot § 8.1–8.5 texts byte-exact', (
     expect(text.length).toBeGreaterThan(100);
     expect(source.includes(text)).toBe(true);
   });
-  it('§ 8.11: the sibling file is the A-block byte for byte, in both ballots; the header points to it (site-1b erratum)', () => {
+  it('§ 8.11: the sibling file is the A-block byte for byte, in § 8.11 and the A-5 erratum ballot; the header points to it (site-1b erratum)', () => {
     const fromBallot = (file: string, opener: (l: string) => boolean): string => {
       const lines = fs.readFileSync(file, 'utf8').split('\n');
       const i = lines.findIndex(opener);
@@ -152,7 +154,7 @@ describe('the module header carries the ballot § 8.1–8.5 texts byte-exact', (
   it('carries the version constants and the one stated exclusion', () => {
     expect(PREDICATE_VERSION).toBe(1);
     expect(FILE_SHAPE_RULE_VERSION).toBe(1);
-    expect(ATTRIBUTE_PREDICATE_VERSION).toBe(1);
+    expect(ATTRIBUTE_PREDICATE_VERSION).toBe(2);
     expect(EXCLUDED_DOCS).toEqual(['governance/classification-map.md']);
   });
 });
@@ -541,8 +543,15 @@ describe("Lina's attribute and value half (A-1 to A-7)", () => {
   it('A-5: a custom property declared as var() of itself fails; another name passes', () => {
     expect(halves(`${KEY_LINE}\n${fence('css', ':root { --x-y: var(--x-y); }')}`)).toEqual(['css-self-reference --x-y']);
     expect(halves(`${KEY_LINE}\n${fence('css', ':root { --x-y: var(--z); }')}`)).toEqual([]);
-    // The text is a substring test: a longer name that begins with the declared one fires too (A-5 v2 is Lina's).
-    expect(halves(`${KEY_LINE}\n${fence('css', ':root { --x: var(--x-offset); }')}`)).toEqual(['css-self-reference --x']);
+    expect(halves(`${KEY_LINE}\n${fence('css', ':root { --x: var(--x-offset); }')}`)).toEqual([]);
+  });
+  it('A-5 v2: the name ends at a non-name character or the end of the value; a longer name passes', () => {
+    expect(halves(`${KEY_LINE}\n${fence('css', ':root { --a: var(--a, 1px); }')}`)).toEqual(['css-self-reference --a']);
+    expect(halves(`${KEY_LINE}\n${fence('css', '--a: var(--a')}`)).toEqual(['css-self-reference --a']);
+    expect(halves(`${KEY_LINE}\n${fence('css', ':root { --a: var(--a-x) var(--a); }')}`)).toEqual(['css-self-reference --a']);
+    expect(
+      halves(`${KEY_LINE}\n${fence('css', ':root { --shadow-container: var(--shadow-container-offset-x); }')}`),
+    ).toEqual([]);
   });
   it('A-6: a non-literal observedAttributes is not read, counted, and A-3 runs with (a) empty', () => {
     const src = [
