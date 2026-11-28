@@ -72,3 +72,11 @@ The class is a statement that `defineComponentTokens` takes numeric families onl
 Closed by the CORRECTION PR on branch `chore/token-governance-component-token-family-correction`: the three lines are corrected to the referent above, and the three rendered charter files (Ada's, her consumer copy, and the generator fixture) and the lock are refreshed. It stays at the root until the next walk archives it (rule 5).
 
 Signed: Ada, 2026-11-27.
+
+## Peter's answer (2026-11-28T13:03:42Z)
+
+The orchestrator asked: "#872: land it from Ada's seat now?" Peter answered, received 2026-11-28T13:03:42Z: "Yes to 1; (A), draft it now."
+
+"Yes to 1" answers the seat question for #872, and this record carries it for the PR's `**Peter answered**:` line. "(A), draft it now" answers a separate question, the class ballot that Thurgood is drafting. That ballot will resolve the conflict with `ada.md` L390–391 (the charter's "You do NOT write to ... `governance/` files"). This PR does not touch it.
+
+Signed: Ada, 2026-11-28.
