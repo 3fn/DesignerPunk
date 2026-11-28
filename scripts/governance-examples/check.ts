@@ -3,9 +3,11 @@
 THE GOVERNANCE-EXAMPLES GUARD. Ballot .kiro/docs/ballots/2026-10-26-governance-examples-guard.md
 (RATIFIED, Peter, 2026-10-26; #495), as amended by ballot
 .kiro/docs/ballots/2026-11-08-governance-examples-guard-attribute-predicate.md (RATIFIED, Peter,
-2026-11-09, F-1 (a); #836). Owner: Thurgood (the instrument). Predicates: the token-name half is
-Ada's (version 1); the file-shape half, the import surface and the attribute and value half are
-Lina's (version 1 each).
+2026-11-09, F-1 (a); #836) and by ballot
+.kiro/docs/ballots/2026-11-27-governance-examples-guard-a5-token-boundary-erratum.md (RATIFIED,
+Peter, 2026-11-28, item 1, F-1 (a); #866). Owner: Thurgood (the instrument). Predicates: the
+token-name half is Ada's (version 1); the file-shape half and the import surface are Lina's
+(version 1 each); the attribute and value half is Lina's (version 2).
 
 The served governance docs teach by example. This guard reads the examples' token names, the
 files their blocks declare, the shape of a declared token file, their @3fn/core import lines, and
@@ -121,11 +123,12 @@ A pass is evidence that every string and path the guard selected, in the docs it
 A marker on the line directly before a fence covers that one fence. A marker placed directly after an inline code span covers that one span. The values are generic and consumer; any other value fails. A hunk that only adds or removes a marker on a governance path is EXECUTION (ballot 2026-10-26-governance-examples-guard § 2.3), and the PR body carries one line per marker, marker: <doc> <string> — <reason>; a marker added where a pending entry stood is named as a conversion.
 ==== end § 8.5
 
-==== § 8.11 The attribute and value predicate, version 1 (Lina's text, byte-exact)
+==== § 8.11 The attribute and value predicate, version 2 (Lina's text, byte-exact)
 Carried in scripts/governance-examples/attribute-predicate.md, byte-exact, not here. The text
 contains a glob whose "*" and "/" would end this comment. Site-1b erratum to ballot
 2026-11-08-governance-examples-guard-attribute-predicate, ratified by Peter 2026-11-09, (b).
-The test compares that file with the ballot's block byte for byte.
+The test compares that file byte for byte with the guard ballot's § 8.11 and with the block of
+ballot 2026-11-27-governance-examples-guard-a5-token-boundary-erratum (F-1 (a)).
 ==== end § 8.11
 
 Readings the code makes where a text is silent (each is the owner's to confirm or correct):
@@ -150,8 +153,6 @@ Readings the code makes where a text is silent (each is the owner's to confirm o
   - A-4: "the element's schema" is the one tracked `*.schema.yaml` in the component directory
     above `platforms/web/`, read for its `properties:` map. A union counts only when every member
     is quoted.
-  - A-5: "contains `var(--name`" is applied as a substring test, as written. A longer name that
-    begins with the declared one fires too (Token-Family-Shadow L380 and L388 at adoption).
   - A-7: the failing string is the tag (tag), the attribute name (attribute), the value (value),
     or the declared custom property (css-self-reference).
   - Opted out: under `generic`, each read the half would make counts in the doc's opted-out
@@ -176,8 +177,8 @@ import * as ts from 'typescript';
 export const PREDICATE_VERSION = 1;
 /** Lina's file-shape rule (L-1, L-2, L-3) and the import surface (F-2 (c)), version 1 (§ 8.4). */
 export const FILE_SHAPE_RULE_VERSION = 1;
-/** Lina's attribute and value predicate (A-1 to A-7), version 1 (§ 8.11). */
-export const ATTRIBUTE_PREDICATE_VERSION = 1;
+/** Lina's attribute and value predicate (A-1 to A-7), version 2 (§ 8.11). */
+export const ATTRIBUTE_PREDICATE_VERSION = 2;
 
 /** The one doc both halves exclude (P-2, Peter: yes). Stated once, here. */
 export const EXCLUDED_DOCS: readonly string[] = ['governance/classification-map.md'];
@@ -848,7 +849,7 @@ export function typeCheckImports(
 }
 
 // ============================================================================
-// The attribute and value half (§ 8.11, Lina's predicate v1: A-1 to A-7)
+// The attribute and value half (§ 8.11, Lina's predicate v2: A-1 to A-7)
 // ============================================================================
 
 /** A-1: the fence tags whose HTML is read ('' is an untagged fence), and those whose JSX is read. */
@@ -1123,11 +1124,17 @@ export function cssDeclarations(lines: FenceLine[]): CssDecl[] {
 }
 
 /**
- * A-5, as the text reads: the value contains `var(--name` for the declared name. The text is a
- * substring test, so a longer name that begins with the declared one (`var(--name-x)`) fires too.
+ * A-5 (v2): the value contains `var(--name` for the declared name, and the character after it
+ * does not continue a custom-property name (the class `cssDeclarations` reads a name with; the end
+ * of the value also ends it). A longer name that begins with the declared one (`var(--name-x)`)
+ * does not fire; each occurrence is tried, so `var(--name-x) var(--name)` fires on the second.
  */
 export function isSelfReference(d: CssDecl): boolean {
-  return d.value.includes('var(' + d.property);
+  const at = 'var(' + d.property;
+  for (let i = d.value.indexOf(at); i !== -1; i = d.value.indexOf(at, i + 1)) {
+    if (!/[A-Za-z0-9_-]/.test(d.value.charAt(i + at.length))) return true;
+  }
+  return false;
 }
 
 // ============================================================================

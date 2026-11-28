@@ -62,6 +62,8 @@ The block (from `.kiro/issues/2026-10-26-examples-guard-attribute-predicate.md` 
 
 > **Limits, stated**: A-3 cannot see an attribute the element reads some other way (a `dataset` read, a generic `attributeChangedCallback` loop), so such a valid attribute fails. That is the safe direction, and it is cleared by a marker or by naming the attribute in `observedAttributes`. A-4 reads values only through the schema, so an element that validates a value the schema does not list is not checked. *Signed: Lina, 2026-11-01.*
 
+*A-5 superseded (2026-11-28): ballot 2026-11-27-governance-examples-guard-a5-token-boundary-erratum item 1 (A-5 v2). The current block is the guard ballot § 8.11.*
+
 ### Item 2 — the report line and the pending-list header (§ 8.6)
 
 The new half's counts join the line, and its kinds join the header. Nothing is removed.

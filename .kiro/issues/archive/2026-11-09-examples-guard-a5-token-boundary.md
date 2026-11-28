@@ -49,3 +49,9 @@ The Trigger line's "`merge:#<N>` once that PR opens", and the Disposition's "it 
 The last sentence of the section above, "A Trigger-line change before S is the very case B2's ballot has still to rule on (whether it is a re-rule)", is stale. B2 was ratified (#862, 2026-11-27) and applied (#882), and rule 11 now reads that a change to the line's prose alone, its token unchanged, is a re-rule when it carries a dated reason and authority. The conclusion stands: this record's Trigger line is not edited, so the token `release:16.4.0:phase-1` and its S deadline stay live; an edit to the line's prose would re-rule the record inside its window, and it would then not lapse at S. The Trigger is unchanged. Pointer from Stacy's [STACY R1] on the A-5 erratum ballot, item 5.
 
 *Signed: Lina, 2026-11-28.*
+
+## Outcome (2026-11-28, Lina, owner, rule 5)
+
+A-5 v2 (the token boundary) and the removal of the two Shadow entries from `pending.json` landed in #899 (A-5 erratum ballot `2026-11-27-governance-examples-guard-a5-token-boundary-erratum`, RATIFIED Peter, 2026-11-28T12:50:45Z). Closed and archived in that PR.
+
+*Signed: Lina, 2026-11-28.*
