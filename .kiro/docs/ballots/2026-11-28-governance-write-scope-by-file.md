@@ -1,12 +1,12 @@
 # Ballot Measure: each seat's owned governance docs, listed by file in its write scope, and the Ballot Measure Model text that matches
 
-**Date**: 2026-11-28 (drafted from 2026-11-28T13:12:58Z, `date -u`; R1 folded at `[THURGOOD R2]`, 2026-11-28T13:25:04Z; Stacy R2 and the Data/Kenya cross-read folded at `[THURGOOD R3]`, 2026-11-28T13:37:34Z; Peter's twelve rulings recorded in § 13 and Items 7 and 8 drafted at `[THURGOOD R4]`, 2026-11-28T21:33:54Z)
+**Date**: 2026-11-28 (drafted from 2026-11-28T13:12:58Z, `date -u`; R1 folded at `[THURGOOD R2]`, 2026-11-28T13:25:04Z; Stacy R2 and the Data/Kenya cross-read folded at `[THURGOOD R3]`, 2026-11-28T13:37:34Z; Peter's twelve rulings recorded in § 13 and Items 7 and 8 drafted at `[THURGOOD R4]`, 2026-11-28T21:33:54Z; the R5 review of Items 7 and 8 folded at `[THURGOOD R5]`, 2026-11-28T21:56:06Z)
 **Drafted by**: Thurgood (Civitas steward; author of the edit-kinds ballot `2026-10-18-governance-edit-kinds`, whose CORRECTION row this ballot makes decidable, and of the six-roots ballot whose by-file form it reuses).
-**Status**: **DRAFT**. Nothing here is applied. A merge of this file's PR ratifies nothing; only Peter's dated words in this Status line do (`.kiro/docs/ballots/README.md` § "The Ratification Protocol"). Peter has ruled all twelve forks (§ 13) and approved Items 7 and 8 in principle. He has not yet read their text or ratified the ballot as a whole.
+**Status**: **DRAFT**. Nothing here is applied. A merge of this file's PR ratifies nothing; only Peter's dated words in this Status line do (`.kiro/docs/ballots/README.md` § "The Ratification Protocol"). Peter has ruled all twelve forks (§ 13) and approved Items 7 and 8 in principle. He has not yet read their text or ratified the ballot as a whole. At R5 all seven reviewed seats said they can ratify, as drafted or with fixes, and the fixes are folded in (§ 12 Round 4).
 **Read at**: `origin/main` `31e2fe535` for every line number in §§ 1–12 except Items 7 and 8. The branch was re-read at `e91332d94` after #872, #893 and #894 merged; none of them touches a charter or a cited line. Items 7 and 8, their edit sites (sites 13–21) and their census lines were read at `origin/main` `ff0d3ff67`, merged into this branch at `9bfb6e92d`; the governance files they cite are the same at both.
 **Owner**: Thurgood.
 **Required reviewer**: **Stacy**, mandate: **attack the width**. She audits the governance-edit-kind read after merge, she is the census reader, and she confirms and signs every unit of the author's own charter (§ 6).
-**Consulted**: Ada — confirms all six inferred entries, F-3 as recommended, adds Lina and herself as F-4 consults, F-8 to her (can live with Thurgood), and names the regenerated outputs no listing covers; Lina — confirms all eleven inferred entries, F-2 to Thurgood because the standard her tests are audited against must not sit with her pen, Product MCP code in no write scope, L386 still says "steering docs"; Leonardo — confirms Layout-Specification-Vocabulary with section consults, PHP to him though Thurgood wrote `997e9ac4a`, F-8 consult on his screen-spec sections, not § 7; Stacy — width acceptable on two conditions (register count wrong, name a reader for author-vs-list), the Process unit not decidable as written, census gains fired-records and drops render-fidelity, F-5 and F-7 to Thurgood with conditions; Data — claims no governance doc, PIG to Lina with his consult on two Android sections and the type table only, asks platform seats on PTG's two sections; Kenya — claims no governance doc, PIG consult on iOS Implementation Patterns only, needs no PTG consult, F-10 with a time bound; Sparky — claims no governance doc, loads three docs as ambient law and holds no lock, consult him on WAS's two Sparky sections, not the file. **Items 7 and 8** (consults run after R2, at Peter's request on F-4 and F-8; answers in the orchestrator's folder, quoted in § 12 Round 3): Ada — accepts MCP-Integration-Guide without the tool-contracts section, on two conditions (MCP-Integration-Guide's unique lines go to MCP-Relationship-Model, the rgba example does not travel), retitle a fork for Peter, and for the Integration Guide the narrow split with Product Tokens in Leonardo's doc, she consulted on its generate and validate lines; Lina — dedupe into MCP-Relationship-Model, her query guide's stale entries a separate CORRECTION of hers, and the narrow split with the MCP query reference kept until its rows have homes; Leonardo — the narrow split, his block and the Product MCP table into a new doc of his with a new id, Product Tokens in it, Thurgood authoring the consumer overlay hunk; Thurgood (as consulted seat, before drafting) — MCP-Relationship-Model as the destination, LAW as the kind, no file rename, and the narrow split as Item 8
+**Consulted**: Ada — confirms all six inferred entries, F-3 as recommended, adds Lina and herself as F-4 consults, F-8 to her (can live with Thurgood), and names the regenerated outputs no listing covers; Lina — confirms all eleven inferred entries, F-2 to Thurgood because the standard her tests are audited against must not sit with her pen, Product MCP code in no write scope, L386 still says "steering docs"; Leonardo — confirms Layout-Specification-Vocabulary with section consults, PHP to him though Thurgood wrote `997e9ac4a`, F-8 consult on his screen-spec sections, not § 7; Stacy — width acceptable on two conditions (register count wrong, name a reader for author-vs-list), the Process unit not decidable as written, census gains fired-records and drops render-fidelity, F-5 and F-7 to Thurgood with conditions; Data — claims no governance doc, PIG to Lina with his consult on two Android sections and the type table only, asks platform seats on PTG's two sections; Kenya — claims no governance doc, PIG consult on iOS Implementation Patterns only, needs no PTG consult, F-10 with a time bound; Sparky — claims no governance doc, loads three docs as ambient law and holds no lock, consult him on WAS's two Sparky sections, not the file. **Items 7 and 8** (consults run after R2, at Peter's request on F-4 and F-8; answers in the orchestrator's folder, quoted in § 12 Round 3): Ada — accepts MCP-Integration-Guide without the tool-contracts section, on two conditions (MCP-Integration-Guide's unique lines go to MCP-Relationship-Model, the rgba example does not travel), retitle a fork for Peter, and for the Integration Guide the narrow split with Product Tokens in Leonardo's doc, she consulted on its generate and validate lines; Lina — dedupe into MCP-Relationship-Model, her query guide's stale entries a separate CORRECTION of hers, and the narrow split with the MCP query reference kept until its rows have homes; Leonardo — the narrow split, his block and the Product MCP table into a new doc of his with a new id, Product Tokens in it, Thurgood authoring the consumer overlay hunk; Thurgood (as consulted seat, before drafting) — MCP-Relationship-Model as the destination, LAW as the kind, no file rename, and the narrow split as Item 8. **R5 on Items 7 and 8** (§ 12 Round 4): Stacy, Ada, Lina and Leonardo can ratify with named fixes, all folded; Kenya, Data and Sparky confirm their § "Platforms" consults and can ratify as drafted; Ada and Lina ask for consult additions (F-16, F-17)
 **Unit**: a standalone record-first ballot. Application edits `canonical/agents/**` and `.kiro/docs/ballots/README.md`, so **Peter merges both PRs** under the governance carve-out. Items 7 and 8 each land in a PR of their own (or one PR carrying both), after ratification and before the application PR opens (§ 9, "Order"); each touches `governance/**` and is Peter-merged.
 **Amends**: the `writeScope` frontmatter of `canonical/agents/{ada,lina,thurgood,leonardo}.md`; in `canonical/agents/{ada,lina,thurgood}.md`, § "The Process" and § "What This Means in Practice"; `canonical/agents/lina.md` § "In Scope" L386; `canonical/agents/thurgood.md` § "Trigger Types" (F-12 (a)); `canonical/agents/leonardo.md` § "In Scope" (F-1 and Item 8 list files to him); `.kiro/docs/ballots/README.md` § "When a governance edit needs a ballot — three kinds" (F-10 (A)). **Item 7**: `governance/MCP-Integration-Guide.md`, `governance/MCP-Relationship-Model.md`, `governance/component-mcp-query-guide.md` (one Related Documentation bullet). **Item 8**: `governance/DesignerPunk-Integration-Guide.md`, the new `governance/product-screen-spec-guide.md`, `governance/Product-Token-Governance.md` L60, `canonical/profiles/consumer/leonardo.overlay.md` L54, `scripts/__tests__/install-doc.test.ts`; PR-1 of Spec 123 (`tasks.md` L983) is re-ruled.
 
@@ -153,8 +153,8 @@ A consult below is owed **by the PR's author**, and the PR's `**Consulted**:` li
 | `component-mcp-query-guide.md` (F-4) | Lina | Ada on § "Token Query Tools (Application MCP)" (L287–328); Leonardo on the "Product MCP" part (L329–482); Thurgood on the "Docs MCP" part (L483–) |
 | `classification-map.md` (F-5) | Thurgood | each row's `owner`, on any hunk in that row; the row's history line says "on the owner's word" (as L904 and L956 do) |
 | `signing-seat-brief.md` (F-7) | Thurgood | Stacy on any hunk describing a C1 confirm or sign act; any other seat whose act a hunk describes |
-| `DesignerPunk-Integration-Guide.md` (F-8, listed after Item 8 merges) | Ada | Thurgood on the install region (`<!-- designerpunk:install-region:begin -->` to its end marker; `scripts/derive-install-doc.ts` derives `docs/consumer/INSTALL.md` from it), § "6. Your agent layer" included, and on § "Starting the MCP servers by hand", § "Configure Agent Connections" and § "Docs MCP (steering doc queries)"; Leonardo on § "Walkthrough: Specify your first screen" and on Item 8's stub § "Product Data Directory" while it stands; Lina on § "Verify — Explore the Component Catalog", § "Running Component Tests", § "Available Imports" and § "Application MCP (component and token queries)", and on what § "Configure Agent Connections" and § "Knowledge Base Setup (Kiro CLI)" say the generator emits; Sparky on § "Web", Kenya on § "iOS" and Data on § "Android", each under § "Platforms". The section names are those Ada and Thurgood gave in the Item 8 consult (§ 12 Round 3); Kenya, Data and Sparky were not in that consult |
-| `product-screen-spec-guide.md` (Item 8, new) | Leonardo | Ada on § "Product Tokens"' **Generation** and **Validation** paragraphs (the `generate` and `validate` lines, F-8 point 3); Lina on § "Specifying screens (Product MCP)"' **Component gap detection** paragraph and on § "One-off Component Metadata"; Ada, Lina and Stacy on § "Governance Gradient" (Ada and Lina asked for it, Leonardo named Stacy; § 12 Round 3). The Product MCP table's code, `product-mcp-server/**`, is in no seat's write scope (`.kiro/issues/2026-11-28-product-mcp-server-in-no-write-scope.md`) |
+| `DesignerPunk-Integration-Guide.md` (F-8, listed after Item 8 merges) | Ada | Thurgood on the install region (`<!-- designerpunk:install-region:begin -->` to its end marker; `scripts/derive-install-doc.ts` derives `docs/consumer/INSTALL.md` from it), § "6. Your agent layer" included, and on § "Starting the MCP servers by hand", § "Configure Agent Connections" and § "Docs MCP (steering doc queries)"; Leonardo on § "Walkthrough: Specify your first screen" and on Item 8's stub § "Product Data Directory" while it stands; Lina on § "Verify — Explore the Component Catalog", § "Running Component Tests", § "Available Imports" and § "Application MCP (component and token queries)", and on what § "Configure Agent Connections" and § "Knowledge Base Setup (Kiro CLI)" say the generator emits; Sparky on § "Web", Kenya on § "iOS" and Data on § "Android", each under § "Platforms". The section names are those Ada and Thurgood gave in the Item 8 consult (§ 12 Round 3); Kenya, Data and Sparky were not in that consult and each confirmed at R5 (§ 12 Round 4). F-17 (b) would add Lina on § "Walkthrough: See DesignerPunk working", and F-17 (c) Kenya on the iOS lines of the Native status note (L194) |
+| `product-screen-spec-guide.md` (Item 8, new) | Leonardo | Ada on § "Product Tokens"' **Generation** and **Validation** paragraphs (the `generate` and `validate` lines, F-8 point 3; F-16 would widen this to the whole section except the YAML example's fields); Lina on § "Specifying screens (Product MCP)"' **Component gap detection** paragraph and on § "One-off Component Metadata" (F-17 (a) would add the `_componentGaps` paragraph of § "Writing Screen Specs"); Ada, Lina and Stacy on § "Governance Gradient" (Ada and Lina asked for it, Leonardo named Stacy; § 12 Round 3). The Product MCP table's code, `product-mcp-server/**`, is in no seat's write scope (`.kiro/issues/2026-11-28-product-mcp-server-in-no-write-scope.md`) |
 
 **Routed, not fixed here**: Leonardo R1 found a falsehood in `Layout-Specification-Vocabulary.md` § 7: L402 heads the web subsection "Web (Kenya / Sparky)" and L406 says "Kenya can use generator output", but Kenya is the iOS seat. It is Leonardo's CORRECTION, in his own PR, on today's footing (§ 2.2).
 
@@ -212,11 +212,12 @@ The ballot makes one new fact decidable: whether a PR's EXECUTION or CORRECTION 
 4. `platform` is among `find_components`'s unchanged exact-match filters (`application-mcp-server/src/query/QueryEngine.ts` L279, L299).
 5. `find_components` covers components only; experience patterns are in a separate index it does not read (it filters the component index, L289).
 6. A name from `find_components` resolves through `get_component_summary` in one call.
-7. A theme-varying bundle's modes each carry a `base` and a `wcag` colour value, not a contrast ratio (`application-mcp-server/src/__tests__/tool-boundary.contract.test.ts` L272, L526), and the bundle follows the Product MCP's `TokenRefResolver` (`product-mcp-server/src/indexer/TokenRefResolver.ts`).
+7. A theme-varying bundle's modes each carry a `base` and a `wcag` value, both colours, not contrast ratios (`application-mcp-server/src/__tests__/tool-boundary.contract.test.ts` L272, L526; `src/tokens/ColorTokens.ts`), and the bundle follows the Product MCP's `TokenRefResolver` (`product-mcp-server/src/indexer/TokenRefResolver.ts`). *(Corrected at R5: MIG's "(higher-contrast, accessibility-compliant)" is not carried. Ada R5: in `ColorTokens.ts` most primitives have `wcag` equal to `base`, and where they differ `wcag` is lighter in both modes; the cited test has `base` equal to `wcag` (Stacy R5).)*
 
 **Not carried**:
 - MIG's 119 Decision 4a sentence says the protocol is "captured in `.kiro/specs/119-agent-experience-architecture/design-outline.md` under Decision 4a". That outline has no Decision 4a at `ff0d3ff67` (`grep -c "Decision 4a"`: 0), so the line is false and is deleted with the section. MRM L268 keeps its own wording, which cites no path.
-- The concrete rgba bundle example (MIG L124). That is F-13.
+- The concrete rgba bundle example (MIG L124). At R4 this was F-13; at R5 it is a recommendation, not a fork (F-13).
+- MIG L124's "(higher-contrast, accessibility-compliant)": the code does not bear it out (carried line 7).
 - Every other line of the section: MRM already says it.
 
 The Item 7 PR re-checks each carried line against code at its own base. A line the code does not bear out is not carried, and the PR body names it.
@@ -228,7 +229,7 @@ The Item 7 PR re-checks each carried line against code at its own base. A line t
 - Not added: links from the query guide's per-tool entries to MRM. Those entries are stale (below), and a link would send a reader from a wrong contract to a right one without saying which is which.
 
 **Not in this item**:
-- **component-mcp-query-guide's stale entries.** Its `find_components` entry (L130–152) has no `keyword` parameter, and its `get_token_details` entry (L301–309) has no triple. Its L283 cites `.kiro/steering/DesignerPunk-Integration-Guide.md`, a dead path. The referent is `application-mcp-server/src/index.ts`. These are Lina's CORRECTION, owed under either destination, in her seat, with no ballot (Lina's and Ada's cross-reads).
+- **component-mcp-query-guide's stale entries.** Its `find_components` entry (L130–152) has no `keyword`, `context` or `limit` parameter, gives `ComponentCatalogEntry[]` where the code returns `ApplicationSummary`, and claims a purpose ranking the filter does not do; its `get_token_details` entry (L301–309) has no triple. Its L283 cites `.kiro/steering/DesignerPunk-Integration-Guide.md`, a dead path, and after Item 8 its "Product MCP setup" is false too. The referent is `application-mcp-server/src/index.ts`. These are Lina's CORRECTION, owed under either destination, in her seat, with no ballot (Lina's and Ada's cross-reads; Lina R5). **Sequence** (Lina R5): she opens it before Item 7's PR merges, so sites 13 (a) and 14 (a), which send readers to her guide for each tool's parameters, do not land on a stale contract.
 - **One per-tool reference.** Making component-mcp-query-guide the single per-tool reference and cutting MRM's per-tool blocks to pointers is the class option (fork (b) in the consult). Every consulted seat can live with it. It is not drafted here.
 - **No rename** of MIG's filename or id: all three seats agree. Retitling is F-14.
 
@@ -262,17 +263,18 @@ The Item 7 PR re-checks each carried line against code at its own base. A line t
 The text moves byte for byte. The only change inside it is that each Markdown heading outside a fenced code block rises one level (`###` to `##`, `####` to `###`), because the new doc has no `## Reference` above it.
 
 **What the move needs** (sites 16–21; each checked at `ff0d3ff67`):
-- **Pointers into the moved text.** Three walkthrough lines quote moved headings by name (L343, L349, L350), and `Product-Token-Governance.md` L60 cites § "Writing Screen Specs". Each is rewritten to name the new doc's id (sites 17 and 18).
+- **Pointers into the moved text.** Five lines of the guide quote moved headings by name: three in the walkthrough (L343, L349, L350) and two in `## Reference` (L445, `see "Product Tokens"`; L487, `see "Specifying screens (Product MCP)" below`), found at R5 by Stacy and Ada. `Product-Token-Governance.md` L60 cites § "Writing Screen Specs". Each is rewritten to name the new doc's id (sites 17 and 18). Site 20's guard reads only the walkthrough span, so L445 and L487 rest on site 17 (i) alone.
+- **One pointer inside the moved text.** L758, in § "Product Tokens"' **Generation** paragraph, says `(§ Platforms)`, a heading that stays in the guide. It is the one named exception to byte for byte (site 16); Leonardo's scripted grep of the moved text for every heading that stays found no other (Leonardo R5).
 - **The walkthrough-pointer guard.** `walkthroughPointerViolations` (`scripts/__tests__/install-doc.test.ts` L703–719) resolves a quoted pointer only against the guide's own headings, so after the move a rewritten pointer would either fail or go unchecked. It learns one form, `<doc-id> § "<heading>"`, resolved against that doc, with two bite tests (site 20). The test is Thurgood's, as the test of his `scripts/derive-install-doc.ts`; Ada is consulted.
 - **What is unchanged**: the install region, so `docs/consumer/INSTALL.md` stays byte-identical and `derive-install-doc.ts` does not change; § "CLI Commands" stays in the guide, so `cliTableDrift` (test L632) still has its rows; the guide's zero-aliases pin (test L520–521) holds; the CLI strings that point into the region (`src/cli/init.ts` L675, `src/cli/shared/errorCatalog.ts` L229, `src/cli/sync/NameContract.ts` L69) still resolve.
-- **The consumer Leonardo overlay.** `canonical/profiles/consumer/leonardo.overlay.md` L54, in unit `#step-3-specify-the-screen:preamble`, sends a consumer's Leonardo to the guide's § "Product Data Directory". It is re-pointed (site 19). The unit's hash moves, so Leonardo re-confirms and re-signs it; his signature sheet's L188 ("resolves") is a ledger and keeps its text beside the new entry. Thurgood authors the hunk, because Leonardo signs in the same range (F12′, § 6; Leonardo's consult answer). The consumer outputs regenerate.
-- **A transition stub** (Leonardo's proposal; no seat objected). Between a consumer's `npm update` (the new docs) and its `sync` (the new overlay), the old overlay still calls `get_section` on the guide's § "Product Data Directory". The guide keeps a one-paragraph stub under that heading, pointing to the new doc, until 17.0.0. A record owned by Leonardo carries its removal (site 21).
+- **The consumer Leonardo overlay.** `canonical/profiles/consumer/leonardo.overlay.md` L54, in unit `#step-3-specify-the-screen:preamble`, sends a consumer's Leonardo to the guide's § "Product Data Directory". It is re-pointed (site 19). The overlay pin equals the canonical unit's `canonicalHash`, which this edit does not move; only `renderedHash` moves. So no re-confirmation is owed, and Leonardo **re-signs** the unit, on the "only `renderedHash` moved" precedent of his signature sheet (`signatures/leonardo.md` L97). *(Corrected at R5, Leonardo R5: R4 said the pin moves and he re-confirms.)* His sheet's L188 ("resolves") is a ledger and keeps its text beside the new entry. Thurgood authors the hunk, because Leonardo signs in the same range (F12′, § 6; Leonardo's consult answer). The consumer outputs regenerate.
+- **A transition stub** — *[addition beyond F-8's four points; Peter rules at ratification]* (Leonardo's proposal; no seat objected). Between a consumer's `npm update` (the new docs) and its `sync` (the new overlay), the old overlay still calls `get_section` on the guide's § "Product Data Directory". The guide keeps a one-paragraph stub under that heading, pointing to the new doc, until 17.0.0. A record that Leonardo owns and authors carries its removal; at 17.0.0 Ada, the guide's owner by then, deletes the stub as an EXECUTION this item names, with Leonardo consulted (site 21). The stub, the record and the deletion are one addition, named in the ratification ask.
 - **Shipping.** A new `governance/*.md` file ships through `package.json` `files: "governance/"`; `pack-assert.ts` L466–468 compares the packed and tree counts of `governance/`, which both rise by one. Sync does not manage `governance/` (`src/cli/sync/Manifest.ts` L66–83), so there is no consumer file migration. `.kiro/sync-manifest.json` is not the shipping path (it is the stale 12.0.2 record) and is not edited.
 - **Discovery.** Five frozen study fixtures expect the guide's id (`scripts/__fixtures__/discovery-q2-seats.ts`, `discovery-fresh-set.ts`), all for native or `generate` queries whose content stays. Nothing in CI runs them, and they are not edited. Run `rebuild_index` after the merge.
 - **Guards.** The moved text holds one `<!-- example: consumer -->` block (the § "Product Tokens" YAML, L725), which moves with it; `scripts/governance-examples/pending.json` has no entry for the guide. The moved text matches the audience-banner predicate nowhere outside dated-pointer spans (perl run at `9bfb6e92d`), so the new doc needs no banner. No `get_*` citation names a moved heading.
 - **Corrections to the author's consult** (`thurgood-ig-split.md`): it said Spec 133's outline L38 cites § "Governance Gradient". At `ff0d3ff67` the outline does not (`git grep -i gradient .kiro/specs/133-color-track`: 0 hits), so there is nothing to re-point there.
 
-**Who, and when.** Thurgood authors the PR, site 19's overlay hunk included. Leonardo drafts any wording of his doc's opening lines, which Thurgood commits with credit, and re-confirms and re-signs the overlay unit in his own commit. Ada is consulted on the guide's hunks, on site 18 (her Product-Token-Governance, under F-1) and on site 20; Lina on the moved component-gap and one-off lines. The PR's `**Edit kind**:` lines are LAW and cite this ballot. It merges after ratification and before the application PR (§ 9, "Order"), so neither file is ever listed to the wrong seat.
+**Who, and when.** Thurgood authors the PR, site 19's overlay hunk included. Leonardo's wording of his doc's opening paragraph and `**Purpose**:` line is in site 16 (Leonardo R5), committed by Thurgood with credit. In his own commits, Leonardo re-signs the overlay unit (no re-confirmation is owed) and authors the stub's removal record. Ada is consulted on the guide's hunks, on site 16's L758 exception (her Generation paragraph), on site 18 (her Product-Token-Governance, under F-1) and on site 20; Lina on the moved component-gap and one-off lines. The PR's `**Edit kind**:` lines are LAW and cite this ballot. It merges after ratification and before the application PR (§ 9, "Order"), so neither file is ever listed to the wrong seat.
 
 **If Item 8 is struck at ratification**, F-8 has no ruled fallback, because Peter ruled it as this split ("As recommended", § 13). The guide's placement then goes back to him.
 
@@ -282,7 +284,7 @@ The text moves byte for byte. The only change inside it is that each Markdown he
 
 Each fork has the author's recommendation, the seats' positions at R1, and the counter-argument that survives. "Consulted on X" is § 3.5.
 
-**F-1 to F-12 are ruled** (§ 13); each carries a **Ruled** line pointing there, and the text below it is the question as it was put. **F-13 to F-15 are new at R4.** They come from the Item 7 and Item 8 consults, where the seats differ, and are open.
+**F-1 to F-12 are ruled** (§ 13); each carries a **Ruled** line pointing there, and the text below it is the question as it was put. **F-13 to F-15 are new at R4**, from the Item 7 and Item 8 consults; at R5 F-13 and F-15 are closed (a recommendation, and not a fork), and F-14 stays open. **F-16 and F-17 are new at R5** and open. Peter rules F-14, F-16 and F-17 at ratification.
 
 **F-1. Six files with an owner and a second seat on named sections.** Product-Token-Governance → Ada; platform-implementation-guidelines, cross-platform-vs-platform-specific-decision-framework, Web-Authoring-Standards, Component-Development-Guide → Lina; Product-Handoff-Protocol → Leonardo. Consults as § 3.5.
 - **Ruled** (§ 13): (A), "keep consults in the ballot". Each of the six is listed to its owner with § 3.5's section consults. The consults stay in this ballot, so Sparky's request to put his section names in the owner's charter is not adopted, and Product-Token-Governance keeps Data's consult and not Kenya's, as § 3.5 has it.
@@ -363,21 +365,38 @@ Each fork has the author's recommendation, the seats' positions at R1, and the c
 - **R1**: Stacy asks for a named reader or a plain statement, and asks that her charter not be edited. Both (a) and (b) meet that. **R2**: she accepts (a) or (b).
 - **Surviving counter-argument**: under (a) the author reads the scope of every seat's CORRECTIONs, his own included, once a month, after merge. The read needs a credentialed `gh pr view`, as Stacy's does.
 
-**F-13. Item 7: does MCP-Integration-Guide's concrete rgba bundle example (L124) travel to MCP-Relationship-Model?** *(new at R4)*
+**F-13. Item 7: does MCP-Integration-Guide's concrete rgba bundle example (L124) travel to MCP-Relationship-Model?** *(new at R4; **closed at R5 as a recommendation, not a fork**)*
 - **Recommendation**: no. MRM L104 already gives the bundle's shape, `{ light: { base, wcag }, dark: { base, wcag } }`.
-- **The seats**: Ada makes "the rgba example does not travel" a condition of accepting MIG without the section: concrete colour values drift, and no guard checks them. The author's consult listed "the theme-bundle example" among the lines to carry, marked unverified against code. The author withdraws that, on Ada's reason; Lina did not speak to it.
+- **The seats**: Ada makes "the rgba example does not travel" a condition of accepting MIG without the section: concrete colour values drift, and no guard checks them. At R5 she adds that a concrete value has already drifted: the live application MCP serves `oklch(…)` for `gray300` while `ColorTokens.ts` holds `rgba` (cause unverified). The author's consult listed "the theme-bundle example" among the lines to carry, marked unverified against code; the author withdrew that at R4, on Ada's reason. Lina did not speak to it.
+- **Why it is not a fork** (the drafter's call, on Stacy R5): no seat holds the other option. Taking it would also break the condition on which Ada accepted MIG without the section, and so reopen F-4's placement. Peter can still overrule it when he reads the text he ratifies.
 - **Surviving counter-argument**: a concrete example shows a reader faster than a shape does that both members of a mode are colours, not ratios. Item 7's carried line 7 says that in words instead.
 
-**F-14. Item 7: retitle MCP-Integration-Guide now?** *(new at R4)* That means its `name:`, H1 and the start of its `description:`, with its filename and id kept.
-- **Recommendation**: not now. The F-4 proposal Peter sent to consult held "any rename for later" (its item 3), and Ada counts a retitle as partly a rename.
-- **The seats**: Ada puts it to Peter as a fork; she would rename later, at a release boundary. The author's consult would take the retitle with the split if Ada agreed, and calls it her call. Lina did not speak to it.
-- **Option (b)**: retitle in Item 7's PR, with Ada authoring the hunk. The cost is three lines in MIG and four link texts in Ada's docs.
+**F-14. Item 7: retitle MCP-Integration-Guide now?** *(new at R4; **open**)* That means its `name:`, H1 and the start of its `description:`, with its filename and id kept.
+- **This is LAW and Peter's to rule** (Stacy R5, Ada R5). No clause names a retitle and it corrects no falsehood (the description is already DTCG-only). R4's "her call" was wrong and is withdrawn.
+- **Recommendation**: (a), not now, and not left open-ended: Ada authors a record she owns (`.kiro/issues/README.md` rule 9), so the retitle cannot linger. Ada offers `**Trigger**: tag:v17.0.0` (Ada R5). Leonardo's R5 point about his own record applies to this one too: a `tag:` token fires only after the release ships, and `release:17.0.0:phase-1` is read at that release's walk. The trigger is the owner's to choose, so the author carries both readings rather than picking.
+- **The seats**: Ada would rename later, at a release boundary, and says it is Peter's call because his F-4 proposal (item 3) held renames. The author's consult would have taken the retitle with the split. Lina did not speak to it.
+- **Option (b)**: retitle in Item 7's PR, as LAW under this ballot, with Ada authoring the hunk. The cost is three lines in MIG and four link texts in Ada's docs.
 - **Surviving counter-argument**: the title is a high-signal field in `find_docs`. Until the retitle, "mcp" queries keep ranking a DTCG guide, and the doc keeps inviting MCP-tool questions to Ada (her stated residual).
 
-**F-15. Item 8: does the new doc get `aliases:`?** *(new at R4)*
-- **Recommendation**: none at creation. Steering-Addressing-Conventions § "Convention 4: `aliases` Seeding Guidance" says aliases are added "reactively only", when "a real query term diverges from auto-derived content", and "do not pre-populate speculatively". Both proposed terms are already in the new doc's title or headings.
-- **The seats**: Leonardo would seed "screen spec" and "ui tree"; the same convention makes him the layout-domain seed author. The author's consult said the new doc needs none.
-- **Surviving counter-argument**: the convention names Leonardo as the author of his domain's seeds, so this is his call within the convention, and a query that misses the new doc in its first weeks is a cost the convention accepts.
+**F-15. Item 8: does the new doc get `aliases:`?** *(new at R4; **closed at R5: not a fork**)*
+- **Outcome**: no `aliases:` at creation. Steering-Addressing-Conventions § "Convention 4: `aliases` Seeding Guidance" says aliases are added "reactively only", when "a real query term diverges from auto-derived content", and "do not pre-populate speculatively". Both proposed terms are already in the new doc's title or headings.
+- **Why it is not a fork** (the drafter's call, on Stacy R5): the convention binds the seed author too, so "his call" was no option outside it. Leonardo accepts at R5 ("the convention binds me too").
+- **What triggers an alias**: an observed `find_docs` miss, a real query term that does not reach the new doc. Leonardo then adds the alias reactively, in his own seat, as the convention says.
+
+**F-16. Item 8: does Ada's consult on § "Product Tokens" widen to the whole section, except the YAML example's fields?** *(new at R5; **open**; goes beyond Peter's "generate and validate lines")*
+- **What Ada asks** (Ada R5): the opening definition (it restates Token Governance's definition of a system token), **Configuration** (`productTokens` sits in `defineConfig`, in her scope), **Generation** and **Validation**, and the MCP-query line (its "resolved system token values" is the same resolver claim as site 14 (g)).
+- **As ruled now** (§ 13, F-8 point 3, the line Peter saw): Ada is consulted on the `generate` and `validate` lines only. § 3.5 says that until Peter rules F-16.
+- **The seats**: Ada asks for it and names her own surviving counter-argument. Leonardo, who owns the doc, was not asked and did not speak to it at R5. No other seat spoke to it.
+- **The author's lean**: (a), widen. Each part Ada names states a fact whose referent is hers (Token Governance, `defineConfig`, the resolver), so a CORRECTION there already owes her as the referent's owner (README L48); the widening makes that visible before the hunk rather than after.
+- **Surviving counter-argument** (Ada's): every edit Leonardo makes to that section becomes a two-seat change. The section is 45 lines and rarely edited.
+
+**F-17. Three consult additions the R5 entries ask for.** *(new at R5; **open**; each goes beyond § 3.5 as F-1 and F-8 ruled it)*
+- **(a)** Lina on the `_componentGaps` paragraph of the new doc's § "Writing Screen Specs" (guide L815). It restates the gap-detection fact (L684) she is already consulted on, and a hunk to one alone could make them disagree (Lina R5).
+- **(b)** Lina on the Integration Guide's § "Walkthrough: See DesignerPunk working", its "What the agent does" and "How you know it worked" bullets. They give `find_components({ context: "forms" })` and name `Input-Text-Base` and `Button-CTA` as results, and no seat is consulted on them (Lina R5).
+- **(c)** Kenya on the iOS lines of the Native status note, which sits under § "Android" (L194), beside her § "iOS". Kenya's R5 confirmation scopes her consult to both; § 3.5 names only § "iOS". Data's § "Android" consult already covers the note, so a hunk there would owe both seats.
+- **The seats**: Lina asks for (a) and (b) and says "Peter decides"; Kenya's R5 reads (c) as part of her consult. The owners, Leonardo for (a) and Ada for (b) and (c), were not asked at R5.
+- **The author's lean**: take all three. Each names a fact that only the consulted seat can falsify, and no current consult covers it.
+- **Surviving counter-argument**: each makes more hunks two-seat changes, on two docs that already carry many section consults (§ 11, residual 5).
 
 ## 6. Signing, and F12′
 
@@ -388,7 +407,7 @@ Each fork has the author's recommendation, the seats' positions at R1, and the c
 - **Thurgood signs nothing in the range.** His own units are confirmed and signed by Stacy. Stacy's charter is not edited.
 - **Ada, Lina and Leonardo sign in the range and author none of their charter text.** A seat that wants different words drafts them in scratch; Thurgood commits them with credit by SHA. A seat fixes a mistaken act by redoing it in one fresh commit, never by a follow-up edit to a sheet section.
 - Before the application PR opens, the author runs `verify-signing-chain --ci --base $(git merge-base origin/main HEAD) --head HEAD`.
-- **Item 8's PR** has one signing act in its range: Leonardo's re-confirmation and re-signature of the consumer overlay unit `#step-3-specify-the-screen:preamble` (site 19), in his own commit. Thurgood authors the overlay hunk and every regeneration commit in that range, so Leonardo authors nothing F12′ reads there. Item 7's PR has no signing act: neither of its docs is an operative-set source or embedded in a charter. Each runs the same `--ci` read before it opens.
+- **Item 8's PR** has one signing act in its range: Leonardo's re-signature of the consumer overlay unit `#step-3-specify-the-screen:preamble` (site 19), in his own commit. The pin does not move, so no re-confirmation is owed (Leonardo R5). Thurgood authors the overlay hunk and every regeneration commit in that range, so Leonardo authors nothing F12′ reads there. Item 7's PR has no signing act: neither of its docs is an operative-set source or embedded in a charter. Each runs the same `--ci` read before it opens.
 
 ## 7. Who is affected, and what each consult was asked
 
@@ -397,13 +416,13 @@ Each fork has the author's recommendation, the seats' positions at R1, and the c
 | **Ada** | gains 27 files as ruled; § "The Process" and § "What This Means in Practice" amended; consulted on Items 7 and 8 | inferred entries; F-1 (PTG), F-3, F-4, F-8; Item 2's text | all confirmed; F-4 consults added; F-8 to her; Item 5's gap |
 | **Lina** | gains 31 files as ruled; two practice units and In Scope L386 amended; consulted on Items 7 and 8 | inferred entries; F-1 to F-4; the Product MCP owner | all confirmed; F-2 reasoning; Product MCP unowned; L386 |
 | **Thurgood** | author; gains 19 files as ruled; two practice units and § "Trigger Types" amended; authors the Item 7 and Item 8 PRs | (author) | — |
-| **Leonardo** | gains 3 files as ruled (Item 8's new doc among them) and an In Scope bullet; re-confirms and re-signs one consumer overlay unit under Item 8; loads the cross-platform framework as ambient law | Layout-Specification-Vocabulary; F-1; F-8 | Layout confirmed with consults; PHP source; F-8 sections |
+| **Leonardo** | gains 3 files as ruled (Item 8's new doc among them) and an In Scope bullet; re-signs one consumer overlay unit under Item 8 and authors the stub's removal record; loads the cross-platform framework as ambient law | Layout-Specification-Vocabulary; F-1; F-8 | Layout confirmed with consults; PHP source; F-8 sections |
 | **Stacy** | required reviewer; confirms and signs the author's units | width; census; Item 2; F-1 (PHP), F-5, F-7 | width acceptable on W-1 and W-2; Process undecidable; census C-1 and C-2 |
 | **Data** | loads platform-implementation-guidelines and PTG as ambient law | F-1; claims nothing | claims nothing; section consults; PTG consults |
 | **Kenya** | platform facts | F-1; claims nothing | claims nothing; iOS section only; no PTG consult; F-10 time bound |
 | **Sparky** | loads WAS, PTG and Contract-System-Reference as ambient law | F-1, F-3; claims nothing | claims nothing; ambient, not a lock; two WAS sections |
 
-After Item 8, Kenya, Data and Sparky are each named as a section consult on the Integration Guide's § "Platforms" (§ 3.5), on Ada's and Thurgood's naming in the Item 8 consult. None of the three was asked in that consult.
+After Item 8, Kenya, Data and Sparky are each named as a section consult on the Integration Guide's § "Platforms" (§ 3.5), on Ada's and Thurgood's naming in the Item 8 consult. None of the three was asked in that consult; **all three confirmed at R5** (§ 12 Round 4), so the consults stand inside F-1 (A) and F-8's "consults by section" (Stacy R5). Kenya scoped hers to § "iOS" and the iOS lines of the Native status note, which sits under § "Android" (L194); that part goes beyond § 3.5 and is F-17 (c).
 
 ## 8. What this does not fix
 
@@ -415,8 +434,9 @@ After Item 8, Kenya, Data and Sparky are each named as a section consult on the 
 - **No count of `writeScope` entries is pinned** (resolved). `tools/agent-generator/__tests__/entry-tree.test.ts` L22–35 derives Lina's members from her frontmatter and anchors three existing members, `governance/component-meta-authoring-guide.md` among them, which stays. No sweep under `tools/agent-generator/sweeps/` reads `writeScope`. What binds each new entry is `consumer-profile.real.test.ts` L153–183: every `no-consumer-counterpart` row must carry a C1-correct signature.
 - **#872 did not wait for this ballot.** It merged on 2026-11-28 (`fe85410e2`) as Ada's CORRECTION, on § 2.2's footing.
 - **CORRECTIONs the Item 7 and 8 consults found, owed whatever this ballot rules.** None is fixed by Items 7 or 8, and none needs a ballot; each is its owner's, in its owner's PR:
-  - component-mcp-query-guide: `find_components` (L130–152) has no `keyword` parameter, `get_token_details` (L301–309) has no triple, and L283 cites a dead `.kiro/steering/` path. Lina's; referent `application-mcp-server/src/index.ts`.
-  - DesignerPunk-Integration-Guide: L177 and L189 say a registered theme adds no native instance, and L445 says `generate` does not apply `themes` yet; L1033 gives `get_token_consumers({ token })` where the parameter is `name`. Ada's (her consult answer, with its code referents). L177 and L189 are in the install region, so the fix re-derives `docs/consumer/INSTALL.md` (Thurgood consulted). No record files them yet, and Spec 133 edits the same lines.
+  - component-mcp-query-guide: `find_components` (L130–152) has no `keyword`, `context` or `limit` parameter, the wrong return type and a ranking the filter does not do; `get_token_details` (L301–309) has no triple; L283 cites a dead `.kiro/steering/` path, and after Item 8 its "Product MCP setup" is false. Lina's; referent `application-mcp-server/src/index.ts`. She opens it before Item 7's PR merges (Lina R5).
+  - DesignerPunk-Integration-Guide: L177 and L189 say a registered theme adds no native instance, and L445 says `generate` does not apply `themes` yet; L1033 gives `get_token_consumers({ token })` where the parameter is `name`; and L1022 gives `find_components({ context, purpose, platform })`, with no `keyword` (Lina's cross-read and R5, which cite it as L1021; it is L1022 at `ff0d3ff67`). Ada's, with Lina consulted on the L1022 row; referents `application-mcp-server/src/index.ts` L111 and L247. L177 and L189 are in the install region, so the fix re-derives `docs/consumer/INSTALL.md` (Thurgood consulted). No record files them yet, and Spec 133 edits the same lines; Ada files it when briefed (Ada R5).
+  - The moved L758 (Item 8's new doc after the move): "a theme type `generate` does not emit" is false. The guide's § "Platforms" says `generate` writes `DesignerPunkTheme` and `LocalDPTheme`, and `src/build/product/emitters/SwiftEmitter.ts` L58 extends `DesignerPunkTheme` (Ada R5). After Item 8 the line is in Leonardo's doc, so it is his CORRECTION, with Ada consulted as the referent's owner; Ada's record can carry it until then.
   - `canonical/agents/leonardo.md` L529–530 tells the agent to use `get_document_full` on the guide, against its own route's summary-first rule. A charter text, so Thurgood authors it under F12′ when Leonardo signs in that range.
 
 ## 9. Edit sites (applied after ratification, exactly as ruled)
@@ -525,8 +545,9 @@ Each site's file list follows the rulings: a fork left unlisted is dropped from 
 - **(e)** In L83, `` `context`/`concept`/`category` `` becomes `` `context`/`concept`/`category`/`platform` ``.
 - **(f)** After L84, insert:
   > - Covers components only: experience patterns are in a separate index and are not reachable via `find_components`.
-  > - Discovery and retrieval compose: a component name returned by `find_components` resolves via `get_component_summary` in one call. *(moved <date> from mcp-integration-guide by ballot <ballot> Item 7, with `platform` in the bullet before last; prior home governance/MCP-Integration-Guide.md L31–157 at `<base>`)*
-- **(g)** At the end of L104 (the theme-varying caveat), append a space and: `` Each mode carries a `base` color and a `wcag` (higher-contrast, accessibility-compliant) color variant — both are color values, not contrast ratios. The bundle is faithful to the product MCP's `TokenRefResolver` contract. *(moved <date> from mcp-integration-guide by ballot <ballot> Item 7; prior home governance/MCP-Integration-Guide.md L124 at `<base>`)* ``. Under F-13 (b), the rgba example of MIG L124 also travels, in place of the `e.g.` bundle in L104.
+  > - Discovery and retrieval compose: a component name returned by `find_components` resolves via `get_component_summary` in one call. *(moved <date> from mcp-integration-guide by ballot <ballot> Item 7, with the bullet above it, and `platform` in the `ApplicationSummary` bullet; prior home governance/MCP-Integration-Guide.md L31–157 at `<base>`)*
+- **(g)** At the end of L104 (the theme-varying caveat), append a space and: `` Each mode carries a `base` and a `wcag` value, both colors, not contrast ratios. The bundle is faithful to the product MCP's `TokenRefResolver` contract. *(moved <date> from mcp-integration-guide by ballot <ballot> Item 7; prior home governance/MCP-Integration-Guide.md L124 at `<base>`)* ``. The first sentence is Ada's R5 wording, spelled "colors" to match the doc. *(Fixed at R5: R4 carried MIG's "(higher-contrast, accessibility-compliant)", which the code does not bear out (Ada R5, Stacy R5); and R4's (f) pointer named the wrong bullet (Lina R5, Stacy R5).)*
+- **(g2) — optional, Ada's offer (Ada R5); Peter takes or leaves it at ratification.** In L104, "for theme-varying tokens" becomes "for a color token": the resolver bundles any token that chases to a colour primitive, and the live server returns the bundle for `gray300` (Ada R5, her referent). The author would take it: the doc is his and the referent is Ada's.
 - **(h)** `**Last Reviewed**:` becomes `<date>`.
 
 **Site 15 — `governance/component-mcp-query-guide.md` § "Related Documentation"** (Item 7). After L283, insert:
@@ -534,7 +555,7 @@ Each site's file list follows the rulings: a fork left unlisted is dropped from 
 
   L281–283's stale `.kiro/steering/` paths are Lina's CORRECTION (§ 8) and are not touched here.
 
-**Site 16 — new file `governance/product-screen-spec-guide.md`** (Item 8). Its whole text is the block below, then the guide's L673–982, then L1056–1073, each byte for byte except that every Markdown heading outside a fenced code block rises one level (`###` to `##`, `####` to `###`). F-15 as recommended: no `aliases:`.
+**Site 16 — new file `governance/product-screen-spec-guide.md`** (Item 8). Its whole text is the block below, then the guide's L673–982, then L1056–1073, each byte for byte with two exceptions: every Markdown heading outside a fenced code block rises one level (`###` to `##`, `####` to `###`); and in L758, `(§ Platforms)` becomes `(designerpunk-integration-guide § "Platforms")`, because that heading stays in the guide (Stacy, Ada and Leonardo R5; Ada consulted, the paragraph is hers). No `aliases:` (Steering-Addressing-Conventions Convention 4; § 5, F-15).
 
   ```
   ---
@@ -548,7 +569,7 @@ Each site's file list follows the rulings: a fork left unlisted is dropped from 
 
   **Date**: <date>
   **Last Reviewed**: <date>
-  **Purpose**: How to specify product screens the Product MCP reads: the product data directory, product tokens, the screen spec format and UI tree convention, one-off components and principles
+  **Purpose**: How to specify product screens the Product MCP reads: the product data directory, product tokens, the screen spec format and UI tree convention, one-off components and principles, the Product MCP's tools and the governance gradient
   **Organization**: process-standard
   **Scope**: cross-project
   **Layer**: 2
@@ -556,13 +577,13 @@ Each site's file list follows the rulings: a fork left unlisted is dropped from 
 
   ---
 
-  This guide is the screen-specification reference for a product repo. Setting up the repo, and the walkthrough for a first screen, are in [DesignerPunk Integration Guide](designerpunk-integration-guide) § "Walkthrough: Specify your first screen". *(moved <date> from designerpunk-integration-guide by ballot <ballot> Item 8; prior home governance/DesignerPunk-Integration-Guide.md L673–982 and L1056–1073 at `<base>`)*
+  This guide is the screen-specification reference for a product repo: the format the Product MCP reads, and the tools that read it. Setting up the repo is the install region of [DesignerPunk Integration Guide](designerpunk-integration-guide), and a first screen is its § "Walkthrough: Specify your first screen". *(moved <date> from designerpunk-integration-guide by ballot <ballot> Item 8; prior home governance/DesignerPunk-Integration-Guide.md L673–982 and L1056–1073 at `<base>`)*
 
   ---
 
   ```
 
-  Leonardo may re-word the two lines under `---` (the opening paragraph) in review; the metadata block is the Steering-Addressing-Conventions and metadata-validation form, and the filename is his to confirm (Item 8).
+  The opening paragraph and the `**Purpose**:` line are Leonardo's R5 wording. He confirmed the filename, the id and the metadata form at R5 (Conventions 1 and 3).
 
 **Site 17 — `governance/DesignerPunk-Integration-Guide.md`** (Item 8).
 - **(a)** In L343, `in the format in "Writing Screen Specs" and "UI Tree Convention (Draft)".` becomes `in the format in product-screen-spec-guide § "Writing Screen Specs" and product-screen-spec-guide § "UI Tree Convention (Draft)".`
@@ -579,11 +600,12 @@ Each site's file list follows the rulings: a fork left unlisted is dropped from 
 
   and a blank line.
 - **(h)** `**Last Reviewed**:` becomes `<date>`. The install region, its markers, `path-steps` and `description:` do not change.
+- **(i)** *(added at R5; Stacy and Ada R5)* In L445, `(see "Product Tokens")` becomes `(see product-screen-spec-guide § "Product Tokens")`. In L487, `(see "Specifying screens (Product MCP)" below)` becomes `(see product-screen-spec-guide § "Specifying screens (Product MCP)")`, because "below" becomes false. After each paragraph, append a space and `` *(amended <date> by ballot <ballot> Item 8; prior text at `<base>`)* ``. Neither line is in the walkthrough span, so site 20's guard does not check them; the Item 8 PR re-greps `## Reference` for every moved heading and names any further hit in its body.
 
 **Site 18 — `governance/Product-Token-Governance.md` L60** (Item 8; Ada consulted). `(Integration Guide § "Writing Screen Specs")` becomes `(Product Screen Spec Guide § "Writing Screen Specs")`, and after the paragraph's existing pointer, append a space and `` *(amended <date> by ballot <ballot> Item 8; prior text at `<base>`)* ``.
 
 **Site 19 — `canonical/profiles/consumer/leonardo.overlay.md` L54** (Item 8; authored by Thurgood, F12′). `the Integration Guide § "Product Data Directory" (`designerpunk-integration-guide`)` becomes `the Product Screen Spec Guide § "Product Data Directory" (`product-screen-spec-guide`)`. No pointer (README § "Conventions": no other path owes one).
-- The unit `#step-3-specify-the-screen:preamble`'s pin moves to its new hash. Leonardo re-confirms it in `canonical/profiles/consumer/confirmations/leonardo.md` and re-signs it in `signatures/leonardo.md`, in his own commit, by the same mechanics as that sheet's 2026-10-29 re-confirmation (`confirmations/leonardo.md` L65). His sheet's L188 keeps its text.
+- The unit `#step-3-specify-the-screen:preamble`'s pin does not move: it equals the canonical unit's `canonicalHash` (`confirmations/leonardo.md` L129, `signatures/leonardo.md` L178; `tools/agent-generator/derive.ts` checks each pin against its canonical unit), and the edit moves only `renderedHash`. No re-confirmation is owed. Leonardo **re-signs** the unit in `signatures/leonardo.md`, in his own commit, on that sheet's "only `renderedHash` moved" precedent (L97). His sheet's L188 keeps its text. *(Corrected at R5, Leonardo R5.)*
 - The consumer outputs regenerate (`canonical/_consumer-output/**`), none edited by hand.
 
 **Site 20 — `scripts/__tests__/install-doc.test.ts`** (Item 8; Thurgood's, Ada consulted).
@@ -594,7 +616,7 @@ Each site's file list follows the rulings: a fork left unlisted is dropped from 
 **Site 21 — records, regeneration and lock** (Items 7 and 8).
 - Each PR refreshes `canonical/generated.lock` (its input closure covers `governance/` and `canonical/`) and states the `outputs` hash before and after. Item 7's outputs do not change. Item 8's change only in Leonardo's consumer outputs. `122-diff-guard` is read green.
 - After each merge, `rebuild_index` on the docs MCP.
-- Item 8's PR files `.kiro/issues/<date>-integration-guide-product-data-directory-stub.md`, owned by Leonardo, with `**Trigger**: tag:v17.0.0`: at that release the stub of site 17 (f) is deleted, as LAW under this ballot's Item 8.
+- *[Addition beyond F-8's four points; Peter rules at ratification.]* In Item 8's PR, **Leonardo authors** `.kiro/issues/<date>-integration-guide-product-data-directory-stub.md` in his own commit (`.kiro/issues/README.md` rule 9: only a record's owner writes its body; Stacy R5). He owns it; its trigger is `**Trigger**: release:17.0.0:phase-1`, read at that release's walk (a `tag:` token fires only after the release ships; Leonardo R5); Ada is named as consulted. At that release **Ada**, the guide's owner by then, deletes the stub of site 17 (f): a PRE-DECLARED EXECUTION, since this item names the edit, with Leonardo consulted; the deleting PR closes the record. *(Corrected at R5: R4 had Thurgood filing it, a `tag:v17.0.0` trigger, and the deletion as LAW.)*
 - The next release note carries one line for each item: Item 7, where § "MCP Tool Contracts (Spec 121 additions)" went; Item 8, the new id, the moved headings, `sync` after updating, and the stub's removal at 17.0.0.
 
 **Order.**
@@ -610,7 +632,7 @@ Ballots README § "Conventions", "Instrument census". Every edit site is an ordi
 - `**Census**: not in scope — 122-canonical-vs-truth and 122-sweep-1..8 (tools/agent-generator/canonical-vs-truth.ts, tools/agent-generator/sweeps/**) — they load canonical/** as ordinary inputs; no sweep reads a writeScope count; no rule they implement changes; read green at application`
 - `**Census**: not in scope — verify-signing-chain (tools/agent-generator/regrounding/verify-signing-chain.ts, with C1 and signatures.ts) — site 10's first signatures, re-confirms and re-signs are its ordinary inputs, read by --ci at application; F12′ is met by § 6`
 - `**Census**: not in scope — lane-functional-root (npm run test:agent-generator: consumer-profile.real.test.ts, entry-tree.test.ts) — each new row is in the signed population and is signed at site 10; entry-tree derives members from the frontmatter and its three anchors are unchanged`
-- `**Census**: not in scope — law-ratified (scripts/completion-claims/merge-hold.ts --job law-ratified) — this ballot and the application PR's governance files are its ordinary inputs; the application PR's LAW lines cite this ballot, which must read RATIFIED at that head; F-12 (c), a limb in it, is not recommended and would need its own census`
+- `**Census**: not in scope — law-ratified (scripts/completion-claims/merge-hold.ts --job law-ratified) — this ballot and the governance files of the application PR and of the Item 7 and Item 8 PRs (the new governance/product-screen-spec-guide.md's added-file line among them) are its ordinary inputs; each of those PRs' LAW lines cites this ballot, which must read RATIFIED at that head; F-12 (c), a limb in it, is not recommended and would need its own census` *(widened at R5; Stacy R5)*
 - `**Census**: not in scope — fired-records (row issues-obligation-lapse, classification-map.md L1216; bash scripts/issues-owned.sh --pr, warn-only, non-required) — site 11's record under F-12 (b) and the ballots-on-record entry are its ordinary inputs; no rule it implements changes` *(added at R2; Stacy R1, C-1)*
 - `**Census**: not in scope — check-section-citations (scripts/check-section-citations.ts) — the new text adds no MCP section citation`
 
@@ -620,7 +642,7 @@ The draft's line for `charter-write-scope-render-fidelity` is dropped: that row 
 - `**Census**: not in scope — governance-examples (scripts/governance-examples/__tests__/governance-examples.test.ts; census mode npx tsx scripts/governance-examples/check.ts --census) — Items 7 and 8's governance files, the new one included (it is in SCOPE as a governance/*.md file), are its ordinary inputs; no rule changes; moved text keeps its verdicts, because, on the author's reading of check.ts, the halves resolve a string against the committed token index, tracked paths, the build's import surface and registered tags, not against the doc that holds it; baseline per doc at 9bfb6e92d (candidates:failing:opted out): MCP-Integration-Guide 19:0:0, MCP-Relationship-Model 4:0:0, component-mcp-query-guide 3:0:0, DesignerPunk-Integration-Guide 35:0:1, Product-Token-Governance 10:0:0; selected 1968 over 91 docs, census output sha256 0e3af16393b51c38e26e914b3962f312aebd1cbcc1dd0b5c66583f7b873373a7; after either PR the per-doc lines move with the text, every touched doc stays at 0 failing, the guide's one opted-out block moves to the new doc, and each PR pastes its --census lines for the touched docs`
 - `**Census**: not in scope — check-section-citations (row section-citation-resolution; npx tsx scripts/check-section-citations.ts) — Items 7 and 8 add [text](id) links and § "<heading>" prose, not get_section or get_document_* blocks, and no existing block names a moved heading (run at 9bfb6e92d: PASS, 192 citations checked); each PR re-runs it`
 - `**Census**: not in scope — 122-diff-guard (tools/agent-generator/diff-guard.ts) — the governance files and the consumer overlay are ordinary inputs of its input closure; each PR refreshes the lock and reads it green (site 21); Item 8's regenerated consumer outputs are what Item 5 already allows`
-- `**Census**: not in scope — verify-signing-chain (tools/agent-generator/regrounding/verify-signing-chain.ts) — Item 8's overlay re-confirm and re-sign (site 19) are its ordinary inputs, read by --ci before the PR opens; Item 7 carries no signing act`
+- `**Census**: not in scope — verify-signing-chain (tools/agent-generator/regrounding/verify-signing-chain.ts) — Item 8's overlay re-signature (site 19; no re-confirmation is owed, Leonardo R5) is its ordinary input, read by --ci before the PR opens; Item 7 carries no signing act`
 - `**Census**: not in scope — hermetic-publish-path's pack-assert (scripts/pack-assert.ts L466–468) — the new governance file is an ordinary input; its governance/ check compares the packed count with the tree count, which rise together`
 - **Not a registered instrument**: `scripts/__tests__/install-doc.test.ts`, whose `walkthroughPointerViolations` rule site 20 extends, is named in no `classification-map.md` row's `checks` (`git grep -n install-doc governance/classification-map.md`: 0 hits at `9bfb6e92d`). The census convention therefore does not reach it, and no census line is owed. The change is named at site 20 with two bite tests. If the census reader holds that its run in the root lane makes it one, the dispute goes to Peter (README § "Conventions", "The census reader").
 
@@ -632,12 +654,13 @@ The draft's line for `charter-write-scope-render-fidelity` is dropped: that row 
   - "Shared files force a pick": they are F-1, with section consults (§ 3.5).
   - "The author grades his own entries": two of the author's consult-round firm entries are re-graded inferred here under § 3.1's rule (Process-Task-Type-Definitions, Steering-Addressing-Conventions), and one inferred entry is re-graded firm (Process-Development-Workflow, `owner: thurgood` at `thurgood.md` L35). The author's consult also said Lina's L556 sentence was the model for content as well as form; that was wrong (Item 2).
   - At R2: the Process unit is now scoped (Stacy); outputs follow their source (Ada); a reader is named (Stacy); F-8 moves to Ada, which takes the Integration Guide off the author's list.
+  - At R5: every fix the seven entries named is folded (§ 12, `[THURGOOD R5]`); the item that each fix closes says so. Two consult widenings and one scoping go to Peter as F-16 and F-17 rather than being folded, because they go beyond his words.
   - At R4: "a doc split is bigger than a listing and widens #895" (the author's own residual on Item 8's vehicle). Each split moves text verbatim, adds no seat, and merges before the application PR, so no file is ever listed to the wrong seat; the edit sites are written out (sites 13–21). Carrying a line only after re-checking it against code caught one false line before it travelled (Item 7, the 119 Decision 4a path). The author's consult was wrong once (a Spec 133 citation that does not exist) and is corrected in Item 8.
 - **Surviving**:
   1. **Cost for a question practice settled.** Thirteen owner CORRECTIONs merged without this ballot. It buys decidability and Kiro enforcement at the price of 80 first signatures as ruled, nine unit re-confirms and re-signs (and Item 8's one overlay unit), and lock slots for the application PR and the Item 7 and 8 PRs. The cheaper option is one owner table that every charter cites. It would not be enforced, and the generated "treat paths outside this set as read-only" sentence would stay false.
   2. **Behavioral scope stays behavioral on Claude Code.** Write scope there is a sentence, not a gate. Kiro enforces the list; CC does not, and F-12 (a) reads it monthly, after merge.
   3. **Concentration.** As ruled, the author gains the register (F-5), the signing brief (F-7) and Process-Orchestration-Model-Selection (F-9), and under F-12 (a) the read that checks every seat's CORRECTIONs. Item 7 also moves text into his own MCP-Relationship-Model. With F-8 at Ada this is smaller than at draft, but most of the Civitas text Stacy audits against still sits in one seat.
-  4. **Items 7 and 8 were drafted after the required reviewer's round.** Peter approved them in principle without their text, and no seat has read the drafted sites. They also add two lock-carrying PRs before the application PR, which delays the class fix.
+  4. **Items 7 and 8 were drafted after the required reviewer's first round.** All seven seats read them at R5 and found five defects that would have shipped (two dangling Reference pointers, a stranded `(§ Platforms)`, a wrong pointer, an unsupported claim) plus a wrong signing act and a rule-9 authorship error; all are fixed. What survives: the round was one pass, so a defect of the same class may remain, and the two items still add lock-carrying PRs before the application PR, which delays the class fix.
   5. **The narrow split fixes one journey, not the guide.** The guide stays about 10,000 words, with section consults for six seats besides its owner, and Lina's discovery point (a long doc that half-matches component questions) is not addressed. The by-owner-lines carve would address more of it, at the cost of cross-doc pointers that every seat but Lina found not worth it.
 
 ## 12. Review round record
@@ -906,9 +929,159 @@ Peter asked for both consults on 2026-11-28 (§ 13: F-4, "Yes, run the consult, 
 - **Kenya, Data and Sparky** are named as § "Platforms" section consults, on Ada's and Thurgood's naming. None of the three was in this consult.
 - **The author's own consult**: its Spec 133 L38 citation does not exist (Item 8); corrected.
 
+### Round 4 — the R5 review of Items 7 and 8 (read at `8b61a23ad`), spliced byte for byte
+
+The orchestrator routed one round on Items 7 and 8 after R4, to Stacy as required reviewer, to Ada, Lina and Leonardo for their docs, and to Kenya, Data and Sparky to confirm or decline their § "Platforms" consults. Each entry below is spliced byte for byte from its file in the orchestrator's folder (sha256 prefix in brackets). All seven say they can ratify, as drafted or with the fixes they name; none says it cannot.
+
+Files: `stacy-895-r5.md` `60c8bb1e9e355d10…`; `ada-895-r5.md` `b6fe6a395bda7a0d…`; `lina-895-r5.md` `26a7192457d6e83d…`; `leonardo-895-r5.md` `ab7ff221a792b343…`; `kenya-895-r5.md` `bbf08938607c27f2…`; `data-895-r5.md` `f64e4442dabda231…`; `sparky-895-r5.md` `29b88c0bc2189960…`.
+
+#### [STACY R5]
+
+Read at `8b61a23ad`; line numbers at `ff0d3ff67`. Everything below is *verified* unless marked otherwise.
+
+**Items 7 and 8, sites 13–21**
+1. **Site 17.** The guide's Reference has two more pointers into the moved text: L445 (`see "Product Tokens"`) and L487 (`see "Specifying screens (Product MCP)" below`). Item 8 lists only L343, L349, L350 and PTG L60. `walkthroughPointerViolations` reads only the walkthrough span, so both pointers would dangle and nothing would flag them. Fix: a new site 17 (i) that rewrites both in the `product-screen-spec-guide § "…"` form. Item 8 should then count five lines.
+2. **Site 16.** The moved L758 says `(§ Platforms)`, the guide's install-region section. The new doc has no such heading, and the byte-for-byte rule forbids a fix. Fix: one named exception, `(designerpunk-integration-guide § "Platforms")`.
+3. **Site 14 (f).** "with `platform` in the bullet before last" is wrong. After the insert, the bullet before last is the new "Covers components only" bullet. Edit (e) is to L83. Fix: "in the `ApplicationSummary` bullet".
+4. **Site 14 (g).** Carried line 7 does not verify "(higher-contrast, accessibility-compliant)", and the test it cites has `base` equal to `wcag` (`tool-boundary.contract.test.ts` L272). Fix: drop it or cite a referent. The substance is Ada's call.
+5. **Site 21.** Under `.kiro/issues/README.md` rule 9, only a record's owner authors its body. Thurgood filing a record that Leonardo owns is a claims-pass finding. Fix: Leonardo authors it in his own commit. His write scope covers it, and it is not a charter file, so F12′ is unaffected. Also name the seat that deletes the stub at 17.0.0; the guide will be Ada's by then.
+
+**§ 10.** I agree that `install-doc.test.ts` is not a registered instrument. It appears in no row's `checks` and is not in `in-lane-guards.json`. `console-fail-root-lanes` covers "every root-lane test file", but it does not reach this file: `scripts/jest.config.js` loads no console-fail setup. Nothing goes to Peter. One gap: the `law-ratified` line covers only the application PR, but the PRs for Items 7 and 8 also carry LAW lines, the new file's line among them. Fix: name those PRs in the line. *Unverified*: the governance-examples digest, which I did not reproduce. The not-in-scope form does not require one.
+
+**§ 13.** The transcription is byte-identical to `peter-895-forks.md` (sha256 matches, same order). But the F-8 line at 19:58:02 contains a "Narrow means: …" paragraph that is not marked as text Peter saw or as the orchestrator's gloss. "What the rulings decide" rests on it for two limbs: Ada's generate/validate consult, and the MCP query reference staying. Fix: the orchestrator says which it is. If Peter did not see it, mark it as gloss and list those two limbs as new text for his ratification read.
+
+**§ 3.2.** The counts are right. There are 84 files at all three SHAs, and the map divides them exactly, with nothing missing and nothing counted twice. That gives 27/32/19/3 listed and 4 unlisted. The 80 new entries are right too: Lina's file is the only governance entry already listed.
+
+**F-13–F-15.**
+- **F-13** is a recommendation, since no seat holds (b). What it leaves out: choosing (b) breaks Ada's condition for F-4 and reopens MIG's placement. Fix: say so.
+- **F-14** is a real fork, but "later" has no record. A retitle has no EXECUTION clause and corrects no falsehood (the description is already DTCG-only), so it is LAW and Peter's to rule, not "her call". Fix: (a) files an Ada-owned record with a trigger.
+- **F-15** is not a fork. "Reactive only" binds Leonardo too, so its counter-argument ("his call") contradicts its own ground. Fix: drop it, and name a missed query as the trigger for an alias.
+
+**Additions beyond Peter's words.**
+- **The § "Platforms" consults** fall inside F-1 (A) and F-8's "consults by section", on condition that Kenya, Data and Sparky confirm this round. A seat that declines is dropped.
+- **The stub, its `tag:v17.0.0` record and its 17.0.0 LAW deletion** go beyond F-8's four points. They need no separate ruling, but mark them as an addition, as Items 4–6 are, and name them in the ratification ask.
+
+**Can ratify with the fixes above**: none of them changes a ruling. Fixes 1, 2 and 5 stop a falsehood or a rule-9 finding from shipping.
+
+#### [ADA R5]
+
+Read at `8b61a23ad`, sources at `ff0d3ff67`. Every premise below is *verified* by reading the file at that commit unless it is marked *unverified*.
+
+**1. Site 13** is sound. Deleting L31–157 leaves L29's `---` and then L158. The token lines MIG has (L106–130) are all in MRM L86–108 except L124's last two sentences, and line 7 carries those.
+
+**Site 14 (g)**. The parenthetical "(higher-contrast, accessibility-compliant)" is not borne out by the code. In `ColorTokens.ts` most primitives have `wcag` equal to `base`. Where they differ, `wcag` is lighter in both modes (for example `rgba(58, 58, 69, 1)` → `rgba(82, 82, 92, 1)`), which lowers the contrast on a light surface. "Compliant" also implies that `base` is not, which goes against Core Goals' WCAG 2.1 AA. **Fix**: carry the line as "Each mode carries a `base` and a `wcag` value, both colours, not contrast ratios." The `TokenRefResolver` sentence is true as written: L111 returns the chased value as it is. A second point, which is optional: L104's "for theme-varying tokens" is too narrow. The resolver bundles any token that chases to a colour primitive (L98, L111), and the live server returns the bundle for `gray300`. **Fix** in the same hunk: "for a colour token".
+
+**2. F-13**: I agree with the recommendation, no. The live application MCP here serves `oklch(…)` for `gray300`, while `ColorTokens.ts` holds `rgba` at both `ff0d3ff67` and `origin/main`. The cause is *unverified*, but a concrete value has already drifted. **F-14**: this is Peter's call, not mine, because his F-4 item 3 held renames. Under (a), file a record owned by Ada with `**Trigger**: tag:v17.0.0`, so the retitle does not linger.
+
+**3. Site 17** misses two pointers in text that stays with me. Neither is in the walkthrough span, so site 20's guard catches neither:
+- L445 `(see "Product Tokens")`. **Fix**: change it to `(see product-screen-spec-guide § "Product Tokens")`.
+- L487 `(see "Specifying screens (Product MCP)" below)`. This pointer dangles, and "below" becomes false. **Fix**: change it to `(see product-screen-spec-guide § "Specifying screens (Product MCP)")`.
+
+**Site 16**: L758, in the moved Generation paragraph, says `(§ Platforms)`, and that resolves to nothing in the new doc. **Fix**: allow one named exception to byte-for-byte, `(designerpunk-integration-guide § "Platforms")`. The same sentence's "a theme type `generate` does not emit" is false. The guide's own § "Platforms" says `generate` writes `DesignerPunkTheme` and `LocalDPTheme`, and `SwiftEmitter.ts` L58 extends `DesignerPunkTheme`. **Fix**: add it to § 8's CORRECTION list. The record I owe for § 8's guide items has not been filed yet. I file it when briefed.
+
+**Sites 18 and 20** are sound. Site 20's new form gets the rewritten pointers checked, which today's rule would skip.
+
+**4. Consult scope**: I need the whole of § "Product Tokens" except the YAML example's fields:
+- the opening definition, which is Token Governance's definition of a system token;
+- Configuration, because `productTokens` sits in `defineConfig`, which is in my scope;
+- Generation and Validation;
+- the MCP-query line, whose "resolved system token values" is the same resolver claim as site 14 (g).
+
+This goes beyond Peter's "generate/validate lines", so it needs his word. Surviving counter-argument: every edit Leonardo makes to that section becomes a two-seat change. The section is 45 lines and is rarely edited.
+
+**Can ratify with the fixes above.** The three pointer fixes keep Item 8's move from leaving dangling references. The wording fix to site 14 (g) keeps an unsupported claim out of MRM.
+
+#### [LINA R5]
+
+**Premises.** All *verified* at `8b61a23ad`, whose `governance/` and `application-mcp-server/src/` equal `ff0d3ff67`'s. `QueryEngine.ts` L279 and L299 are the `platform` filter. L289 filters only the component map; patterns are in a separate map, reached only by `getPattern`.
+
+**1. Site 14 (e).** Correct, against MIG and the code. `purpose` is a substring filter, so it is rightly left out. No fix.
+
+**2. Site 14 (f).** The text is true, but the pointer misreads once applied. After the insert, the `platform` bullet (L83) is the third of six, not "the bullet before last". The bullet before last is the new "Covers components only" bullet, which the pointer does not claim. **Fix**: ``with the bullet above it, and `platform` in the `ApplicationSummary` bullet``.
+
+**3. Site 15.** Correct. But Item 8 makes L283 false: it describes its target as holding "Product MCP setup", and that setup moves to Leonardo's doc. **Fix**: in § 8 and Item 7's "Not in this item", my CORRECTION bullet adds "and L283's 'Product MCP setup'". Same PR as the dead path.
+
+**4. Sites 13 (a) and 14 (a)** send readers to my guide for "each tool's parameters". There, `find_components` (L130–152) has no `keyword`, `context` or `limit` parameter. It gives the return type as `ComponentCatalogEntry[]` (the code returns `ApplicationSummary`) and claims a purpose ranking the filter does not do. I will open that CORRECTION before Item 7's PR merges, so the new pointers do not land on a stale contract. § 8 records the sequence; no other text changes.
+
+**5. § 8 dropped one of my named CORRECTIONs.** My cross-read named the Integration Guide's L1021 `find_components({ context, purpose, platform })`, which has no `keyword`. **Fix**: add it to the Integration Guide bullet: Ada's, with Lina consulted, referent `application-mcp-server/src/index.ts` L111.
+
+**6. My consults in § 3.5.** Both are right as far as they go. I ask for two additions; Peter decides:
+- **New doc**: the `_componentGaps` paragraph in § "Writing Screen Specs" (guide L815). It restates the gap-detection fact (L684) I am consulted on; a hunk to one alone could make them disagree.
+- **Integration Guide**: § "Walkthrough: See DesignerPunk working", in its "What the agent does" and "How you know it worked" bullets. They give `find_components({ context: "forms" })` and name `Input-Text-Base` and `Button-CTA` as results; no seat is consulted on them. Both come back from the live index today.
+
+**Can ratify with the fixes above.** Finding 2 is a wrong pointer that would be applied verbatim, and finding 5 drops a CORRECTION the record should carry. Findings 3, 4 and 6 change no ruling.
+
+#### [LEONARDO R5]
+
+Read at `8b61a23ad` (the ballot) and `ff0d3ff67` (the files it cites), by `git show`. No commits. *Verified* means read or scripted at those SHAs.
+
+**Q1. Site 16 and site 17 (f).**
+- Filename and id: confirmed, `product-screen-spec-guide`. It is kebab-case (Convention 3), and `name:` slugs to the id (Convention 1). The metadata form is confirmed too.
+- **Site 16, the opening paragraph.** It places setup in § "Walkthrough: Specify your first screen", but setup is in the install region. Fix, in my wording: "This guide is the screen-specification reference for a product repo: the format the Product MCP reads, and the tools that read it. Setting up the repo is the install region of [DesignerPunk Integration Guide](designerpunk-integration-guide), and a first screen is its § "Walkthrough: Specify your first screen"." The pointer stays as it is. `**Purpose**:` gains "the Product MCP's tools and the governance gradient", to match `description:`.
+- **Site 16, a pointer the byte-for-byte move breaks.** *Verified*: guide L758 (moved; § "Product Tokens", **Generation**) says "(§ Platforms)". `## Platforms` (L114) stays in the guide. `walkthroughPointerViolations` scans only the walkthrough span (test L703–719), so nothing catches the break. Fix: site 16 makes one exception in the text, `(§ Platforms)` → `(designerpunk-integration-guide § "Platforms")`, under the moved pointer, with Ada consulted because the paragraph is hers. I grepped the moved text by script for every heading that stays in the guide and found no other.
+- Site 17 (f): confirmed.
+
+**Q2. Site 19.** The new text is true: the tree, with flows and verticals, moves with the section (*verified*). I re-confirm its substance. **The signing act it names is wrong.** *Verified*: the overlay pin `sha256:3bfa452c…` equals the canonical unit's `canonicalHash` on both my sheets (confirmations L129, signatures L178), and `derive.ts` L196 checks each pin against its canonical unit. Editing the overlay body moves only `renderedHash`. Fix site 19, Item 8 "Who, and when" and § 6 to say: the pin does not move, no re-confirmation is owed, and I **re-sign**. The precedent is the "only `renderedHash` moved" shape (signatures L97), not confirmations L65.
+
+**Q3. The removal record.** `tag:v17.0.0` fires only after 17.0.0 has shipped, so the record can lapse but never prompts the deletion in time. *Verified*: `issues-owned.sh` prints nothing for it until the tag exists. Fix: use `release:17.0.0:phase-1`, which prints `due:17.0.0` and is read at that release's walk. The record also names Ada as consulted, because the stub is in her guide.
+**F-15**: I accept the recommendation. Both terms are already in the title or a heading, and the convention binds me too.
+
+**Q4.** Leaving out the merge of the example queries with the table is acceptable. A byte-for-byte move can be checked. Leaving out a charter route is also acceptable: after site 19, the consumer charter's Step 3 names `product-screen-spec-guide` directly, and in this repo there is no `product/`. I need nothing added.
+
+**Can ratify with the fixes above.** None of them changes what Peter approved. The site 19 fix corrects which signing act is owed.
+
+#### [KENYA R5]
+- **Confirm the § "Platforms" consult on the Integration Guide, scoped to § "iOS" and the Native status note's iOS lines (§ 3.5).** I am the seat that can falsify an iOS fact there: the 18.0 deployment target, the `DesignerPunkTheme` extension for product tokens, and the pinned-error wording.
+- *Verified* (read at `8b61a23ad`): site 17 (a)–(h) edits only L343–351 in the walkthrough, the L421 `## Reference` intro, the L673–982 block, § "Product MCP" and `Last Reviewed`. It does not touch § "Platforms" (`### iOS`, L168 onward) or § "Walkthrough: Build for iOS or Android" (L415), so Item 8 changes nothing I ship and the consult owes me no hunk today. The consult covers later hunks.
+- *Verified*: the iOS section's one product-token line (the `ProductTokens.ios.swift` extension on `DesignerPunkTheme`) stays in the Integration Guide. Leonardo's new doc takes the screen-spec block and the Product MCP table. If a later edit moves that line to the new doc, I would want to see the hunk, because I would have to check the iOS claim there.
+- Nothing is wrong or unclear to me in Items 7 and 8. I did not read the whole ballot beyond § 3.5, § 12 and site 17.
+
+**Can ratify as drafted.** The consult line fits my seat and site 17 leaves my section unchanged.
+
+#### [DATA R5]
+- **Confirm.** I accept the § "Platforms" § "Android" consult on the Integration Guide (§ 3.5). *Verified* at `8b61a23ad`: Item 8 moves only L673–982 and L1056–1073 and edits L343, L349, L350, L421 and the stub (site 17). Android's § "Platforms" § "Android" (L181 onward: the `DesignTokens.android.kt` lines, `LocalDPTheme`, the reserved Kotlin packages) is untouched, so nothing I ship changes. I read the consult as owed only for a hunk inside § "Android" and not for the guide as a whole, as § 3.5 says ("Where a consult names sections, a hunk outside them owes none").
+
+**can ratify as drafted** for my part: no Android text is in any moved or re-pointed hunk.
+
+#### [SPARKY R5]
+
+- **Confirm.** I accept the § "Platforms" § "Web" section consult on the Integration Guide (§ 3.5), as Ada's and Thurgood's naming has it. I have no charter claim on the file. Treat the consult as a read of the Web section when someone edits it.
+- **Premise *verified* (read at `8b61a23ad`).** Site 17 does not touch § "Web". The section is L118–168 of the guide, and a grep of it for screen, product, "Writing Screen Specs", "UI Tree", "One-off" and "Governance Gradient" finds only "Web products are supported." (L124). None of the moved text (L673–982, L1056–1073) is cited from it, and none of the stub or pointer rewrites (a)–(g) lands in it. Nothing I ship changes.
+
+**Can ratify as drafted.** The Web section is outside every Item 8 hunk, so my consult costs nothing now and applies only to later edits.
+
+#### [THURGOOD R5] — author incorporation, 2026-11-28T21:56:06Z
+
+Every premise below was re-checked at `ff0d3ff67` unless it says otherwise.
+
+**Fixes adopted** (none changes a ruling):
+- **L445 and L487** (Stacy 1, Ada 3): site 17 (i) re-points both. Item 8 now counts five guide lines plus PTG L60. Verified: L445 reads `(see "Product Tokens")`, L487 `(see "Specifying screens (Product MCP)" below)`.
+- **L758's `(§ Platforms)`** (Stacy 2, Ada 3, Leonardo Q1): site 16 names it as the one exception to byte for byte, Ada consulted. Verified: `## Platforms` is L114 and stays.
+- **Site 14 (f)** (Lina 2, Stacy 3): the pointer now reads "with the bullet above it, and `platform` in the `ApplicationSummary` bullet", Lina's wording.
+- **Site 14 (g) and carried line 7** (Ada 1, Stacy 4): "(higher-contrast, accessibility-compliant)" is not carried; the line reads "both colors, not contrast ratios". The author judged the spelling: "colors", to match MRM. Ada's L104 wording is site 14 (g2), marked optional and named in the ratification ask.
+- **Site 19, Item 8 and § 6** (Leonardo Q2): no re-confirmation is owed; Leonardo re-signs, on the `signatures/leonardo.md` L97 precedent. Verified: the pin `3bfa452c…` equals `canonicalHash` at `confirmations/leonardo.md` L129 and `signatures/leonardo.md` L178.
+- **Site 16** (Leonardo Q1): his opening paragraph and `**Purpose**:` wording, committed with credit. Filename, id and metadata confirmed.
+- **§ 8** (Lina 3, 4 and 5, Ada 3): Lina's L283 "Product MCP setup", her fuller `find_components` list and her sequencing (she opens her CORRECTION before Item 7's PR merges, also in Item 7's "Not in this item"); the guide's `find_components` row, with its owner (Ada) and referent. Lina cites it as L1021; at `ff0d3ff67` it is L1022, and the ballot says so. Ada's L758 "a theme type `generate` does not emit": its owner after the move is Leonardo, with Ada consulted as the referent's owner; that is the author's judgment of ownership, since the line moves.
+- **§ 10** (Stacy, § 10): the `law-ratified` line now names the Item 7 and Item 8 PRs. Stacy agrees `install-doc.test.ts` is not a registered instrument, so nothing goes to Peter there. She did not reproduce the governance-examples digest; the not-in-scope form does not require it.
+- **Site 21 and README rule 9** (Stacy 5, Leonardo Q3): Leonardo authors the removal record in his own commit, with `release:17.0.0:phase-1` and Ada consulted. Ada deletes the stub at that release, as a PRE-DECLARED EXECUTION this item names (R4 called the deletion LAW, which was wrong once the ballot names the edit), with Leonardo consulted.
+- **The addition** (Stacy, "Additions"): the stub, its record and its deletion are marked as an addition beyond F-8's four points and named in the ratification ask. The § "Platforms" consults are inside F-1 (A) and F-8, now that Kenya, Data and Sparky confirmed.
+- **§ 13** (Stacy, § 13): the orchestrator's correction is carried, and the sha256 updated. The two limbs Stacy flagged rest on lines Peter saw at 19:47:53Z, so they are not new text for his ratification read.
+
+**Fork forms** (the drafter's call, each on Stacy R5):
+- **F-13** becomes a recommendation: no seat holds the other option, and taking it would break Ada's F-4 condition.
+- **F-14** stays a fork, now stated as LAW and Peter's. Its option (a) files an Ada-owned record. Ada offered `tag:v17.0.0`; Leonardo's reasoning about `tag:` tokens applies to it too. The trigger is the owner's, so both are carried.
+- **F-15** is not a fork: Convention 4 binds Leonardo, who accepts. A missed query triggers an alias.
+
+**New forks** (beyond Peter's words, so written as forks, not folded in): **F-16**, Ada's wider Product Tokens consult; **F-17**, Lina's two consult additions and Kenya's Native status lines. Kenya's confirmation scopes her consult to § "iOS" and the Native status note's iOS lines. The note sits under § "Android" (L194), so that part goes beyond § 3.5; the author carries it as F-17 (c) rather than reading it into her confirmation.
+
+**Confirmations** (Kenya, Data, Sparky): each confirms its § "Platforms" consult. Each verified that Item 8 leaves its section untouched, so no hunk is owed to it today. Data reads his consult as owed only for hunks inside § "Android", which is § 3.5's rule.
+
 ## 13. Rulings (Peter)
 
-**Source.** Peter's answers to F-1 to F-12, received 2026-11-28 in the orchestrator's session, each with the orchestrator's `date -u` time at receipt. They are carried below exactly as the orchestrator's record `consults-2026-11-27/answers-865-866/peter-895-forks.md` writes them (sha256 `69bf9b8e0ebf81e7a6d02d8f8ef8c45b3a25e5e19edd0c2148a14fbd6360991f`), line for line and in the order received, including the orchestrator's text that an answer responds to wherever the answer is not a bare letter. Text in that record that is not Peter's is the orchestrator's framing, as the record marks it. Recorded at `[THURGOOD R4]`.
+**Source.** Peter's answers to F-1 to F-12, received 2026-11-28 in the orchestrator's session, each with the orchestrator's `date -u` time at receipt. They are carried below exactly as the orchestrator's record `consults-2026-11-27/answers-865-866/peter-895-forks.md` writes them (sha256 `6c42ba856badd5efd7221315ab9f7970cdd47d2c9459ae1166482265797641db`, the record as it stands after its correction section was added at R5; at R4 it was `69bf9b8e…`), line for line and in the order received (the correction's `##` heading is set as `####` here, so it sits inside this section; nothing else differs), including the orchestrator's text that an answer responds to wherever the answer is not a bare letter. Text in that record that is not Peter's is the orchestrator's framing, as the record marks it. Recorded at `[THURGOOD R4]`; the correction carried at `[THURGOOD R5]`.
+
+**Read the F-8 line at 19:58:02Z with the correction at the end.** Its "Narrow means: …" paragraph is the orchestrator's paraphrase, not text Peter saw word for word (Stacy R5 asked; the orchestrator's correction answers). The text Peter answered "As recommended" to is the orchestrator's message of 2026-11-28T19:47:53Z, whose relevant lines the correction quotes verbatim. The two limbs Stacy flagged rest on those lines: Ada's consult ("with Ada consulted on the `generate` and `validate` lines") and the query reference staying ("the MCP query reference stays until every tool it lists has a home in an owner's doc"). The line ranges and the doc name are the drafter's detail, as the correction says.
+
 
 - F-1: received 2026-11-28T19:07:39Z — "(A), keep consults in the ballot"
 - F-2: received 2026-11-28T19:09:52Z — "(A)"
@@ -929,15 +1102,27 @@ Peter asked for both consults on 2026-11-28 (§ 13: F-4, "Yes, run the consult, 
 
 All twelve forks are now answered. Peter has ruled on the forks and approved Items 7 and 8 in principle. He has not yet seen or ratified the drafted text of Items 7 and 8, or the ballot as a whole.
 
+#### Correction to the F-8 entry above (orchestrator, 2026-11-28, after Stacy's R5 question)
+
+In the F-8 entry, the paragraph "Narrow means: …" is the orchestrator's paraphrase. It is not text Peter saw word for word. Every point in it does rest on text Peter saw, in the message he answered with "As recommended": the orchestrator's message of 2026-11-28T19:47:53Z (from the session transcript). The relevant lines from that message, verbatim:
+
+- "**Narrow** moves only Leonardo's product and screen-spec block, plus the Product MCP table, into a new doc he owns. Everything else stays in the guide under Ada, with consults by section."
+- "**Either way:** the MCP query reference stays until every tool it lists has a home in an owner's doc. Six tools appear nowhere else."
+- "**3. Where Product Tokens goes.** Every seat can live with **Leonardo's new doc**, with Ada consulted on the `generate` and `validate` lines."
+- "**4. Vehicle.** All four want the split to go into #895 as Item 8. That means one charter edit and one signing round, not two. Once the split is ruled, Ada owns the guide."
+- "**1. Re-rule PR-1.** On 2026-10-03 you ruled \"one document, with a marked install region\". Splitting the guide reverses that ruling, so the decision needs to name PR-1."
+
+The line ranges "L673–982" and the doc name are not in that message. They are the drafter's detail.
+
 **What the rulings decide** (the author's reading; each is applied in the body and marked **Ruled** in § 5):
 - **F-1** (A): all six files listed to their owners with § 3.5's consults; consults stay in this ballot.
 - **F-2** (A), **F-3** (A), **F-6** (A), **F-10** (A): as recommended.
 - **F-4**: component-mcp-query-guide to Lina with its consults; MCP-Integration-Guide to Ada, provided the split (Item 7) happens first.
 - **F-5**: (A) with Stacy's condition. **F-7**: (A) with Stacy's consult.
-- **F-8**: the orchestrator's four-point recommendation: PR-1 re-ruled, the narrow split, Product Tokens in Leonardo's doc with Ada consulted on its generate and validate lines, shipped as Item 8; once the split is ruled, Ada owns the guide, with consults by section.
+- **F-8**: the orchestrator's four-point recommendation of 19:47:53Z, on the verbatim lines in the correction: PR-1 re-ruled, the narrow split, Product Tokens in Leonardo's doc with Ada consulted on its `generate` and `validate` lines, the MCP query reference kept until every tool it lists has a home, shipped as Item 8; "Once the split is ruled, Ada owns the guide", with consults by section.
 - **F-9**: the revised answer governs: Process-Orchestration-Model-Selection to Thurgood; the other three files unlisted.
 - **F-11** and **F-12**: (A), read as (a).
 - **Item 7**: approved in principle, with cross-linking at the author's judgment.
 - **The unlisted set** (§ 3.4): `governance/release-management-system.md`, `governance/AI-Collaboration-Framework.md`, `governance/technology-stack.md`, `governance/a-vision-of-the-future.md`.
 
-**Not yet ruled**: the text of Items 7 and 8, forks F-13 to F-15 (new at R4), and the ballot as a whole. The Status line stays DRAFT until Peter reads the finished ballot and ratifies it.
+**Not yet ruled**: the text of Items 7 and 8; forks F-14, F-16 and F-17; the addition beyond F-8's four points (the transition stub, its removal record and its 17.0.0 deletion); site 14 (g2), Ada's optional wording; and the ballot as a whole. The Status line stays DRAFT until Peter reads the finished ballot and ratifies it.
