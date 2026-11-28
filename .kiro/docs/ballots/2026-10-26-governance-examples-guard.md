@@ -84,7 +84,7 @@ Lina's text, byte-exact, from [LINA R1] items 1, 2 and 4 (L-1, L-2, L-3, the F-2
   - **Ada's 56**: `.kiro/issues/2026-10-25-token-docs-unvetted-name-hits.md`, whose vetted list is appended in `7442591a4` (her R-6).
   - **Lina's**: CDG L576, L956 and L1108 go to the CDG record, after her append (her R-f). Blend L88, Layering L76, and Token-Resolution-Patterns L204 and L247 go to Ada's record.
   - **Mine**: TDS L1556, L1583, L1620, L1659, L1884 and L1902, homed in a rule-10 record I file before the build PR.
-- **A baseline header (Stacy S-8)**: `adopted: <sha> <date>; entries: <N> (token-name <a>, declared-path <b>, shape <c>, import <d>)`. The test asserts that the entry count is at most the adopted count.
+- **A baseline header (Stacy S-8)**: `adopted: <sha> <date>; attribute half adopted: <sha> <date>; entries: <N> (token-name <a>, declared-path <b>, shape <c>, import <d>, tag <e>, attribute <f>, value <g>, css-self-reference <h>)`. The test asserts that the entry count is at most the adopted count. *(amended 2026-11-28 by ballot 2026-11-08-governance-examples-guard-attribute-predicate item 2, EXECUTION: that ballot gave both after-texts and its site 1a did not list § 8.6; prior text at e91332d94)*
 - **What is mechanical**: a new hit not on the list fails, and an entry that no longer fails is stale and fails. So the fixing PR removes its own entry.
 - **What is not**: growth of the list. A PR that adds an entry and raises the baseline turns its own hit green. **Growth is detectable, not preventable** (Stacy S-8; F-4, Peter: detect), and the text says so rather than "the list only shrinks".
 - **"Adopted", for the RELEASE pass (Stacy S-9)**: the register row reads `armed` at the build PR's merge M, **and** `pending.json` at M carries the baseline header. At each RELEASE phase 1 the pass reads:
@@ -651,12 +651,14 @@ A marker on the line directly before a fence covers that one fence. A marker pla
 
 ### 8.6 The report line and the pending-list header
 
+*(amended 2026-11-28 by ballot 2026-11-08-governance-examples-guard-attribute-predicate item 2, EXECUTION: that ballot gave both after-texts and its site 1a did not list § 8.6; prior text at e91332d94)*
+
 ````
-<N> candidates; <R> resolve (<k> key, <c> channel, <n> namespace, <d> dtcg-path, <g> glob); <f> file names; <dp> declared paths (<dpr> resolve); <s> token-file shapes (<sr> pass); <i> import lines (<ir> type-check); <M> opted out (<gn> generic, <cn> consumer; <K> would fail if read); <P> pending
+<N> candidates; <R> resolve (<k> key, <c> channel, <n> namespace, <d> dtcg-path, <g> glob); <f> file names; <dp> declared paths (<dpr> resolve); <s> token-file shapes (<sr> pass); <i> import lines (<ir> type-check); <t> tags (<tr> registered); <a> attributes (<ar> pass); <v> enumerated values (<vr> pass); <cs> css self-references; not read: <nr> of <tt>; <M> opted out (<gn> generic, <cn> consumer; <K> would fail if read); <P> pending
 ````
 
 ````
-adopted: <sha> <date>; entries: <N> (token-name <a>, declared-path <b>, shape <c>, import <d>)
+adopted: <sha> <date>; attribute half adopted: <sha> <date>; entries: <N> (token-name <a>, declared-path <b>, shape <c>, import <d>, tag <e>, attribute <f>, value <g>, css-self-reference <h>)
 ````
 
 ### 8.7 `.github/in-lane-guards.json`, the added entry (P1b additive)
