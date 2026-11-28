@@ -10,8 +10,11 @@
  * COLOR TOKENS (Spec 046 Task 8.2):
  * Badge notification color tokens now reference semantic tokens from the Rosetta System
  * semantic layer (color.feedback.notification.*) instead of primitive tokens directly.
- * This aligns with the architectural decision that color tokens require the semantic
- * token pipeline, as the defineComponentTokens() API only supports numeric values.
+ * This follows Spec 046's decision to reference semantic color tokens. Component
+ * color tokens are not supported across platforms today (see
+ * .kiro/issues/2026-11-27-ios-component-token-type-map-breaks-six-families.md).
+ * The defineComponentTokens() API itself accepts any family; DesignerPunk's own
+ * component tokens use only spacing, sizing and borderWidth.
  * 
  * Semantic Token References:
  * - notification.background: References color.feedback.notification.background (pink400)
@@ -35,9 +38,12 @@
  * family, which are defined in src/tokens/semantic/ColorTokens.ts.
  * 
  * Architectural Decision (Spec 046 Task 8.2):
- * The defineComponentTokens() API only supports numeric values (spacing, sizing), not
- * color tokens. Color tokens require the semantic token pipeline. Therefore, component
- * color tokens reference semantic tokens instead of primitives directly.
+ * The defineComponentTokens() API accepts any family, and DesignerPunk's own component
+ * tokens use only spacing, sizing and borderWidth. Component color tokens are not
+ * supported across platforms today (iOS, Android and web; see
+ * .kiro/issues/2026-11-27-ios-component-token-type-map-breaks-six-families.md).
+ * Spec 046 therefore chose to have these component color tokens reference semantic
+ * tokens instead of primitives directly.
  * 
  * Token Structure:
  * - notification.background: Background color for notification badges
