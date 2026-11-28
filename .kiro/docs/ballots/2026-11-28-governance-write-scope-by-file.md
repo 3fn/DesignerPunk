@@ -1,6 +1,6 @@
 # Ballot Measure: each seat's owned governance docs, listed by file in its write scope, and the Ballot Measure Model text that matches
 
-**Date**: 2026-11-28 (drafted from 2026-11-28T13:12:58Z, `date -u`; R1 folded at `[THURGOOD R2]`, 2026-11-28T13:25:04Z)
+**Date**: 2026-11-28 (drafted from 2026-11-28T13:12:58Z, `date -u`; R1 folded at `[THURGOOD R2]`, 2026-11-28T13:25:04Z; Stacy R2 and the Data/Kenya cross-read folded at `[THURGOOD R3]`, 2026-11-28T13:37:34Z)
 **Drafted by**: Thurgood (Civitas steward; author of the edit-kinds ballot `2026-10-18-governance-edit-kinds`, whose CORRECTION row this ballot makes decidable, and of the six-roots ballot whose by-file form it reuses).
 **Status**: **DRAFT**. Nothing here is applied. A merge of this file's PR ratifies nothing; only Peter's dated words in this Status line do (`.kiro/docs/ballots/README.md` § "The Ratification Protocol").
 **Read at**: `origin/main` `31e2fe535` for every line number below. The branch was re-read at `e91332d94` after #872, #893 and #894 merged; none of them touches a charter or a cited line.
@@ -181,6 +181,8 @@ One sentence after the edit-kinds table makes the CORRECTION row's "the owner" d
 
 A CORRECTION or EXECUTION edit to a listed file that is embedded in a charter (every `governanceAsLaw` doc, and the always-set docs) changes generated outputs: `.claude/agents/**`, `.kiro/agents/**`, `canonical/_consumer-output/**`, `canonical/_fixture-output/**` and `canonical/generated.lock`, as #872 did (Ada R1). Without a rule, Item 2 grants an edit the seat cannot complete. The rule: **the same PR may carry the outputs the regeneration command produces from that edit, none edited by hand**. `122-diff-guard` decides that they equal what the generator renders from the PR's sources, and the PR body states the lock's `outputs` hash before and after (six-roots § 3.3). The outputs are not added to any `writeScope`, because a glob would also allow a hand edit.
 
+**A listed file that is an operative-set source** (added at R3; Stacy R2). One governance file is the `source` of an operative-set record: `governance/Component-Family-Navigation.md`, record `canonical/operative-sets/component-family-navigation.yaml`, confirmer Lina, units `#purpose`, `#key-characteristics` and `#family-overview:preamble` (verified at `e91332d94`: it is the only `governance/` source among the 17 records). A CORRECTION or EXECUTION in one of those units moves its `canonicalHash`, and the freshness sweep reds `122-diff-guard` until the confirmer re-confirms. Nothing regenerates that, and no list covers it. **The same PR carries the confirmer's re-confirmation of each moved unit**, in the confirmer's own commit, separate from the edit. That is a signing act, and signing acts need no grant (ballot `2026-10-01-signing-act-chain` M1), so this widens no scope. Lina is both the file's owner and its confirmer, so her CORRECTION there takes two commits: the edit, then her confirmation. F12′ is not in play: the doc reaches Lina's charter as a route (`lina.md` L126–129), not an embed, so the edit regenerates no `.claude/agents/lina.md`. A file added later as an operative-set source takes the same rule.
+
 ### Item 6 — [added at R2 — Peter rules, F-12] a reader for "the author is the listing seat"
 
 The ballot makes one new fact decidable: whether a PR's EXECUTION or CORRECTION line on a `governance/*.md` file was authored by the seat whose `writeScope` lists it. At draft it named no reader (Stacy R1, W-2). Stacy's governance-edit-kind read does not compare author with list, and on Claude Code nothing enforces scope. Under F-12 (a), Thurgood's monthly walk gains one read, in § "Trigger Types" (site 12): for every PR merged since the last walk that carries an EXECUTION or CORRECTION `**Edit kind**:` line on a `governance/*.md` file, compare the body's `Agent:` field with the `writeScope` that lists the file at the merge commit; and list every `governance/*.md` file that no `writeScope` lists and § 3.4's set does not name. A mismatch, or an unclaimed file, is a walk finding on the authoring seat. It reads records, never verdicts. Stacy's charter is not edited.
@@ -191,7 +193,7 @@ Each fork has the author's recommendation, the seats' positions at R1, and the c
 
 **F-1. Six files with an owner and a second seat on named sections.** Product-Token-Governance → Ada; platform-implementation-guidelines, cross-platform-vs-platform-specific-decision-framework, Web-Authoring-Standards, Component-Development-Guide → Lina; Product-Handoff-Protocol → Leonardo. Consults as § 3.5.
 - **Recommendation**: list each to its owner, with § 3.5's section consults. **Option B**: leave all six unlisted.
-- **R1**: every seat named agrees with the owner of each file. On PTG, Data asks that Data, Kenya and Sparky be consulted on § "Authoring Workflow" and § "System-First Value Selection"; **Kenya declines her consult** ("I do not need a consult on edits to them"), and Sparky raises no objection and asks for none. The author adds Data, as he asked for himself, and neither Kenya nor Sparky. PHP's source is corrected: Thurgood authored `997e9ac4a` (`070-agent-architecture/completion/task-4-completion.md` L7); it stays Leonardo's on his route and its substance.
+- **R1**: every seat named agrees with the owner of each file. On PTG, Data asks that Data, Kenya and Sparky be consulted on § "Authoring Workflow" and § "System-First Value Selection"; **Kenya declines her consult** ("I do not need a consult on edits to them"), and Sparky raises no objection and asks for none. The author adds Data, as he asked for himself, and neither Kenya nor Sparky. **Cross-read** (§ 12, `[THURGOOD R3]`): Data keeps his consult, Kenya declines hers, and each can live with the other's position; Kenya accepts the line if Peter wants all three named. PHP's source is corrected: Thurgood authored `997e9ac4a` (`070-agent-architecture/completion/task-4-completion.md` L7); it stays Leonardo's on his route and its substance.
 - **Surviving counter-argument**: a consult recorded in a ballot reaches a seat only through the PR body (Data R1, Sparky R1). Sparky would put his section names in the owner's charter instead; that makes each charter sentence longer and re-hashes more units, and the author does not recommend it.
 
 **F-2. `Test-Behavioral-Contract-Validation.md`** — both Lina's and Thurgood's charters route to it.
@@ -246,14 +248,14 @@ Each fork has the author's recommendation, the seats' positions at R1, and the c
 - **Recommendation**: (a), the rule, with `122-diff-guard` as its decider.
 - **Option (b)**: list the outputs in every seat's `writeScope`. That would allow hand edits to every seat's generated charter, so the author does not recommend it.
 - **Option (c)**: no rule; practice continues as in #550 and #872.
-- **R1**: Ada raised the gap and offered (a) or (b).
+- **R1**: Ada raised the gap and offered (a) or (b). **R2**: Stacy accepts (a) and not (b), because (b) allows hand edits of generated charters; she verified Item 5's decider (`guardedRoots()`, `generate.ts` L793–829, covers every output it names).
 - **Surviving counter-argument**: `.claude/agents/<seat>.md` is on F12′'s own-charter list. A seat that later signs in a range that also carries its own CORRECTION's regeneration reds the chain. That is a sequencing hazard for lock-carrying PRs, not a defect in the rule.
 
 **F-12. Item 6, who reads author-vs-list.** *(new at R2)*
 - **Recommendation**: (a), Thurgood's monthly walk reads it (site 12).
 - **Option (b)**: § 8 says the fact goes unread until a mechanical check exists, and a record charters that check.
 - **Option (c)**: a limb in `law-ratified`, which is a required check. That changes an instrument's rule, so it needs its own census and ballot.
-- **R1**: Stacy asks for a named reader or a plain statement, and asks that her charter not be edited. Both (a) and (b) meet that.
+- **R1**: Stacy asks for a named reader or a plain statement, and asks that her charter not be edited. Both (a) and (b) meet that. **R2**: she accepts (a) or (b).
 - **Surviving counter-argument**: under (a) the author reads the scope of every seat's CORRECTIONs, his own included, once a month, after merge. The read needs a credentialed `gh pr view`, as Stacy's does.
 
 ## 6. Signing, and F12′
@@ -554,6 +556,43 @@ Read at `74fe04340`; lines cited at `31e2fe535`.
 **Not adopted, with reasons**
 - Sparky's charter-level section names: they re-hash more units and lengthen each charter for a consult the PR body already carries.
 - Data's request to add Kenya and Sparky on PTG: their own entries decide their own consults.
+
+### Round 2 — required reviewer (read at `81607cc84`), spliced byte for byte
+
+#### [STACY R2]
+
+Read at `81607cc84`; its charters equal `31e2fe535`'s.
+
+1. **Conditions met.** W-1: 46 `owner:` fields, Thurgood 25, Stacy 12, Lina 5, Ada 4, re-counted at both SHAs. W-2: Item 6 names a reader; my charter is not edited. The § 8 caveat is in. Bound 1: the scoping sentence makes § "The Process" decidable for a listed file.
+
+2. **I accept Items 5 and 6**, with F-11 (a) and F-12 (a) or (b). Not F-11 (b): it allows hand edits of generated charters. Item 5's decider holds: `guardedRoots()` (`generate.ts` L793–829) covers every output it names; a wrong lock only forces a full run.
+   - **One gap of Item 5's class.** `governance/Component-Family-Navigation.md` is the `source` of `canonical/operative-sets/component-family-navigation.yaml` (confirmer Lina). A CORRECTION in its three units moves a `canonicalHash`, and the freshness sweep reds `122-diff-guard` until Lina re-confirms, in files no list covers and no regeneration produces. Name it in Item 5 or § 8.
+   - **What I sign**: Thurgood's `#the-process`, `#what-this-means-in-practice`, `#trigger-types` (F-12 (a)) and his 15 to 18 first signatures, all in Peter's sample. Item 5 adds no act of mine.
+
+3. **The census reproduces.** Seven `not in scope` lines in README L35's grammar; each instrument is named in a row's `checks`; no rule changes; `fired-records` is at L1216. The governance-examples guard does not load these sites.
+
+4. **For Peter: F-11 and F-12 only.** The Navigation gap is Thurgood's to draft; a fix that widens a grant rides Item 5's ruling.
+
+### Cross-read — Data and Kenya, on the PTG section consults
+
+Each seat appended a `## Cross-read` section to its own R1 file in the orchestrator's folder (`consults-2026-11-27/answers-865-866/data-ws-r1.md` and `kenya-ws-r1.md`). Those appendices are not spliced into Round 1 above, which holds the entries as first written; their final positions are quoted in `[THURGOOD R3]` below.
+
+#### [THURGOOD R3] — author incorporation, 2026-11-28T13:37:34Z
+
+**Stacy R2**
+- Conditions W-1, W-2 and bound 1 → she finds them met; nothing changes.
+- Items 5 and 6 → accepted with F-11 (a) and F-12 (a) or (b), not F-11 (b). Recorded in F-11 and F-12. The author's recommendations, F-11 (a) and F-12 (a), are unchanged.
+- The Navigation gap → folded into Item 5 as a second paragraph: the same PR carries the confirmer's re-confirmation of each moved unit, in the confirmer's own commit. That is a signing act and needs no grant, so it widens no scope and rides no other ruling. F12′ is not in play, because the doc is routed into Lina's charter, not embedded (`lina.md` L126–129).
+- What she signs, and the census → nothing to change; her reproduction is recorded here.
+
+**The Data/Kenya cross-read (one round, run by the orchestrator)**
+- Data, final position, verbatim (`data-ws-r1.md` § "Cross-read"):
+  > Final position: keep Data on the consult for PTG § "Authoring Workflow" and § "System-First Value Selection". Decisive reason: I author product tokens under those two sections, and an EXECUTION or CORRECTION hunk (not LAW, so no ballot consults all seats) can change what I must do or where it routes without anyone asking me. I can falsify those hunks. I can live with Kenya's position: she does not author product tokens under those sections, and each seat's own entry decides for that seat, as Thurgood R2 ruled.
+- Kenya, final position, verbatim (`kenya-ws-r1.md` § "Cross-read"):
+  > Final position: no consult for Kenya on Product-Token-Governance § "Authoring Workflow" or § "System-First Value Selection", and Thurgood R2's rule that a seat's own entry decides for that seat is right. Decisive reason: I only apply what Leonardo's spec and those sections say, and a change to what they require is LAW, which Leonardo's consult and Peter's merge already cover. I can live with Data's position: it costs me nothing if he is consulted, and his reading of those sections as binding all three platform seats is fair. If Peter wants all three named, I accept the line.
+- **Outcome**: no change. § 3.5 keeps Data, not Kenya, on PTG § "Authoring Workflow" and § "System-First Value Selection", as R2 had it. The two positions differ and neither seat objects to the other's. Under F-1, Peter may name all three platform seats; Kenya accepts that.
+
+**Sparky's request** (his section names in the owner's charter, not this ballot) stays not adopted. It is a difference from the author's recommendation, and Peter rules on it under F-1.
 
 ## 13. Rulings (Peter)
 
