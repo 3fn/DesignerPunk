@@ -281,6 +281,7 @@ All tools return a `QueryResult<T>`:
 - `.kiro/steering/component-metadata-schema-reference.md` — Full field reference for all response types
 - `.kiro/steering/component-meta-authoring-guide.md` — How to write component-meta.yaml files
 - `.kiro/steering/DesignerPunk-Integration-Guide.md` — Complete MCP query reference table and Product MCP setup
+- [MCP Relationship Model](mcp-relationship-model) — the three servers' boundaries, the discovery tools' contracts and the discovery confidence model (`matchConfidence`) *(added 2026-11-29 by ballot 2026-11-28-governance-write-scope-by-file Item 7)*
 
 ---
 
