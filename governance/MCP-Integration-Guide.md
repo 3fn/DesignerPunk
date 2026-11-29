@@ -1,15 +1,17 @@
 ---
 id: mcp-integration-guide
 inclusion: manual
-name: MCP-Integration-Guide
+name: DTCG-Token-Consumption-Guide
 aliases: programmatic dtcg token consumption, consuming dtcg tokens programmatically, programmatic token consumption from dtcg output
-description: MCP integration guide — file loading, token traversal, path-based querying, transformer invocation. Load when building tooling, scripts, or MCP server resources that consume DTCG output.
+description: DTCG token consumption guide — file loading, token traversal, path-based querying, transformer invocation. Load when building tooling, scripts, or MCP server resources that consume DTCG output.
 ---
 
-# MCP Integration Guide
+# DTCG Token Consumption Guide
+
+*(amended 2026-11-29 by ballot 2026-11-28-governance-write-scope-by-file Item 7: retitled from "MCP Integration Guide", with `name:` and the start of `description:`; prior text at `c13f27055`)*
 
 **Date**: 2026-02-17
-**Last Reviewed**: 2026-06-23
+**Last Reviewed**: 2026-11-29
 **Purpose**: Guide for loading, parsing, and querying DTCG tokens programmatically
 **Organization**: process-standard
 **Scope**: cross-project
