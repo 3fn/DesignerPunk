@@ -9,7 +9,7 @@ description: MCP tool reference — all tools across Application, Product, and D
 
 **Date**: 2026-02-28
 **Last Reviewed**: 2026-05-06
-**Updated**: 2026-04-23
+**Updated**: 2026-11-29
 **Purpose**: Documents all MCP tools, parameters, and usage patterns across Application, Product, and Docs MCP servers
 **Organization**: process-standard
 **Scope**: cross-project
@@ -123,31 +123,42 @@ Get complete assembled metadata including all contracts, properties, composition
 
 **Returns**: `QueryResult<ComponentMetadata>`
 
-See `.kiro/steering/component-metadata-schema-reference.md` for the full field reference.
+See [Component Metadata Schema Reference](component-metadata-schema-reference) for the full field reference. *(corrected 2026-11-29 by Lina: the path was `.kiro/steering/component-metadata-schema-reference.md`, where no file has been since the docs moved to `governance/`; observation: ballot 2026-11-28-governance-write-scope-by-file § 8; truth: `governance/component-metadata-schema-reference.md`, `id: component-metadata-schema-reference`; prior text at `c13f27055`)*
 
 ---
 
 ### find_components
 
-Find components by one or more filters. All parameters are optional and combinable — multiple filters intersect (AND logic).
+Find components by one or more filters, or by free-text keyword. All parameters are optional and combinable — multiple filters intersect (AND logic).
 
 **Parameters**:
 
 | Name | Type | Required | Description |
 |------|------|----------|-------------|
 | `category` | string | no | Contract category (e.g., `"accessibility"`, `"interaction"`) |
-| `concept` | string | no | Specific contract concept (e.g., `"keyboard_navigation"`, `"hover"`) |
+| `concept` | string | no | Full contract name, `{category}_{concept}` (e.g., `"interaction_keyboard_navigation"`, `"interaction_hover"`) |
 | `platform` | string | no | Platform filter (e.g., `"ios"`, `"web"`) |
-| `purpose` | string | no | Keyword search across purpose and description fields |
+| `purpose` | string | no | Case-insensitive substring of the purpose or description field |
+| `context` | string | no | Usage context, exact match against component-meta `contexts` (e.g., `"forms"`, `"settings-screens"`) |
+| `keyword` | string | no | Free-text, tokenized discovery; multi-word queries supported (e.g., `"primary action button"`) |
+| `limit` | number | no | Maximum number of rows returned; applied after ordering |
 
-**Returns**: `QueryResult<ComponentCatalogEntry[]>`
+**Returns**: `QueryResult<ApplicationSummary[]>` — each row is the component summary plus its promoted selection guidance (`purpose`, `whenToUse`, `whenNotToUse`, `alternatives`, `contexts`) and `viability.internalOnly`. Rows from a `keyword` query also carry `matchedOn`, `matchConfidence` and `rank`.
 
 **Behavior**:
 - `category`: Returns components with any active contract in that category (including inherited)
-- `concept`: Returns components with that specific contract name
+- `concept`: Returns components with that exact contract name; a bare concept such as `"focusable"` matches nothing
 - `platform`: Returns components whose schema declares that platform
-- `purpose`: Searches purpose field first (higher rank), then description; alphabetical within each tier
+- `purpose`: Keeps components whose purpose or description contains the string; it filters, it does not rank
+- `context`: Keeps components whose `contexts` list contains the value exactly
+- Without `keyword`, every filter is an exact constraint: rows carry no `matchConfidence`, `matchedOn` or `rank`, and come back in name order
+- `keyword`: tokenized term matching (split on whitespace, camelCase and hyphens; lowercased; stop words dropped) over name, family, purpose, contract names, `whenToUse`, `contexts`, `alternatives` and description, plus any `aliases`; `whenNotToUse` is not searched. A row matches when at least one query term matches. Rows are ordered by `matchConfidence` tier, then by term coverage, then by own-name hits, then by name; `rank` is 1-based over the returned rows. A query with no match, or made only of stop words, returns `{ data: [], error: null }`. The tier model is MCP Relationship Model § "Discovery Confidence Model"
+- `keyword` does not change the exact-match semantics of the other filters; it narrows with them
+- An internal-only component is returned, flagged by `viability.internalOnly: true`; the caller gates on it
+- Covers components only: experience patterns are in a separate index (`list_experience_patterns`, `get_experience_pattern`)
 - Multiple filters: Results must match ALL filters (intersection)
+
+*(corrected 2026-11-29 by Lina: the entry had no `context`, `keyword` or `limit` parameter, gave the return type as `ComponentCatalogEntry[]`, gave `concept` examples that match no contract, and said `purpose` ranks purpose matches above description matches; observation: ballot 2026-11-28-governance-write-scope-by-file § 8, and for the `concept` examples .kiro/issues/2026-11-29-query-guide-correction-sweep-left-hits.md § 1; truth: `application-mcp-server/src/index.ts` L100–115 and L621–632, `application-mcp-server/src/query/QueryEngine.ts` `findComponents` (L276); prior text at `c13f27055`)*
 
 ---
 
@@ -211,11 +222,11 @@ Get index health status, component count, and any warnings or errors.
 
 ### "I need a component for email input"
 
-1. Search by purpose:
+1. Search by keyword:
    ```
-   find_components({ purpose: "email" })
+   find_components({ keyword: "email input" })
    ```
-2. Review results — `Input-Text-Email` will rank highest (purpose match)
+2. Review results — rows are ranked; read `matchConfidence` and `rank`, then each row's `purpose` and `whenToUse`. A `purpose` filter (`find_components({ purpose: "email" })`) also finds `Input-Text-Email`, but returns its matches in name order, unranked
 3. Get summary to confirm:
    ```
    get_component_summary({ name: "Input-Text-Email" })
@@ -224,8 +235,12 @@ Get index health status, component count, and any warnings or errors.
 ### "What components support keyboard navigation?"
 
 ```
-find_components({ concept: "focusable" })
+find_components({ concept: "interaction_keyboard_navigation" })
 ```
+
+For components that can take keyboard focus, use `concept: "interaction_focusable"`. A bare concept such as `"focusable"` matches nothing.
+
+*(corrected 2026-11-29 by Lina: this pattern used `concept: "focusable"`, which returns no rows, and the email pattern said a `purpose` search ranks `Input-Text-Email` highest, where `purpose` filters and returns name order; observation: .kiro/issues/2026-11-29-query-guide-correction-sweep-left-hits.md § 1; truth: `application-mcp-server/src/query/QueryEngine.ts` `findComponents` (L276), the `concept` and `purpose` filters and the name-order sort; prior text at `c13f27055`)*
 
 ### "Can Badge-Count-Base go inside Container-Card-Base?"
 
@@ -278,9 +293,11 @@ All tools return a `QueryResult<T>`:
 
 ## Related Documentation
 
-- `.kiro/steering/component-metadata-schema-reference.md` — Full field reference for all response types
-- `.kiro/steering/component-meta-authoring-guide.md` — How to write component-meta.yaml files
-- `.kiro/steering/DesignerPunk-Integration-Guide.md` — Complete MCP query reference table and Product MCP setup
+*(corrected 2026-11-29 by Lina: the first three bullets below cited `.kiro/steering/` paths, where none of the files has been since the docs moved to `governance/`; observation: ballot 2026-11-28-governance-write-scope-by-file § 8; truth: `governance/component-metadata-schema-reference.md`, `governance/component-meta-authoring-guide.md` and `governance/DesignerPunk-Integration-Guide.md` and their `id:` lines; prior text at `c13f27055`)*
+
+- [Component Metadata Schema Reference](component-metadata-schema-reference) — Full field reference for all response types
+- [Component-Meta.yaml Authoring Guide](component-meta-authoring-guide) — How to write component-meta.yaml files
+- [DesignerPunk Integration Guide](designerpunk-integration-guide) — Complete MCP query reference table and Product MCP setup
 
 ---
 
@@ -306,7 +323,27 @@ Full details for a single token.
 |------|------|----------|-------------|
 | `name` | string | yes | Token name (e.g., `"space100"`, `"color.action.primary"`) |
 
-**Returns**: Value, family, tier, platform names, formula, theme-varying status, consumers.
+**Returns**: the token's index entry (`name`, `tier`, `family`, `category` or `component`, `value` for a primitive only (semantic and component tokens carry no `value` key), `formula`, `primitiveReferences`, `themeVarying`, `platforms` with the web, iOS and Android names (and `platformNotes` where a name is `null`), and `consumers`), plus the resolved-value triple and `themeResolutions`, both below. An unknown name returns `{ error: "Token '<name>' not found" }`.
+
+**Resolved-value triple** (the base, light, resolution):
+
+| Field | Type | Meaning |
+|-------|------|---------|
+| `resolvedValue` | number, string, object or null | The value at the end of the token's reference chain |
+| `resolvedUnitType` | string or null | Unit type of that value |
+| `resolutionDepth` | `'full'`, `'partial'` or null | Whether the chain reached a primitive |
+
+- A primitive: its own value, `'full'`.
+- A semantic or component token whose single reference, or whose `value` reference, is a primitive: that primitive's value, `'full'`.
+- A token with several references and no `value` reference (a composite such as a typography token), or with no references: the token's own name, `'partial'`.
+- A token whose reference is not a primitive (a literal or an unresolved name): the reference itself, `'partial'` (a component's numeric literal comes back as a number: `avatar.icon.size.xs` → `12`).
+- All three are `null` when the resolver has no entry for the token.
+
+Read `resolutionDepth` before trusting `resolvedValue`: when it is `'partial'`, `resolvedValue` is a name or a literal, not a resolved value. When the chain ends at a color primitive, `resolvedValue` is a per-mode bundle, `{ light: { base, wcag }, dark: { base, wcag } }`, not a scalar.
+
+**`themeResolutions`** (always present): `themeResolutions.dark` is the token's dark-theme override resolved the same way, with its `primitiveReferences`, its own triple and `modeValue`, the dark `base` value as one scalar (`null` when the resolved value is not a mode bundle, as for a composite override, whose parts are in `primitiveReferences`). It is `null` when the token has no dark override, which means dark resolves like the base triple. It is also `null` for every token when the dark overrides file cannot be read; a health warning says so. For a token with an override, read the dark value from `themeResolutions.dark.modeValue`, not from `resolvedValue.dark`: the base triple follows the light reference, and today every color primitive in `token-index/primitives.yaml` carries the same value in both mode slots.
+
+*(corrected 2026-11-29 by Lina: the entry had no resolved-value triple or `themeResolutions`, and listed a value for every token; observation: ballot 2026-11-28-governance-write-scope-by-file § 8; truth: `application-mcp-server/src/index.ts` L216–227 and L600–603, `application-mcp-server/src/indexer/TokenIndexer.ts` L25–46, L157–164, `getDetails` (L304), `resolveTriple` (L326) and `resolveThemeResolutions` (L347), and `application-mcp-server/src/indexer/TokenRefResolver.ts` `resolve` (L105); prior text at `c13f27055`)*
 
 ### get_token_family
 
