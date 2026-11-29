@@ -1296,6 +1296,8 @@ The orchestrator asked: "Your call on (g2): (a) take it, or (b) leave it?" (In M
 
 Peter, received 2026-11-29T15:18:56Z: "(a)"
 
+All of #895's open forks are now ruled: F-14 (b) with the reference sweep, historical records as written; F-16 (a) with Leonardo's limit; F-17 (a), (b) and (c) with the owners' limits; the transition stub (a); site 14 (g2) (a). What remains is Peter's reading and ratification of the whole ballot, after Thurgood's fold.
+
 #### Ratification: Peter's words (verbatim)
 
 The orchestrator asked: "ratify #895 as it stands at `e900049b4`, or change something first?"
@@ -1303,8 +1305,6 @@ The orchestrator asked: "ratify #895 as it stands at `e900049b4`, or change some
 Peter, received 2026-11-29T15:41:43Z: "Ratified"
 
 Reading: #895's ballot is ratified as folded at head `e900049b4` (PR #895). Thurgood writes Peter's dated words into the Status line, which is the ratifying record. One ruling, one record: Thurgood files it.
-
-All of #895's open forks are now ruled: F-14 (b) with the reference sweep, historical records as written; F-16 (a) with Leonardo's limit; F-17 (a), (b) and (c) with the owners' limits; the transition stub (a); site 14 (g2) (a). What remained was Peter's reading and ratification of the whole ballot, after Thurgood's fold; he ratified it (below).
 
 **What the rulings decide** (the author's reading; each is applied in the body and marked **Ruled** in § 5):
 - **F-1** (A): all six files listed to their owners with § 3.5's consults; consults stay in this ballot.
