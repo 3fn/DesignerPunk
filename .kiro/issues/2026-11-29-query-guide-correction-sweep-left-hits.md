@@ -52,7 +52,7 @@ A file's fixing PR re-runs the command, fixes each hit to the doc's `governance/
 | 3 | `governance/MCP-Relationship-Model.md` L99 | Thurgood, Ada consulted | The null-contract's third bullet says a literal or unresolvable reference returns "token self-name". The resolver returns the reference itself, or the literal (parsed as a number when it is one), for a single reference that is not a primitive; only a token with several references and no `value` key, or none, returns its own name | `application-mcp-server/src/indexer/TokenRefResolver.ts` `resolve` (L105), L124–125 and L145–148 |
 | 4 | `application-mcp-server/src/index.ts` L107 | Lina | `find_components`' own `concept` description gives `"keyboard_navigation"`, which matches no contract (§ 1). Code, not a governance edit; an agent reads it in the tool list | the `concept` filter, QueryEngine L297 |
 
-Row 3 also stands in `governance/MCP-Integration-Guide.md` L119, inside the section Item 7 deletes.
+Row 3 also stands in `governance/MCP-Integration-Guide.md` L119, inside the section Item 7 deletes. In that section too, L84's example `find_components({ keyword: "login", category: "input" })` names a category no contract carries (the categories are accessibility, animation, composition, content, interaction, layout, state, validation and visual), so it returns nothing; Ada's, and it closes at Item 7's merge if nothing re-adds it.
 
 ## 4. Owed after Item 8
 
