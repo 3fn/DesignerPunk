@@ -323,7 +323,7 @@ Full details for a single token.
 |------|------|----------|-------------|
 | `name` | string | yes | Token name (e.g., `"space100"`, `"color.action.primary"`) |
 
-**Returns**: the token's index entry (`name`, `tier`, `family` or `category`, `value` for a primitive only, since a semantic token carries no `value` key, `formula`, `primitiveReferences`, `themeVarying`, `platforms` with the web, iOS and Android names, and `consumers`), plus the resolved-value triple and `themeResolutions`, both below. An unknown name returns `{ error: "Token '<name>' not found" }`.
+**Returns**: the token's index entry (`name`, `tier`, `family`, `category` or `component`, `value` for a primitive only (semantic and component tokens carry no `value` key), `formula`, `primitiveReferences`, `themeVarying`, `platforms` with the web, iOS and Android names (and `platformNotes` where a name is `null`), and `consumers`), plus the resolved-value triple and `themeResolutions`, both below. An unknown name returns `{ error: "Token '<name>' not found" }`.
 
 **Resolved-value triple** (the base, light, resolution):
 
@@ -336,14 +336,14 @@ Full details for a single token.
 - A primitive: its own value, `'full'`.
 - A semantic or component token whose single reference, or whose `value` reference, is a primitive: that primitive's value, `'full'`.
 - A token with several references and no `value` reference (a composite such as a typography token), or with no references: the token's own name, `'partial'`.
-- A token whose reference is not a primitive (a literal or an unresolved name): the reference itself, `'partial'`.
+- A token whose reference is not a primitive (a literal or an unresolved name): the reference itself, `'partial'` (a component's numeric literal comes back as a number: `avatar.icon.size.xs` → `12`).
 - All three are `null` when the resolver has no entry for the token.
 
 Read `resolutionDepth` before trusting `resolvedValue`: when it is `'partial'`, `resolvedValue` is a name or a literal, not a resolved value. When the chain ends at a color primitive, `resolvedValue` is a per-mode bundle, `{ light: { base, wcag }, dark: { base, wcag } }`, not a scalar.
 
-**`themeResolutions`** (always present): `themeResolutions.dark` is the token's dark-theme override resolved the same way, with its `primitiveReferences`, its own triple and `modeValue`, the dark `base` value as one scalar (`null` when the resolved value is not a mode bundle, as for a composite override, whose parts are in `primitiveReferences`). It is `null` when the token has no dark override, which means dark resolves like the base triple. For a token with an override, read the dark value from `themeResolutions.dark.modeValue`, not from `resolvedValue.dark`: the base triple follows the light reference, and the color primitives carry the same value in both mode slots.
+**`themeResolutions`** (always present): `themeResolutions.dark` is the token's dark-theme override resolved the same way, with its `primitiveReferences`, its own triple and `modeValue`, the dark `base` value as one scalar (`null` when the resolved value is not a mode bundle, as for a composite override, whose parts are in `primitiveReferences`). It is `null` when the token has no dark override, which means dark resolves like the base triple. It is also `null` for every token when the dark overrides file cannot be read; a health warning says so. For a token with an override, read the dark value from `themeResolutions.dark.modeValue`, not from `resolvedValue.dark`: the base triple follows the light reference, and today every color primitive in `token-index/primitives.yaml` carries the same value in both mode slots.
 
-*(corrected 2026-11-29 by Lina: the entry had no resolved-value triple or `themeResolutions`, and listed a value for every token; observation: ballot 2026-11-28-governance-write-scope-by-file § 8; truth: `application-mcp-server/src/index.ts` L216–227 and L600–603, `application-mcp-server/src/indexer/TokenIndexer.ts` `getDetails` (L304), `resolveTriple` (L326) and `resolveThemeResolutions` (L347), and `application-mcp-server/src/indexer/TokenRefResolver.ts` `resolve` (L105); prior text at `c13f27055`)*
+*(corrected 2026-11-29 by Lina: the entry had no resolved-value triple or `themeResolutions`, and listed a value for every token; observation: ballot 2026-11-28-governance-write-scope-by-file § 8; truth: `application-mcp-server/src/index.ts` L216–227 and L600–603, `application-mcp-server/src/indexer/TokenIndexer.ts` L25–46, L157–164, `getDetails` (L304), `resolveTriple` (L326) and `resolveThemeResolutions` (L347), and `application-mcp-server/src/indexer/TokenRefResolver.ts` `resolve` (L105); prior text at `c13f27055`)*
 
 ### get_token_family
 

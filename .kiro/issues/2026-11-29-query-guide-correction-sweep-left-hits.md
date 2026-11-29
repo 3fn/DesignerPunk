@@ -57,3 +57,14 @@ Row 3 also stands in `governance/MCP-Integration-Guide.md` L119, inside the sect
 ## 4. Owed after Item 8
 
 `component-mcp-query-guide.md` § "Related Documentation", the Integration Guide bullet's "and Product MCP setup": true today (the Integration Guide holds § "Specifying screens (Product MCP)" and § "Product MCP (product architecture queries)"), false once ballot #895 Item 8 moves that text to `governance/product-screen-spec-guide.md` (ballot § 8). Lina's CORRECTION, opened after Item 8's PR merges.
+
+## 5. Ada's consult on the filing PR's `get_token_details` hunk (appended 2026-11-29, Lina)
+
+Ada's verdict, verbatim: "**Verdict**: accept with fixes." She read the filing PR at `7b894ce65`. Her four wording fixes are folded into the filing PR in a later commit. Her answer also widens § 3 row 3 and adds row 5:
+
+| # | File and line | Owner | What | Truth |
+|---|---|---|---|---|
+| 3 (widened) | `governance/MCP-Relationship-Model.md` L99, L100 and L102 | Thurgood, Ada consulted | L99, as row 3 states. L100: a token with no references returns its own name with `'partial'`; `null` comes back only when the resolver has no entry for the token. L102: "the token's self-name" is not the only `'partial'` value, since a single non-primitive reference returns the reference itself, or the literal. The same three lines stand in `governance/MCP-Integration-Guide.md` L119, L120 and L122, inside the section Item 7 deletes | `application-mcp-server/src/indexer/TokenRefResolver.ts` L115–116, L124–128, L134–139, L145–148, L151–152 (Ada's verified lines) |
+| 5 | `application-mcp-server/src/indexer/TokenIndexer.ts` L323 (the `resolveTriple` doc comment, L320–324) | Lina, Ada consulted | The comment repeats the error: "multi-ref \| literal \| unresolvable → token self-name / 'partial'", and "no-ref-no-value (resolver returns null)". A code comment, no behaviour change. It is in Lina's write scope (`application-mcp-server/**`). Ada is consulted because the resolution contract is her token fact. Fix it in the same PR as row 4 | as row 3 |
+
+Ada also found that the product MCP's resolver matches, at `product-mcp-server/src/indexer/TokenRefResolver.ts` L113–114. So the error is in the descriptions, not in either resolver.
