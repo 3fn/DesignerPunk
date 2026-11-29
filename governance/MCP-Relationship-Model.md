@@ -11,7 +11,7 @@ description: Defines boundaries, information flow, access model, and interface c
 > **Audience framing**: this describes **DesignerPunk's own process**, not yours. **Worked example**: the three MCP servers, the named agents (Ada, Lina, Thurgood, Stacy) and the escalation path through Thurgood to Peter's approval are DesignerPunk's own. **Transferable**: splitting knowledge servers by the question each answers (how the system works, how to use it, what is being built) and keeping a human approval step before anything is promoted.
 
 **Date**: 2026-03-20
-**Last Reviewed**: 2026-06-23
+**Last Reviewed**: 2026-11-29
 **Purpose**: Defines boundaries, information flow, access model, and interface contracts between DesignerPunk's three MCP servers
 **Organization**: process-standard
 **Scope**: cross-project
@@ -23,6 +23,8 @@ description: Defines boundaries, information flow, access model, and interface c
 ## Purpose
 
 DesignerPunk operates three MCP servers (two existing, one future) that form a knowledge pipeline from system infrastructure through application guidance to product execution. This document defines the boundaries, information flow, access model, and interface contracts between them.
+
+Each tool's parameters and usage patterns are in [MCP Query Guide](component-mcp-query-guide). Reading the DTCG token file directly, without a server, is covered by [DTCG Token Consumption Guide](mcp-integration-guide). *(added 2026-11-29 by ballot 2026-11-28-governance-write-scope-by-file Item 7)*
 
 ---
 
@@ -50,10 +52,12 @@ DesignerPunk operates three MCP servers (two existing, one future) that form a k
 **Query pattern**: Progressive disclosure — discover (`find_docs`) → summary → section → full doc
 
 **Discovery tools:**
-- `find_docs({ concept })` — concept/keyword search returning ranked entries (`{ path, summary, owner, matchedOn, rank }`) with `matchConfidence` tiers. No-match returns `{ data: [], error: null, matchConfidence: 'none' }` — explicit, not a silent empty.
-- `find_docs({ list: true, cursor?, limit? })` — paginated list/catalog mode enumerating the full corpus in bounded pages (~6K chars/page; default `limit` 20, hard cap 100). Supersedes the former `get_documentation_map`, which was removed after hitting the MCP token limit at ~78K chars (Spec 121 Req 4).
+- `find_docs({ concept })` — concept/keyword search returning ranked entries (`{ path, summary, owner, matchedOn, rank, matchConfidence, viability }`, where `matchConfidence` is a tier and `viability` is `{ placeholder, deprecated }`). No-match returns `{ data: [], error: null, matchConfidence: 'none' }` — explicit, not a silent empty.
+- `find_docs({ list: true, cursor?, limit? })` — paginated list/catalog mode enumerating the full corpus in bounded pages (~6K chars/page; default `limit` 20, hard cap 100). Supersedes the former `get_documentation_map`, which was removed after hitting the MCP token limit at ~78K chars (Spec 121 Req 4). List mode is unranked: its entries carry no `matchConfidence`, and the page carries `nextCursor` when more pages remain.
 
 **Docs `aliases:` field:** `find_docs` indexes an optional high-signal `aliases:` frontmatter field as a reactive semantic-synonym bridge — for concepts whose literal term is absent from a doc's title and description (e.g., "RTL" → `Web-Authoring-Standards.md`, which says "logical properties"). Authors add `aliases:` only when a real query term diverges from auto-derived metadata; absence does not block auto-derived matching. See `Process-File-Organization.md` for the author-facing schema entry.
+
+Discovery and retrieval compose without an intermediate step: a path returned by `find_docs` resolves via `get_section` or `get_document_summary` in one call. *(moved 2026-11-29 from mcp-integration-guide by ballot 2026-11-28-governance-write-scope-by-file Item 7, with the additions to the two `find_docs` bullets above; prior home governance/MCP-Integration-Guide.md L31–157 at `c13f27055`)*
 
 ### Application MCP — "How to use the system"
 
@@ -80,8 +84,10 @@ DesignerPunk operates three MCP servers (two existing, one future) that form a k
 **Discovery tools (`find_components`):**
 - `find_components({ keyword })` — new optional free-text parameter (Spec 121 Req 1). Uses **tokenized term matching** (split on whitespace / camelCase / hyphen; lowercase; term-level, not substring), so multi-word natural-language queries (e.g. `"primary action button"`) are matchable.
 - Indexed fields: tokenized `name`, tokenized `family`, `purpose`, contract concept/category names (high-signal); `whenToUse`, `contexts`, `alternatives[].reason`, `description` (low-signal). `whenNotToUse` is **excluded** (negative-signal trap).
-- `ApplicationSummary` shape **unchanged** — the existing exact-match semantics of `context`/`concept`/`category` are unchanged (back-compat); `keyword` is conjunctive with them. Results are optionally augmented with `matchedOn` (which fields matched, labeled by signal class) when `keyword` is supplied.
+- `ApplicationSummary` shape **unchanged** — the existing exact-match semantics of `context`/`concept`/`category`/`platform` are unchanged (back-compat); `keyword` is conjunctive with them. Results are optionally augmented with `matchedOn` (which fields matched, labeled by signal class) when `keyword` is supplied.
 - Auto-derived from existing metadata without hand-curated keyword lists. Optional `aliases:` on component metadata supports reactive synonym bridging (e.g. "select" → Dropdown-family components).
+- Covers components only: experience patterns are in a separate index and are not reachable via `find_components`.
+- Discovery and retrieval compose: a component name returned by `find_components` resolves via `get_component_summary` in one call. *(moved 2026-11-29 from mcp-integration-guide by ballot 2026-11-28-governance-write-scope-by-file Item 7, with the bullet above it, and `platform` in the `ApplicationSummary` bullet; prior home governance/MCP-Integration-Guide.md L31–157 at `c13f27055`)*
 
 **`get_token_details` additive triple (Spec 121 Req 2):**
 
@@ -101,7 +107,7 @@ DesignerPunk operates three MCP servers (two existing, one future) that form a k
 
 **Hard rule: always read `resolutionDepth` before trusting `resolvedValue`.** When `resolutionDepth` is `'partial'`, `resolvedValue` is the token's self-name (not a resolved value) — do not use it as a concrete value without checking depth first.
 
-**Theme-varying caveat:** for theme-varying tokens, `resolvedValue` is a per-mode bundle object (e.g. `{ light: { base, wcag }, dark: { base, wcag } }`), still `resolutionDepth: 'full'`. It is not a scalar in that case.
+**Theme-varying caveat:** for a color token, `resolvedValue` is a per-mode bundle object (e.g. `{ light: { base, wcag }, dark: { base, wcag } }`), still `resolutionDepth: 'full'`. It is not a scalar in that case. Each mode carries a `base` and a `wcag` value, both colors, not contrast ratios. The bundle is faithful to the product MCP's `TokenRefResolver` contract. *(moved 2026-11-29 from mcp-integration-guide by ballot 2026-11-28-governance-write-scope-by-file Item 7; prior home governance/MCP-Integration-Guide.md L124 at `c13f27055`)* *(amended 2026-11-29 by ballot 2026-11-28-governance-write-scope-by-file Item 7: "for theme-varying tokens" became "for a color token"; prior text at `c13f27055`)*
 
 **Authoritative runtime values live in `dist/DesignTokens.*`.** The MCP triple is a convenience for selection and guidance; it does not eliminate the need to reference the shipped token files for code-generation or runtime use (per G6 — deferring the code-reference form to design.md, scoped to non-theme-varying tokens only).
 
