@@ -1,6 +1,6 @@
 # Ballot Measure: seat merges, dormant until Peter arms them — delegation ballot 2 of 2
 
-**Date**: 2026-11-29 (drafted from 2026-11-29T15:11:07Z, `date -u`)
+**Date**: 2026-11-29 (drafted from 2026-11-29T15:11:07Z, `date -u`; **R2 from 2026-11-29T17:03:27Z**: the rulings log committed, seat merges recorded as `proposed` in the register, and ballot 1's R2, `34d9b03cf`, read through)
 **Drafted by**: Thurgood (Civitas steward; owner of Task-Completion-Protocol, Core Goals and Process-Development-Workflow; holder of the CI regime's standing test-lane scope and of `merge-hold.yml`'s bounded-fix scope; owner of `tools/agent-generator/verify-gate-registration.sh`).
 **Status**: **DRAFT — dormant**. Nothing here is applied, and nothing here switches on. A merge of this file's PR ratifies nothing; only Peter's dated words in this Status line do (`.kiro/docs/ballots/README.md` § "The Ratification Protocol"). **Ratifying this text does not arm it.** Seat merges switch on only by a separate `**Armed**:` line carrying Peter's dated words, written after Stacy's confirmation record shows all five preconditions in place (§ 3; Peter, 2026-11-29T14:41:31Z). F-1 asks whether ratification and arming are two acts or one.
 **Armed**: not armed.
@@ -10,8 +10,8 @@
 **Consulted**: the same two rounds and the stacking round as ballot 1 (`2026-11-29-delegation-decision-classes.md` § 12, where all twenty-one answers are spliced); the cross-reads and the stacking round, on which this ballot rests, are spliced again in § 11. One-line reads, on merging only: every seat and the outside reader — no seat merge before a required classifier exists that compares packed bytes at base and head and fails on governance, grant, ruling, pin and allow-list files (cross item 2, all nine); `merge-hold` required, `strict` on and a named reader for red push runs (all nine); a merge record naming the merging seat (Stacy, Ada, Lina, the outside reader); replace the 10-24 condition per class (Thurgood, Stacy, Data, Kenya, the outside reader, Ada, Lina, Sparky; Leonardo keeps it as the bar for widening into shipped code); Data and Kenya can live with one declared level of stacking merged base-first, Ada if the base's packed bytes are unchanged, Sparky for non-shipping units only, Stacy and the outside reader not under `strict: false`.
 **Class**: LAW. It changes merge authority, which is Peter's.
 **Vehicle**: Spec 131's F-2, "Trust, but verify" (`.kiro/specs/131-governance-simplification/design-outline.md` § 5), whose line "**Merge-on-green comes later**, after the compile lane and fixture are green for N releases, with consumer-facing surfaces excluded" this ballot replaces, by Peter's approval (§ 1). It is not the autonomy dial; ballot 1 is.
-**Amends, at ratification (Part A)**: the charter of the seat F-2 names as reader of red push runs (one duty line); the write scope of the seat F-2 names as owner of the classifier and the merge tool; `.kiro/specs/131-governance-simplification/design-outline.md` § 5 (a dated pointer, record-only); two issue records filed under README rule 10 (§ 5).
-**Amends, at arming (Part B)**: `.kiro/steering/Task-Completion-Protocol.md` § "The Merge Rule" L127, § "Completion State in the PR Flow" L77, L80 and L89, the two parent sequences' step 6 (L51, L61), § "Coherent Units" L101 and § "Key Rules" L154; `.kiro/steering/core-goals.md` L41; `governance/Process-Development-Workflow.md` L82.
+**Amends, at ratification (Part A)**: the charter of the seat F-2 names as reader of red push runs (one duty line); the write scope of the seat F-2 names as owner of the classifier and the merge tool; `.kiro/specs/131-governance-simplification/design-outline.md` § 5 (a dated pointer, record-only); two issue records filed under README rule 10; `governance/classification-map.md` row `delegation-classes`, its seat-merge scope (a history line, site A5) (§ 5).
+**Amends, at arming (Part B)**: `.kiro/steering/Task-Completion-Protocol.md` § "The Merge Rule" L127, § "Completion State in the PR Flow" L77, L80 and L89, the two parent sequences' step 6 (L51, L61), § "Coherent Units" L101 and § "Key Rules" L154; `.kiro/steering/core-goals.md` L41; `governance/Process-Development-Workflow.md` L82; `governance/classification-map.md` row `delegation-classes`, its seat-merge scope `proposed` → `armed` (site B10).
 **Does not amend**: the governance carve-out (TCP L129: "PRs touching governance law … stay Peter-merged"); "Agents NEVER merge their own PRs"; the Emergency Procedure. Every PR the classifier does not pass stays Peter's to merge.
 **Unit**: a standalone record-first ballot. Both parts touch governance paths, so **Peter merges each part's PR**.
 
@@ -23,20 +23,21 @@
 
 ## 1. Authority (Peter's words, verbatim, with receipt times)
 
-Source: the orchestrator's record `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `061e0bf925916d89f57d50fc58d32ecdb724afa4cd59af81b02364467f2655e5`), not committed. Receipt times are the orchestrator's `date -u` at receipt.
+Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`5265d1429742d27a…`), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
 
 - **Merging, first answer** (received before 2026-11-29T00:10:07Z; exact time not taken), to "Should merging change too? Today you merge every PR. One option is that agents merge on green for technical units, while governance changes stay yours.": "Agreed."
 - **2026-11-29T00:13:09Z**, quoting "Or wait for what the seats say about how trustworthy today's checks are?": "Wait for the seats, please". The 10-24 condition was held for the consult.
 - **2026-11-29T14:41:31Z**, to "Ballot 2 switches on by Peter's dated word once Stacy confirms all five preconditions (merge-hold required; strict on; a named seat reads failed push runs; a required classifier check on packed bytes plus ruling, grant, pin, allow-list and expected-list or self-test files; a record of which seat merged each PR): yes or no?": "Re: 2, Yes."
 - **2026-11-29T14:52:02Z**, quoting "Stacy's rule in ballot 1 and Thurgood's in ballot 2, or a different combination?": "I approve." So Thurgood's stacking rule is a freedom that arms with this ballot.
 - **2026-11-29T14:52:02Z**, quoting "points 1–7 of the delegation brief and the order": "I approve." The orchestrator's reading, for this ballot: two ballots; the five preconditions; **the 10-24 condition replaced — a classifier for the class that ships nothing, and per-class coverage before widening into shipped code**.
+- **2026-11-29T16:33:43Z**, #896 F-3 point 4, "Agreed.": "A register row in `governance/classification-map.md` records the delegated classes with their evidence and dated widenings and narrowings. Seat merges are recorded as `proposed`, not `dormant`." Ballot 1 item 14 adds the row, with this ballot's seat-merge scope at `proposed`; this ballot moves that scope (sites A5 and B10).
 - **The condition replaced** (Peter, 2026-10-24, Spec 131 F-2, as the outline records it): "Merge-on-green comes later, after the compile lane and fixture are green for N releases, with consumer-facing surfaces excluded."
 
 **What is approved and what is not.** Peter approved the five preconditions, arming by his dated word after Stacy's confirmation, the replacement of the 10-24 condition, and Thurgood's stacking rule in this ballot. He has not read this text. The checks that make each precondition verifiable (§ 3), the classifier's minimum exclusions, the merge tool, and the two-part structure are this draft's, marked *(drafting)* where they first appear.
 
 ## 2. What arming switches on
 
-The statement's own words (ballot 1 § 2, "Merging", for Peter to read there): "Until a second ballot switches on, I merge every PR. That ballot lets a seat other than the author merge a PR that changes nothing shipped and touches no ruling, grant, pin, allow-list, expected list or governance file. It switches on only by my dated word, after Stacy confirms its five preconditions are in place. Merging into shipped code opens one class at a time, once a required check covers that class's risk."
+The statement's own words (ballot 1 § 2, "Merging", rewritten at ballot 1's R2, for Peter to read there): "I merge every PR until a second ballot is switched on, and I switch it on only by my dated word, once Stacy confirms that its five preconditions are in place. It lets an agent merge another agent's PR when the PR changes nothing we ship and touches nothing that carries authority: no ruling, grant, pin, allow-list, expected list or governance file. After that, merges into code we ship are opened up class by class, and each class only when a required check covers what could go wrong with it."
 
 **The rule, as TCP will carry it at arming** (Part B, site B1):
 
@@ -116,6 +117,14 @@ Each row names the verification Stacy runs, the builder, and the grant the build
 **Site A4 — the records owed** (README rule 10, filed in the ratification PR by their owners):
 - `.kiro/issues/<date>-seat-merge-preconditions-build.md` — owner: the seat F-2 names; `**Grant paths**:` as § 3 P1, P4 and P5 list them; Trigger: the merge of the last precondition PR; Class: P2 obligation (guard) · owed-act.
 - `.kiro/issues/<date>-seat-merge-arming-confirmation.md` — owner: Stacy; the § 4 step 2 record owed; Trigger: the same merge.
+
+**Site A5 — the register's seat-merge scope** (EXECUTION; #896 F-3 point 4). Ballot 1 item 14 creates row `delegation-classes` with a scope for seat merges at `check_state: proposed`. At this ballot's ratification the row gains one history line:
+
+````markdown
+  - { date: <ratification date>, change: "seat-merge scope: ballot 2026-11-29-seat-merges-dormant RATIFIED, Part A applied; check_state stays proposed, not dormant (no check exists, and dormant means an armed check that selects nothing). Arms only by Peter's dated word after Stacy's confirmation record (the ballot's § 4)", by: thurgood }
+````
+
+If ballot 1's item 14 has not been applied when this ballot ratifies, Part A adds the row as ballot 1 item 14 writes it, with only the seat-merge scope, and ballot 1's application adds the other scope. The history line is the row's pointer (README § "Conventions", "Where the pointer is owed").
 
 ## 6. Part B: at arming
 
@@ -218,8 +227,12 @@ While branch protection on `main` has `strict: true`, a unit may branch from one
 **After**:
 
 ````markdown
-7. **[MANUAL]** **Merge = completion**: Peter merges on green, or another seat under Task-Completion-Protocol § "The Merge Rule" — the merge accepts the work into `main` (no separate GitHub verification step; the merged PR is the verification). Release analysis runs post-merge on `main`. *(amended <arming date> by ballot 2026-11-29-seat-merges-dormant site B9; prior text at `ff0d3ff67`)*
+7. **[MANUAL]** **Merge = completion**: Peter merges on green, or, for DesignerPunk's own seats, another seat under Task-Completion-Protocol § "The Merge Rule" — the merge accepts the work into `main` (no separate GitHub verification step; the merged PR is the verification). Release analysis runs post-merge on `main`. *(amended <arming date> by ballot 2026-11-29-seat-merges-dormant site B9; prior text at `ff0d3ff67`)*
 ````
+
+**Site B10 — the register's seat-merge scope arms.** In row `delegation-classes`, the seat-merge scope's `check_state: proposed` becomes `armed`, and the row gains a history line naming the `**Armed**:` line's words, Stacy's confirmation record by path and SHA, and the branch-protection read showing `seat-merge-eligible` and `merge-hold` required. Each later class of shipped code that opens is a new scope entry on the row, by its own ballot (§ 4).
+
+**Site B9, scoped at R2.** `governance/` ships raw to adopters (ballot 1 item 12), and an adopter's repository has no seat-merge rule. So B9's after-text reads "Peter merges on green, or, for DesignerPunk's own seats, another seat under Task-Completion-Protocol § "The Merge Rule"". This applies ballot 1's F-5 point 3 rule (Peter, 2026-11-29T16:42:49Z, "Re: 1, Yes.") to the same kind of line; it is my reading of that rule for this site, for Peter's read.
 
 **At application of Part B**: operative-set items for each changed unit; Stacy re-confirms and re-signs; the consumer profile follows ballot 1's F-1 ruling (under (a), adopters' rendering is unchanged: an adopter's repository has no `seat-merge-eligible` check); regenerate; straggler sweep `git grep -n -E "Peter merges|merges on green|during bake-in" -- .kiro/steering governance canonical/agents canonical/profiles/consumer .kiro/hooks`; `rebuild_index`.
 
@@ -227,7 +240,9 @@ While branch protection on `main` has `strict: true`, a unit may branch from one
 
 **What it removes, at arming**: Peter's merge act on every eligible PR; "during bake-in" (L127); the 10-24 condition as the gate on all seat merging (replaced by the classifier now and per-class ballots later); Peter's notification as the only reach of a red push run, replaced by a named reader.
 
-**What it adds**: one classifier and its workflow, one merge tool, two required contexts (`merge-hold` promoted, `seat-merge-eligible` new), `EXPECTED_CONTEXTS` +2, a charter duty, a write-scope entry, two records, and about 285 words of always-loaded text at arming (about 267 in TCP — § 2's rule and Sites B1–B7 — and 17 in Core Goals; counted with `wc -w` over the before and after blocks, B4 and B6 estimated).
+**What it adds**: one classifier and its workflow, one merge tool, two required contexts (`merge-hold` promoted, `seat-merge-eligible` new), `EXPECTED_CONTEXTS` +2, a charter duty, a write-scope entry, two records, a register history line at ratification and a scope change at arming, and about 285 words of always-loaded text at arming (about 267 in TCP — § 2's rule and Sites B1–B7 — and 17 in Core Goals; counted with `wc -w` over the before and after blocks, B4 and B6 estimated).
+
+**The overlap list owed at arming** (the convention #896 item 8 adds, Peter's F-3 point 1). Part B is an always-loaded change, so its arming PR carries the list, measured then, because Part B's before-texts are ballot 1's after-texts and only exist once ballot 1 applies. Its terms are fixed now: `Peter merges|merges on green|merge-on-green|during bake-in|Merged-by|Seat merge|Stacked-on|stack`. A first read at `ff0d3ff67`: the "Peter merges" and "merges on green" hits are this ballot's sites B1–B9 (**replaced**) and TCP L128–L129, the delegation rule and the governance carve-out (**kept**: this ballot is the recorded rule L128 asks for, and the carve-out stands); `Stacked-on` hits TCP L77 and L101 (**replaced**, B5 and B6). The per-seat net is stated at arming.
 
 **The honest reading.** This ballot adds machinery. It passes Peter's layer test only if the merges it takes off him are worth more than the checks it adds, and the seats who counted say the first class is small (§ 2). Its larger effect is that it makes the five checks exist, and three of them (`merge-hold` required, `strict`, a push-run reader) protect Peter's own merges as well.
 
@@ -257,6 +272,8 @@ While branch protection on `main` has `strict: true`, a unit may branch from one
 - **P1** `**Census**: not in scope — merge-hold (scripts/completion-claims/merge-hold.ts) — promotion changes whether the check is required, not what it decides; its grammar and code are unchanged`
 
 ## 10. What could not be placed without stretching Peter's words
+
+*R2: these four stay as they are. The brief for the joint pass asked only that this ballot's F-1 and F-2 stay open, which they do (§ 8).*
 
 1. **"A record of which seat merged each PR"** cannot be a platform fact while every merge uses one credential. P5 makes it a countable claim; making it a fact needs a separate identity per seat (`.kiro/issues/2026-11-08-125b-u3-governance-layer.md` charters the PR-authoring identity), which Peter has not ruled for merging.
 2. **N** — how many clean releases a class needs before it widens — is not in Peter's words. Each class's ballot names its N.
@@ -609,3 +626,258 @@ sha256 `df9bde72782e0d5ba3194108864e0913e80f9b585a8cdcbae1a8b3304685564f`
 A grows only if "continue" runs between Peter's sittings, and that is a forecast (*unverified*). If ballot 1 adds no stacking text, I accept "no rule" on this count.
 ````
 
+---
+
+## 12. Rulings (Peter), carried whole
+
+**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2).
+
+#### `peter-role-direction-draft.md` (`26ed2e4a656e5be6…`)
+
+sha256 `26ed2e4a656e5be6e86c12ea121ebc4478bb714aab8baaea8595ae9b88d2767c`
+
+````markdown
+# Peter's role and agent autonomy: a draft for Peter to correct
+
+**Status**: DRAFT by the orchestrator, for Peter to correct. It is not a ruling, a record or law. Only Peter's own corrected words count.
+
+## Peter's words (verbatim)
+
+Received before 2026-11-28T23:17:24Z; the exact receipt time was not taken. The orchestrator corrected one typo ("workout" → "work out"), marked [sic-corrected]:
+
+> I'd actually like to work out [sic-corrected] the conflict between "keep the work going" and "stop and wait". Shall we discuss?
+
+> Well, part of this is recognition that we're getting out of my technical expertise. I initially started this project under the ideal of Human-AI collaboration, and I took a leader role at the start was necessary for a number of reasons. In recognizing that, we have to refine our relationship and my role to some degree.
+> We have to evolve where you and the other agents can make more technical decisions independently. You need freedom to execute within a well-framed, well-informed, planned goal. We need to proactively communicate when optimal solutions present themselves, and challenges are exceeding expectations.
+
+Received 2026-11-28T23:17:24Z: "Draft it for me to correct, please"
+
+---
+
+## Draft statement (the orchestrator's words, written in Peter's voice for him to correct)
+
+**Direction.** I started DesignerPunk as a Human-AI collaboration, and early on I led closely because I had to. The work has now moved past my technical expertise, so my role changes. I set the goal and the values. The agents make the technical decisions inside that goal, and they tell me early when something better turns up or when something is costing more than we expected.
+
+**What I decide.**
+- The goal: what we are building, for whom, and how we will know it worked.
+- Values and identity: what DesignerPunk is, and how we work together.
+- Who carries a new burden: adopters, designers, my own time.
+- Anything hard to undo, and anything that changes the goal.
+
+**What the agents decide.** Technical choices that:
+- sit inside a goal I have approved;
+- can be undone;
+- are confirmed by checks that no model writes, such as CI, rehearsals and the harness, not by agents agreeing with each other.
+
+The seat that owns the surface decides. Where two seats disagree, the decision comes to me.
+
+**When the agents come to me without waiting to be asked.**
+- **An opportunity**: a better solution than the plan, and with what it would cost to switch. Or an agent needs to deviate [sic-corrected: "deliniate"] from the planned goal or technical requirements of a spec.
+  - *Split (orchestrator's proposal; Peter answered "Yes to all, please" at 2026-11-29T00:10:07Z):* a change to the goal, the outcome or a burden comes to me before it is made. A change to a spec's technical requirements is decided by the spec's owner and the affected seats, written down, and reported in that unit's report. It comes to me only if it also changes the goal or a burden.
+- **An overrun**: cost, time or scope past what we expected, a check we cannot satisfy
+
+**How I stay informed.** I review outcomes after the fact, not every decision before it. That means the claims passes, a short report per unit, and anything flagged by the triggers above.
+
+**What this replaces.** Today, technical forks come to me one at a time, and I mostly answer "as recommended". Under this direction they are settled by the owning seat, written down, and open to my review afterwards.
+
+**What does not change.** Authority is a record: a new freedom is written down before anyone uses it. I can narrow any autonomy at any time. The agents stay candid with me, and that includes saying when they think I am wrong.
+
+## A scenario (draft)
+
+A seat is partway through a planned unit and finds a technical choice the plan did not name, such as which trigger a record uses or how to split a file. Today the choice waits for my next sitting. Under this direction, the seat makes the call, writes down why, and carries on. If the choice changes the goal, pushes a new burden onto adopters, or costs more than planned, the seat raises it with me straight away instead.
+
+## How we will know it worked (draft)
+
+- Fewer forks reach me, and the ones that do are mine: intent, values, burden, the goal.
+- Work stops waiting on my sittings for technical calls.
+- A review after the fact turns up no technical decision I would have reversed. If it does, autonomy narrows for that class of decision.
+
+## Questions for Peter
+
+1. Does the list of what you decide match what you mean? Is anything missing, or anything there you would rather hand off? "I've made a few edits for your review."
+2. Should merging change too? Today you merge every PR. One option is that agents merge on green for technical units, while governance changes stay yours. "Agreed."
+3. Stop-and-wait. Is the change you want "agents carry on to the next step of an approved plan unless a trigger fires", or something narrower? "I think that works."
+4. Where should this live: as the framing for Spec 131 (governance simplification), or as its own ballot sooner? Is there anything in 131 that can inform this thinking? I'm thinking we could potentially take aim at this scope of work from it, or potentially do the whole thing now. Honest thoughts?
+
+## Peter's answers to the orchestrator's follow-up (verbatim)
+
+Received before 2026-11-29T00:10:07Z (exact receipt time not taken): Peter edited the draft in place. He added to the opportunity trigger "Or an agent needs to deliniate from the planned goal or technical requirements of a spec." and removed "or" from the overrun line. He answered question 1 "I've made a few edits for your review.", question 2 "Agreed.", question 3 "I think that works." and question 4 "Is there anything in 131 that can inform this thinking? I'm thinking we could potentially take aim at this scope of work from it, or potentially do the whole thing now. Honest thoughts?"
+
+The orchestrator then asked three questions:
+1. Is "deliniate" meant as "deviate", and does Peter want the goal-versus-technical split?
+2. Does "Agreed" on merging replace his 2026-10-24 condition ("Merge-on-green comes later, after the compile lane and fixture are green for N releases, with consumer-facing surfaces excluded"), or keep it?
+3. Should the orchestrator run the consult on option (b), the delegation slice carved out of 131 now, and include the #895 question?
+
+Peter, received 2026-11-29T00:10:07Z: "Yes to all, please"
+
+Reading: question 1 is a yes. Question 3 is a yes. **Question 2 is not answered.** It asked him to choose between replacing and keeping the condition, and "yes" picks neither. It has been put back to him.
+
+Peter, received 2026-11-29T00:13:09Z, quoting the orchestrator's option "Or wait for what the seats say about how trustworthy today's checks are?": "Wait for the seats, please". Question 2 (the 10-24 merge condition) is held for the consult results.
+
+## Delegation brief: Peter's answers (verbatim)
+
+Before these answers, the orchestrator corrected its delegation brief: Thurgood moved to "no stacking" in his cross-read (`thurgood-delegation-cross.md` point 4), so no reader's final position holds stacking. The brief had said Thurgood was for one level.
+
+The orchestrator asked:
+1. Stacking: write its conditions into ballot 2 as a later step, or run a three-reader solution round (Thurgood, Stacy, the outside reader)?
+2. Ballot 2 switches on by Peter's dated word once Stacy confirms all five preconditions (merge-hold required; strict on; a named seat reads failed push runs; a required classifier check on packed bytes plus ruling, grant, pin, allow-list and expected-list or self-test files; a record of which seat merged each PR): yes or no?
+3. Does Peter's stop-and-wait question count as the autonomy dial's "first recorded stop-and-wait friction incident under armed gates in any session" (`.kiro/issues/2026-10-24-autonomy-dial-re-deferral-trigger.md`)?
+
+Peter, received 2026-11-29T14:41:31Z:
+> Re: 1, Run the three-reader solution round on stacking.
+> Re: 2, Yes.
+> Re: 3, Yes.
+
+Reading:
+- 1: the round runs; brief `stacking-solution-round-brief.md`.
+- 2: ballot 2 arms only by Peter's dated word, after Stacy confirms all five preconditions in place. Arming is not automatic.
+- 3: the dial's trigger has fired. Ballot 1 is drafted as Peter's election of the dial. The record is Thurgood's, so Thurgood appends the dated incident line and closes it with ballot 1 (one ruling, one record: Thurgood files).
+- Still unanswered: points 1–7 of the delegation brief as a whole, and the order (#895 first, then ballot 1 and #896 together). Stacking is now pending the round, so point 4 is not settled.
+
+## Stacking round and the delegation brief: Peter's approvals (verbatim)
+
+The orchestrator presented the stacking solution round (`*-stacking-solution.md`) and asked:
+1. "Stacy's rule in ballot 1 and Thurgood's in ballot 2, or a different combination?"
+   - Stacy's rule: at a unit's end the session reports, then starts any unit of the merged `tasks.md` whose declared dependencies have all merged, branching from `main`; if none is ready, it stops; units declare dependencies at the tasks round; chain order alone is not a dependency.
+   - Thurgood's rule: while `strict: true`, a unit may branch from one open unit PR with `Stacked-on: #<PR>`, one level only; the stacked PR merges after its base, from a head updated from `main`, required checks green at that head.
+2. When nothing is ready: stop (Stacy) or work ahead without opening a PR (outside reader)?
+
+Still open from earlier: "points 1–7 of the delegation brief and the order".
+
+Peter, received 2026-11-29T14:52:02Z, quoting question 1: "I approve."
+Peter, received 2026-11-29T14:52:02Z, quoting "points 1–7 of the delegation brief and the order": "I approve."
+
+Reading:
+- Stacy's rule goes in ballot 1; Thurgood's goes in ballot 2 as a freedom that arms with ballot 2 (`strict` is one of its preconditions).
+- Points 1–7 approved: two ballots; the five preconditions; the 10-24 condition replaced (classifier for non-shipping; per-class coverage before widening into shipped code); point 4 as refined by the stacking ruling above; the corrections to "What I decide"; the new success measures; ballot 1 as the dial election under 131's F-2.
+- Order approved: #895 first, then ballot 1 and #896 together, with #896's proactive and Empowering lines re-pointed at ballot 1.
+- **Not answered: question 2** (stop, or work ahead without opening a PR). Carried as a fork into ballot 1's draft.
+- The revised statement below is new wording. Peter's approval covers the points, not this text; he reads the text in ballot 1 before ratifying.
+
+## Revised statement (the orchestrator's fold of the approved points; new text for Peter to read)
+
+**Direction.** I started DesignerPunk as a Human-AI collaboration, and early on I led closely because I had to. The work has now moved past my technical expertise, so my role changes. I set the goal and the values. The agents make the technical decisions inside that goal, and they tell me early when something better turns up or when something is costing more than we expected.
+
+**What I decide.**
+- The goal: what we are building, for whom, and how we will know it worked.
+- Values and identity: what DesignerPunk is, and how we work together.
+- Who carries a new burden: adopters, designers, my own time. For example: platform minimums, support claims, what an adopter can install, and what an adopter's agents will recommend.
+- Design direction.
+- Creating tokens, and renaming or removing any published name: tokens, components, props, tag names.
+- Removing or weakening a check that runs the real artifact, including its expected lists and self-tests.
+- Merge authority and the agent model.
+- Who owns what, and any change to a seat's scope or grants.
+- Anything hard to undo, judged at the release, not in git, and anything that changes the goal.
+
+**What the agents decide.** Technical choices that:
+- sit inside a goal I have approved;
+- can be undone: a change that leaves the published package's bytes unchanged can; anything else is judged at the release;
+- are confirmed by checks that run, not by an agent's word: CI, rehearsals and the harness, not agents agreeing with each other.
+
+The seat that owns the surface decides. Where two seats disagree, the decision comes to me.
+
+**When the agents come to me without waiting to be asked.**
+- **An opportunity**: a better solution than the plan, and what it would cost to switch.
+- **A deviation**: a change to the goal, the outcome or a burden comes to me before it is made. A change to a spec's technical requirements is decided by the spec's owner and the affected seats, written down, and reported in that unit's report. It comes to me only if it also changes the goal or a burden.
+- **An overrun**: cost, time or scope past what we expected, or a check we cannot satisfy.
+
+**Keeping the work going.** Inside an approved plan, a seat carries on to the next step unless a trigger fires. At a unit's end it writes the unit report, then starts any unit of the plan whose declared dependencies have all merged, branching from `main`. A unit's place in the list is not a dependency. [FORK, not ruled: if no unit is ready, the seat stops / works ahead without opening a PR.]
+
+**Merging.** Until a second ballot switches on, I merge every PR. That ballot lets a seat other than the author merge a PR that changes nothing shipped and touches no ruling, grant, pin, allow-list, expected list or governance file. It switches on only by my dated word, after Stacy confirms its five preconditions are in place. Merging into shipped code opens one class at a time, once a required check covers that class's risk.
+
+**How I stay informed.** I review outcomes after the fact, not every decision before it: the claims passes, a short report per unit, and anything flagged by the triggers above.
+
+**How we will know it worked.**
+- Reverts, rehearsal findings and first-real-app findings traced to a delegated decision, counted.
+- Plan deviations with no written decision, counted.
+- My own blind sample of delegated decisions, asking one thing: was this decision one of mine? It is kept apart from Stacy's counts.
+- The number of forks that reach me is reported as a cost figure only, never as a success measure.
+
+**What this replaces.** Today, technical forks come to me one at a time, and I mostly answer "as recommended". Under this direction they are settled by the owning seat, written down, and open to my review afterwards.
+
+**What does not change.** Authority is a record: a new freedom is written down before anyone uses it. I can narrow any autonomy at any time. The agents stay candid with me, and that includes saying when they think I am wrong.
+
+**The counter-argument restated at this election (Req 15.2):** "premature at solo scale". One human and agents of one model family; freedom added before the checks exist risks mistakes nobody catches. Ballot 2 staying off until its checks exist answers this for merging, not for ballot 1's decisions.
+
+## The "nothing ready" fork: Peter's ruling (verbatim)
+
+The orchestrator asked: when no unit is ready at a unit's end, (a) stop (Stacy), or (b) work ahead on a branch without opening a PR (the outside reader, which also removes the `Stacked-on:` exception)?
+
+Peter, received 2026-11-29T14:58:44Z: "(a) stop"
+
+Reading: ballot 1's "Keeping the work going" closes with "If no unit is ready, the seat stops." The `Stacked-on:` exception in TCP point 3 stays as it is until ballot 2 arms Thurgood's rule. The fork in the revised statement above is settled as (a).
+
+## After the Humorphism essays: Peter's answer (verbatim)
+
+The orchestrator asked:
+1. Run three challenges from the essays past Thurgood and Stacy for ballot 1: seats propose widening a class with evidence; one place to see the trust record; Peter can inspect the orchestrator's memory notes about him.
+2. Bring #896 F-3 next, with the class option "always-loaded text absorbs or replaces what it overlaps, in the same change, with the net stated".
+3. Would Peter like to see the orchestrator's memory notes about him?
+
+Peter, received 2026-11-29T16:14:02Z: "Yes to all three, please"
+
+Reading: the consult runs, and the class option is added to it, since it touches Thurgood's surface. F-3 comes after the consult. The memory notes are shown to Peter.
+
+## Memory notes: Peter's answers (verbatim), received 2026-11-29T16:33:43Z
+
+- To "You may want it cut down to a one-line pointer, or removed" (the new-job note): "Let's cut it." The orchestrator reads this as remove, and said so to Peter. A one-line pointer can be added back on his word.
+- To "Is 'bursty, with long gaps' still true?" (the NYC note): "Still true."
+````
+
+#### `peter-896-forks.md` (`5265d1429742d27a…`)
+
+sha256 `5265d1429742d27af36e5ff904bd3546be041418ad5e49181b84e93f8f4402b9`
+
+````markdown
+# Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
+
+Ballot: `.kiro/docs/ballots/2026-11-28-values-and-humorphism.md` on `ballot/values-and-humorphism`, § 15.
+
+- F-1: received 2026-11-28T21:48:25Z — "(A)". The orchestrator put it to him as: "(a) Recommended: at the top of Principles, beside the values. A guard sentence goes with them: write the answers down only when a decision is hard to reverse or affects a lot of people or files." The ballot's text of option (a): "In AICP, under the definitions, with the written-answer guard beside them (item 1)."
+- F-2: NOT ruled. Peter asked, received 2026-11-28T21:50:00Z or earlier (the message came in alongside a background notification; the orchestrator's next `date -u` read 2026-11-28T21:53:05Z, and the exact receipt time was not taken): "I want these to be read and understood by all agents on load as they frame how the agents work together. IIRC, we framed these almost as an extension of the Human-AI Agent framework, but different. Honest thoughts?" The orchestrator answered with a revised (c): all seven traits as practice lines in AICP, scoped to people and seats. It asked Peter to confirm two points: (1) all seven as practice lines; (2) scope widened to seat-to-seat. Peter, received 2026-11-28T21:53:05Z: "Let's consult the team, please". Neither point is confirmed.
+- F-2: received 2026-11-29T15:43:58Z, "Points 1–5 as written, file the record". The question put to him was "points 1–5 as written, with the Domain Respect overlap filed as a record for 131? Or change any part?" The points:
+  1. All seven traits go in AICP, each as one line naming what it asks and its limit, the limit naming an existing rule. The naming-only sentence is dropped.
+  2. The traits cover seat-to-seat work too, with one precedence line: where a record governs (a brief, a write scope, a signing act, stop-and-wait), the record decides what is done and the trait shapes how.
+  3. Adaptive stays with work with people only.
+  4. Instruments and mechanical duties are exempt.
+  5. About 40 more always-loaded words.
+  - The orchestrator also told him that ballot 1 (#900) re-points the Proactive and Empowering lines.
+  - Reading: F-2 is ruled as points 1–5. The record of the Domain Respect overlap (Ada's, Lina's and Thurgood's charters) is filed for Spec 131's cleanup. Thurgood owns and files it, as 131's owner.
+- F-7: received 2026-11-29T15:58:56Z, "Let's read them first, but two thoughts (not conditions, requirements, etc. — just thoughts) going in: 1. I don't want to mindlessly add more context to add more. All context should thoughtfully added and edited without redundancies and critical points highlighted. 2. To the "not all at once" perspective, I believe at one point we surfaced that some of the principles were already present in our existing ways of working. So my view, unless there's pushback, would be that we've all ready at least cleared that hurdle at least in-part. Honest thoughts?"
+  - The question put to him: (a) caution 3 is met, or (b) the orchestrator also reads the five autonomy essays before ballot 1 ratifies.
+  - Reading: F-7 is (b); the five essays are read first. Peter labels his two thoughts as not conditions. They are recorded, not ruled.
+- F-3: received 2026-11-29T16:33:43Z. Peter quoted "Points 1–5 as written?" and answered "Agreed." He quoted "Core Goals: (a) a pointer, or (b) cut it?" and answered "(a)".
+  - The question put to him: points 1–5, from Thurgood's and Stacy's consults (`thurgood-three-challenges.md`, `stacy-three-challenges.md`):
+    1. Every always-loaded change carries an overlap list (a grep of the always-loaded set for the new text's terms, each hit marked absorbed, replaced, or kept with a reason; a missing list is a Stacy finding) and states its net words, per seat session too. The target is a stated net, not net-zero. It lives in the ballots README § "Conventions".
+    2. Thurgood redrafts #896 (R3) and ballot 1 (#900) together, in one pass. He cuts the union of both seats' named overlaps, which takes the growth to about +510 to +565, and commits Peter's quoted rulings into each ballot.
+    3. Ballot 1 gets one sentence: Peter can narrow any class; a seat may propose widening one, on Stacy's findings counts, never approval counts; Peter decides.
+    4. A register row in `governance/classification-map.md` records the delegated classes with their evidence and dated widenings and narrowings. Seat merges are recorded as `proposed`, not `dormant`.
+    5. The orchestrator's memory notes are its own practice. A memory note is never the record of a ruling.
+  - The Core Goals fork: (a) replace its role line with a short pointer, keeping the change visible in an identity doc; or (b) cut it outright.
+  - Reading: all five points are agreed; Core Goals is (a), a pointer.
+- F-4: received 2026-11-29T16:34:55Z, "(a), please".
+  - The question put to him: (a) Item 6, the charters' restatements of AICP becoming pointers, goes in this unit, applied in the joint PR with ballot 1's charter edits; or (b) separately (its own PR, or Spec 131).
+  - Reading: (a).
+- F-5 with ballot 1 F-1: received 2026-11-29T16:42:49Z, "Re: 1, Yes."
+  - The question put to him: points 1–5, from Leonardo's, Lina's and Thurgood's `*-adopter-coupling.md`:
+    1. #896 F-5 (a), shipped to adopters, with ballot 1 F-1 (a), adopters unchanged.
+    2. The consumer overlay renders Empowering ("return the human's decisions as options with their costs") and Proactive ("…and stop") in their pre-ballot-1 wording.
+    3. The re-pointed Framework and PDW lines that ship raw in `governance/` are scoped to "DesignerPunk's own seats". Ballot 1's adopters-unchanged claim and evidence are corrected to check `governance/` too.
+    4. A check at application: no "Who Decides" pointer in `canonical/_consumer-output/`.
+    5. A record is filed for a later adopter ballot, with Leonardo consulted.
+- Check before the redraft: received 2026-11-29T16:42:49Z, "Re: 2, Yes". Thurgood checks whether adopters' agents load the raw `.kiro/steering` copies shipped in the package.
+- F-6: received 2026-11-29T16:42:49Z, NOT ruled. Peter: "Re: 3, Leaning (c), but the the relevant agents have proposals to mitigate concerns or improve the direction they collectively agree to? A very specific instance that could be applicable is I've found the operator often starts writing spec that should have been immediately handed off to Thurgood. Extracted, I suppose my concern is ensuring that triggers for each agent to step in will be recognized.Honest thoughts?"
+- F-6 follow-up: received 2026-11-29T16:44:44Z, "I agree with the class option. Also, we should run a consultation."
+  - The orchestrator had proposed (c′): the pilot runs as a solution round. Each seat names up to three cited times it should have been brought in, with Peter's instance as item 1 ("the operator often starts writing spec that should have been immediately handed off to Thurgood"). For each, it proposes a recognizable trigger, mechanical where possible (for example, a check comparing a commit's `Agent:` line with the write scope of the files it touches), and a habit rule where no check can see. An outside reader checks the set, and it is filed as one record feeding 131.
+  - The class option: triggers that hand work to a seat are mechanical wherever possible, with habit rules only for what no check can see.
+  - Reading: the class option is agreed. F-6 is not yet ruled; a consultation on (c′) runs first.
+- F-6: received 2026-11-29T16:50:06Z, "(c′) as sharpened, please".
+  - The question put to him: (c′) as sharpened, from the nine `*-f6-triggers.md` answers.
+    - A pilot at application. Each seat names up to three cited times it was brought in late or not at all, and proposes for each a trigger labelled mechanical, habit or none, naming the event it watches. Each seat has at most one habit rule.
+    - Item 1 is Peter's instance, with its three cited cases: Spec 127's #175, #178 and #179; #276; and the 2026-11-29 "Revised statement".
+    - The seats' named moments seed the pilot.
+    - The `Agent:`-versus-`writeScope` check is at most advisory, feeding Stacy's claims pass. It is not the fix for Peter's case.
+    - The candidate fixes for his case: the outside reader's brief-citation PR check; Thurgood's `**Draft carried**:` brief line; a Claude Code hook (unverified); and the habit rule, which the orchestrator has adopted as practice.
+    - One outside cross-check; one record feeding 131 § 7.
+  - Reading: F-6 is (c′) as sharpened. All of #896's forks F-1 to F-7 are now ruled.
+````
