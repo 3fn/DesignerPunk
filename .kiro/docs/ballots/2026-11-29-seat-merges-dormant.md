@@ -1,6 +1,6 @@
 # Ballot Measure: seat merges, dormant until Peter arms them — delegation ballot 2 of 2
 
-**Date**: 2026-11-29 (drafted from 2026-11-29T15:11:07Z, `date -u`; **R2 from 2026-11-29T17:03:27Z**: the rulings log committed, seat merges recorded as `proposed` in the register, and ballot 1's R2, `34d9b03cf`, read through)
+**Date**: 2026-11-29 (drafted from 2026-11-29T15:11:07Z, `date -u`; **R2 from 2026-11-29T17:03:27Z**: the rulings log committed, seat merges recorded as `proposed` in the register, and ballot 1's R2, `34d9b03cf`, read through; **R3 from 2026-11-30T03:33:16Z**: § 4 checked against Peter's class option, which ballot 1 Item 16 adopts, and the rulings log re-carried)
 **Drafted by**: Thurgood (Civitas steward; owner of Task-Completion-Protocol, Core Goals and Process-Development-Workflow; holder of the CI regime's standing test-lane scope and of `merge-hold.yml`'s bounded-fix scope; owner of `tools/agent-generator/verify-gate-registration.sh`).
 **Status**: **DRAFT — dormant**. Nothing here is applied, and nothing here switches on. A merge of this file's PR ratifies nothing; only Peter's dated words in this Status line do (`.kiro/docs/ballots/README.md` § "The Ratification Protocol"). **Ratifying this text does not arm it.** Seat merges switch on only by a separate `**Armed**:` line carrying Peter's dated words, written after Stacy's confirmation record shows all five preconditions in place (§ 3; Peter, 2026-11-29T14:41:31Z). F-1 asks whether ratification and arming are two acts or one.
 **Armed**: not armed.
@@ -23,7 +23,7 @@
 
 ## 1. Authority (Peter's words, verbatim, with receipt times)
 
-Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`5265d1429742d27a…`), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
+Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`e5c8d1e265f2bfea…` at R3; `5265d1429742d27a…` at R2), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
 
 - **Merging, first answer** (received before 2026-11-29T00:10:07Z; exact time not taken), to "Should merging change too? Today you merge every PR. One option is that agents merge on green for technical units, while governance changes stay yours.": "Agreed."
 - **2026-11-29T00:13:09Z**, quoting "Or wait for what the seats say about how trustworthy today's checks are?": "Wait for the seats, please". The 10-24 condition was held for the consult.
@@ -31,6 +31,7 @@ Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-ro
 - **2026-11-29T14:52:02Z**, quoting "Stacy's rule in ballot 1 and Thurgood's in ballot 2, or a different combination?": "I approve." So Thurgood's stacking rule is a freedom that arms with this ballot.
 - **2026-11-29T14:52:02Z**, quoting "points 1–7 of the delegation brief and the order": "I approve." The orchestrator's reading, for this ballot: two ballots; the five preconditions; **the 10-24 condition replaced — a classifier for the class that ships nothing, and per-class coverage before widening into shipped code**.
 - **2026-11-29T16:33:43Z**, #896 F-3 point 4, "Agreed.": "A register row in `governance/classification-map.md` records the delegated classes with their evidence and dated widenings and narrowings. Seat merges are recorded as `proposed`, not `dormant`." Ballot 1 item 14 adds the row, with this ballot's seat-merge scope at `proposed`; this ballot moves that scope (sites A5 and B10).
+- **2026-11-30T03:23:35Z**, adopting the class option "every rule that widens agent freedom states which outside-the-model detector its evidence comes from, and treats a zero with no detector as no evidence.": "Let's also go with the class option." Its placement is ballot 1 Item 16, a ballots README bullet; this ballot is checked against it (§ 4).
 - **The condition replaced** (Peter, 2026-10-24, Spec 131 F-2, as the outline records it): "Merge-on-green comes later, after the compile lane and fixture are green for N releases, with consumer-facing surfaces excluded."
 
 **What is approved and what is not.** Peter approved the five preconditions, arming by his dated word after Stacy's confirmation, the replacement of the 10-24 condition, and Thurgood's stacking rule in this ballot. He has not read this text. The checks that make each precondition verifiable (§ 3), the classifier's minimum exclusions, the merge tool, and the two-part structure are this draft's, marked *(drafting)* where they first appear.
@@ -101,6 +102,11 @@ Each row names the verification Stacy runs, the builder, and the grant the build
 5. **Narrowing**: Peter can switch seat merges off, or narrow the class, by a recorded rule at any time. A finding traced to a seat merge is reason to (ballot 1 § 2, "What does not change").
 
 **Widening into shipped code, one class at a time.** Each class arms by its own later ballot, which names: the class (by path or by packed-bytes region); the required checks that measure its risk; the number of releases those checks have run required and clean; and Peter's dated word. Examples from the consults, so the bar is concrete: Android token output (`harness-android-tokens`, required since #717, one release since, v16.3.0; Data cross item 3); iOS (no iOS context is required; Kenya R1 item 4); web rendered behaviour (no browser lane; Sparky cross item 3). Leonardo's form of the bar, kept as one input to those ballots: the 10-24 condition plus Sparky's web rehearsal term (Leonardo cross item 3).
+
+**Checked against the class option** (ballot 1 Item 16, adopted by Peter 2026-11-30T03:23:35Z; R3). This ballot widens agent freedom twice: arming, and each later class into shipped code. **Both comply as written; no text changes.**
+- **Arming** rests on Stacy's confirmation record, and each of its five sections pastes a detector outside the model: the branch-protection API's output (P1, P2, P4), `verify-gate-registration.sh`'s result (P1, P4), a fixture run's URL (P4), the merge tool's dry-run output (P5) and `gh run list`'s output (P3). The eligible class is defined by packed bytes and an exclusion list, both computed.
+- **Each later class** arms by its own ballot naming "the required checks that measure its risk" and "the number of releases those checks have run required and clean". A required check is a detector outside the model. A class with no such check has no evidence to cite: the consults' own examples say no iOS context is required and no browser lane exists.
+- **One reading, stated**: "run required and clean" could count a release in which the check ran but never over the class's changes, which is a zero with no detector. Item 16 already treats that as no evidence, and it binds the later ballot as it is drafted. Adding "over that class's changes" here would say it twice, so I have not.
 
 ## 5. Part A: at ratification
 
@@ -630,7 +636,7 @@ A grows only if "continue" runs between Peter's sittings, and that is a forecast
 
 ## 12. Rulings (Peter), carried whole
 
-**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2).
+**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2). At R3 the second record has three more sections, the same bytes as ballot 1 § 13 and #896 § 19 carry.
 
 #### `peter-role-direction-draft.md` (`26ed2e4a656e5be6…`)
 
@@ -824,9 +830,9 @@ Reading: the consult runs, and the class option is added to it, since it touches
 - To "Is 'bursty, with long gaps' still true?" (the NYC note): "Still true."
 ````
 
-#### `peter-896-forks.md` (`5265d1429742d27a…`)
+#### `peter-896-forks.md` (`e5c8d1e265f2bfea…`)
 
-sha256 `5265d1429742d27af36e5ff904bd3546be041418ad5e49181b84e93f8f4402b9`
+sha256 `e5c8d1e265f2bfea2c4465576391c0eb7bc93e55595fe415cb36211f29076fc8`
 
 ````markdown
 # Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
@@ -880,4 +886,60 @@ Ballot: `.kiro/docs/ballots/2026-11-28-values-and-humorphism.md` on `ballot/valu
     - The candidate fixes for his case: the outside reader's brief-citation PR check; Thurgood's `**Draft carried**:` brief line; a Claude Code hook (unverified); and the habit rule, which the orchestrator has adopted as practice.
     - One outside cross-check; one record feeding 131 § 7.
   - Reading: F-6 is (c′) as sharpened. All of #896's forks F-1 to F-7 are now ruled.
+
+## The joint redraft's three flagged deviations: Peter's answers (verbatim), received 2026-11-29T22:29:13Z
+
+The orchestrator asked:
+1. The traits section is +58 words, not "about 40": (a) keep it, or (b) cut it back to about 40.
+2. Two trait lines changed meaning ("Earn autonomy" now rests widening on Stacy's findings counts; "Contribute without being summoned" now says "a decision that is the person's"): accept both, or keep the old wording for "Earn autonomy"?
+3. Ballot 1 F-8: (a) "checks that run, never an agent's word", or (b) "checks that no model writes".
+
+Peter: "Re: 1, (a)
+Re: 2, how was this recommendation formed?
+Re: 3, Could you provide me a fuller context of my words, please?"
+
+Reading:
+- 1 is ruled: (a), keep the traits section at +58 words.
+- 2 is a question, not an answer. Not ruled.
+- 3 is a question, not an answer. Not ruled. The orchestrator owes a correction: the phrase "checks that no model writes" was the orchestrator's wording in the first draft statement, written in Peter's voice; Peter edited that draft in two other places and left this line as it was. The orchestrator's message called it "your own words" and "your original wording", which overstated it.
+
+## Item 2 and F-8: Peter's answers (verbatim), received 2026-11-30T03:09:38Z
+
+The orchestrator had answered Peter's two questions: item 2's history (Ada's earlier caution, F-3 point 3, Thurgood's fold), with a suggested Ada and Stacy read; and F-8's history (the phrase was the orchestrator's first-draft wording, which Peter left as it was).
+
+Peter: "Re: Item 2, Run it past Ada and Stacy, please.
+Re: Item 3, It somehow reads awkward to me, but I'm not super confident in my view. What are your honest thoughts on something like "mechanical checks, not written assertions"?"
+
+Reading:
+- Item 2: the Ada and Stacy read runs (`item2-earn-autonomy-consult-brief.md`). Not ruled.
+- F-8: a question, with a wording Peter offers tentatively. Not ruled. Peter's words are not to be carried into the ballot until he picks a wording.
+
+## Ballot 1 F-8: Peter's ruling (verbatim), received 2026-11-30T03:11:59Z
+
+The orchestrator offered: (a) "Mechanical checks, not an agent's claim" (recommended); (b) "Mechanical checks, not written assertions", as Peter wrote it; (c) something else. Its reasons: "assertion" already means a test check in this repo's law docs; "claim" matches what Stacy audits.
+
+Peter, quoting "(a) "Mechanical checks, not an agent's claim" (recommended).": "Agreed."
+
+Reading: F-8 is ruled (a). Ballot 1's law text (Item 1) and every line that carries the same phrase read "mechanical checks, not an agent's claim". F-8's fork text is also corrected to say the earlier phrase "checks that no model writes" was the orchestrator's first-draft wording, which Peter left as it was. Thurgood files it, in ballot 1. The wording of where the phrase sits around it is Thurgood's; any change of meaning beyond the swap comes back to Peter.
+
+## Item 2 ("Earn autonomy") and its class option: Peter's ruling (verbatim), received 2026-11-30T03:23:35Z
+
+The orchestrator presented Ada's and Stacy's converged fix (`ada-item2-cross.md`, `stacy-item2-cross.md`), within F-3 point 3:
+1. A count names what it covers: the class's `**Decided**:` lines.
+2. Only findings from detectors outside the model count: reverts, required checks, rehearsals and first-real-app builds.
+3. A zero counts only where one of those ran over that class.
+4. A claims-pass finding can narrow a class but never widen it.
+5. Peter's latest release sample for the class is cited, never a gate; if it holds none, the proposal says so and Peter may draw some.
+6. Peter decides, by a recorded rule.
+Plus: "Contribute without being summoned" scoped, DesignerPunk's own seats to ballot 1's classes, elsewhere "anything consequential" (Ada's wording, Stacy accepts).
+Options: (a) adopt the shared fix and the scoped line (recommended); (b) keep the old "Earn autonomy" line; (c) something else.
+Class option: "every rule that widens agent freedom states which outside-the-model detector its evidence comes from, and treats a zero with no detector as no evidence."
+
+Peter: "(a), please. Let's also go with the class option."
+
+Reading:
+- Item 2 is ruled (a): the shared fix, points 1–6, and the scoped "Contribute" line.
+- The class option is adopted. Its placement and wording are Thurgood's; the meaning is the sentence quoted above.
+- Not adopted: the orchestrator's earlier class option on term clashes in the overlap list (Peter's F-8 "Agreed." quoted option (a) only).
+- Thurgood files all of these, in #896 and ballot 1 (#900); ballot 2 (#901) is checked against the class option.
 ````
