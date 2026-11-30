@@ -23,7 +23,7 @@
 
 ## 1. Authority (Peter's words, verbatim, with receipt times)
 
-Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`e5c8d1e265f2bfea…` at R3; `5265d1429742d27a…` at R2), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
+Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`67c79ec3d039660b…` at R3; `5265d1429742d27a…` at R2), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
 
 - **Merging, first answer** (received before 2026-11-29T00:10:07Z; exact time not taken), to "Should merging change too? Today you merge every PR. One option is that agents merge on green for technical units, while governance changes stay yours.": "Agreed."
 - **2026-11-29T00:13:09Z**, quoting "Or wait for what the seats say about how trustworthy today's checks are?": "Wait for the seats, please". The 10-24 condition was held for the consult.
@@ -636,7 +636,7 @@ A grows only if "continue" runs between Peter's sittings, and that is a forecast
 
 ## 12. Rulings (Peter), carried whole
 
-**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2). At R3 the second record has three more sections, the same bytes as ballot 1 § 13 and #896 § 19 carry.
+**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2). At R3 the second record has four more sections, the same bytes as ballot 1 § 13 and #896 § 19 carry.
 
 #### `peter-role-direction-draft.md` (`26ed2e4a656e5be6…`)
 
@@ -830,9 +830,9 @@ Reading: the consult runs, and the class option is added to it, since it touches
 - To "Is 'bursty, with long gaps' still true?" (the NYC note): "Still true."
 ````
 
-#### `peter-896-forks.md` (`e5c8d1e265f2bfea…`)
+#### `peter-896-forks.md` (`67c79ec3d039660b…`)
 
-sha256 `e5c8d1e265f2bfea2c4465576391c0eb7bc93e55595fe415cb36211f29076fc8`
+sha256 `67c79ec3d039660b1c2c178ad84ab27f4d97dcb4d87ad0177262a7944dc8a7ed`
 
 ````markdown
 # Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
@@ -942,4 +942,19 @@ Reading:
 - The class option is adopted. Its placement and wording are Thurgood's; the meaning is the sentence quoted above.
 - Not adopted: the orchestrator's earlier class option on term clashes in the overlap list (Peter's F-8 "Agreed." quoted option (a) only).
 - Thurgood files all of these, in #896 and ballot 1 (#900); ballot 2 (#901) is checked against the class option.
+
+## Ballot 1 F-2 (is this 131's "one delegation ballot"?): Peter's ruling (verbatim)
+
+The orchestrator presented F-2: (a) these ballots are 131's delegation, with 131's three pieces left to its own units; (b) 131 still owes its own delegation ballot.
+
+Peter, received 2026-11-30 (before the ruling below; exact time not taken): "My thought is to leave an inbound for 131 to evaluate if what we've accomplished with this effort satisfies the needs and requirements 131 intended, and the spec can be updated accordingly. Honest thoughts?"
+
+The orchestrator agreed, with three adjustments, and asked: "shall I record F-2 as your third option: an inbound for 131 to judge whether these ballots meet its needs, ballot 1 worded so it doesn't claim to, and Thurgood filing the inbound, with ballot 1's application?"
+
+Peter, received 2026-11-30T03:41:40Z: "Yes, record F-2 that way, please."
+
+Reading:
+- F-2 is ruled as a third option, (c). Ballot 1 does not claim to be, or to satisfy, Spec 131's "one delegation ballot". It cites 131's F-2 ruling as part of its authority, and names the inbound.
+- Thurgood files an inbound in `.kiro/specs/131-governance-simplification/` with ballot 1's application. It reports what these ballots delegate and what they leave untouched, for 131 to judge against its own aims and update the spec accordingly. It holds context, not an obligation, and it decides nothing for 131.
+- Thurgood, as 131's owner, reads this shape before ballot 1's wording changes; anything he raises comes back to Peter.
 ````
