@@ -1,11 +1,11 @@
 # Ballot Measure: shared values and Humorphism in the collaboration docs
 
-**Date**: 2026-11-28 (drafted from 2026-11-28T13:19:58Z, `date -u`; R4 from 2026-11-30T03:33:16Z; R6 from 2026-11-30T04:50:15Z)
+**Date**: 2026-11-28 (drafted from 2026-11-28T13:19:58Z, `date -u`; R4 from 2026-11-30T03:33:16Z; R6 from 2026-11-30T04:50:15Z; R7 from 2026-11-30T14:01:34Z)
 **Drafted by**: Thurgood (Civitas steward; owner of AI-Collaboration-Principles, Core Goals and Start Up Tasks, and profile author of their operative sets; formalizer of Spec 131, where this ballot was ruled).
 **Direction** (Peter's words, verbatim, with their receipt times):
 - 2026-10-24, Spec 131 R0, `feedback/design-outline.md` § "[PETER R0]" items 7–10: "we might actually want to consider making part of our steering documentation" (the four values); "We also might want to fold in the Humorphism principles into the AI-Human collaboration framework."; on the three cautions, "Re: Caution 1, Agreed, so long as the surfacing and drafting is in alignment with the values. Re: Caution 2, Agreed. Re: Also, Agreed."; "Well, you can't add without growing, so that makes sense. The thing about values is they're not conditional; they inform everything from how one contextualizes content to decision making."; "Re: 1, Let's go (c)" (option (c): stated in AI-Collaboration-Principles, elaborated in AI-Collaboration-Framework); "Re: 2, I think there's an argument for the Humorphism values to be in the Principles doc, too. Maybe this is something we should ask the other agents to weigh in on since they have digital skin in the game, too."
 - 2026-11-28T13:03:42Z (the orchestrator's `date -u` at receipt), answering "(a) leave it with 131 … (b) have Thurgood draft the values ballot now, on its own": **"File the record; (b) draft it now."** Option (b), as presented (the orchestrator's text, not Peter's): "Thurgood drafts the values ballot now, on its own: the four shared values and the Humorphism traits stated briefly in AI-Collaboration-Principles, with the patterns in AI-Collaboration-Framework. Paraphrase and cite; never copy."
-**Status**: **DRAFT, revised at R6** (2026-11-30; all seven forks ruled, and the joint redraft's flagged deviations ruled, § 15; the rulings log carried whole in § 19; the R3 and R4 ledgers in § 18). Nothing here is ratified. Peter's words above and in § 19 direct the draft; none ratifies its text.
+**Status**: **DRAFT, revised at R7** (2026-11-30; all seven forks ruled, and the joint redraft's flagged deviations ruled, § 15; the rulings log carried whole in § 19; the R3, R4, R6 and R7 ledgers in § 18). At R7, ballot 1's F-5 is ruled (a) (Peter, 2026-11-30T13:53:24Z, "Proceed as the team has recommended — includes (a) if I understand correctly."): 131's freeze does not hold this ballot (§ 11). This ballot and ballot 1 are the delegation stream's two ballots to apply; ballot 2 is carried into Spec 131; the stream's scope, end and stop rule are in `.kiro/issues/2026-11-30-delegation-stream-scope-and-end.md`. Nothing here is ratified. Peter's words above and in § 19 direct the draft; none ratifies its text.
 **R3 is a joint pass with ballot 1** (`2026-11-29-delegation-decision-classes`, PR #900, at its R2 `34d9b03cf`; Peter, F-3, 2026-11-29T16:33:43Z, "Agreed." to points 1–5). The two ballots are applied in one PR (§ 13). Every always-loaded figure in § 9 is for the two together, and for this ballot alone.
 **Record**: `.kiro/issues/2026-11-28-values-ballot-owed.md` (rule 10; filed in its own PR, § 14).
 **Required reviewer**: **Stacy**. She is the census reader (§ 12) and the C1 confirmer and signer of the AICP, Core Goals and Start Up Tasks units this ballot changes.
@@ -467,7 +467,7 @@ The ambient embed of Process-Development-Workflow in Thurgood's charter carries 
 | Opinionated and Proactive widen my seat; discount my support (Lina) | Recorded in the conflict statement; F-2 |
 | The added length pays off only if procedural text leaves in the same unit (Sparky 7) | Items 5 and 6; **F-3**, **F-4** |
 | The always-loaded set is about 11.7k words, and ask (c) grows it (Outside R1 6) | § 9: 12,218 at `b2db8a7e2`, +82 |
-| The freeze would also catch the values ballot (Outside R2 6) | § 11, corrected at R6: 131's freeze is ruled in (its § 4 (d)); its exemption and N are open; whether it binds this ballot is ballot 1's F-5, open for Peter |
+| The freeze would also catch the values ballot (Outside R2 6) | § 11, corrected at R6: 131's freeze is ruled in (its § 4 (d)); its exemption and N are open. Ballot 1's F-5 is ruled (a) at R7 (Peter, 2026-11-30T13:53:24Z): the freeze is not in force until 131 puts it in place, so it does not hold this ballot |
 
 ---
 
@@ -487,7 +487,7 @@ The ambient embed of Process-Development-Workflow in Thurgood's charter carries 
 
 **The park line does not need re-ruling.** 131's park (outline § 13, "Spec outcome (2026-11-05, Thurgood)", re-ask on `.kiro/specs/132-*/completion/first-family-measured-cost.md`) is untouched by this ballot: R1 ask (c) made the ballot "not gated on 131's later phases", and Peter's (b) drafts it on its own. The park did not hold the ballot back; the missing record did. **The outline does get dated pointers**: § 5 (L129, "Where the values live is the values ballot's question") and § 7 (L203) say that the ballot now exists, where, and that F-6 asks when § 7 runs. They ride the record's PR (§ 14), as my act as 131's formalizer, and they change no ruling. If Peter rules F-6, § 7 gets one more dated line carrying his words.
 
-**131's freeze** *(corrected at R6, as 131's owner; R3 said "The freeze is fork F-5 in 131, unruled, and is not law. It does not hold this ballot.", which was false)*. `[OUTSIDE R2]` item 6 noted that 131's freeze ("admit no new governance law except deletions until the rehearsal is green") would also catch this ballot. 131's outline (`origin/main` `c13f27055`) rules the freeze in, as its § 4 (d), by Peter's F-9 ruling (2026-10-24); what is open there is its exemption (131's F-5) and its number N (131's F-7). Whether it binds this ballot and ballot 1 now is ballot 1's F-5, which sets out the facts and is Peter's to rule; no option is recommended there.
+**131's freeze** *(corrected at R6, as 131's owner; R3 said "The freeze is fork F-5 in 131, unruled, and is not law. It does not hold this ballot.", which was false)*. `[OUTSIDE R2]` item 6 noted that 131's freeze ("admit no new governance law except deletions until the rehearsal is green") would also catch this ballot. 131's outline (`origin/main` `c13f27055`) rules the freeze in, as its § 4 (d), by Peter's F-9 ruling (2026-10-24); what is open there is its exemption (131's F-5) and its number N (131's F-7). Whether it binds this ballot and ballot 1 now is ballot 1's F-5, which sets out the facts and is Peter's to rule; no option is recommended there. *R7*: **F-5 is ruled (a)** (Peter, 2026-11-30T13:53:24Z, "Proceed as the team has recommended — includes (a) if I understand correctly."; § 19): the freeze is not in force until 131 puts it in place, so it does not hold this ballot. The native exemption and the freeze's start are handed to 131 in ballot 1's Item 17 inbound, which also lists the law this ballot adds.
 
 ---
 
@@ -1783,15 +1783,26 @@ sha256 `dd1b4df96e32359dc9550eda4c2c81a414c30632429ed69358b86a7847594345`
 - **The census** is re-run with ballot 1's Framework section and Site 2f's pointer (§ 12, appendix): digests unchanged, `0e3af163…` → `e7eb05b2…`.
 - R5 was a record-only pass (the log re-carried, the joint figures and the census diff re-taken) and has no ledger entry of its own; its commit message says what it did.
 
+
+#### [THURGOOD R7]
+
+*2026-11-30 (from 2026-11-30T14:01:34Z), with ballot 1's R6. The ruling: Peter, 13:53:24Z, "Proceed as the team has recommended — includes (a) if I understand correctly." (§ 19). The consults behind it, the order consult and the clean-end consult, are spliced in ballot 1 § 12 (Rounds 8 and 9), not here.*
+
+- **Ballot 1's F-5, ruled (a)**: § 11 and § 10's freeze row now say the freeze does not hold this ballot.
+- **The served-doc pass** (the clean-end shape): nothing in this ballot moves. Item 1's questions stay in AICP by F-1 (a), and item 2's section by Peter's keeping its +58 (2026-11-29T22:29:13Z, "Re: 1, (a)"); their fuller forms are already served (item 3). The joint figures are unchanged: this ballot alone +206 on the identity docs, both together +609 (ballot 1 § 6, re-run at its R6).
+- **Ballot 2 carried into Spec 131**: this ballot's text names ballot 2 only in spliced consult answers, which stay as written.
+- **The stream's record**: `.kiro/issues/2026-11-30-delegation-stream-scope-and-end.md`, in its own PR, holds the scope (this ballot, ballot 1 and the carried ballot 2), the end event, the stop rule and the handoff to 131. This ballot's F-6 (c′) pilot record, filed at application, is one of the handoff's pointers.
+- **The log** is re-carried in § 19.
+
 ---
 
 ## 19. Rulings (Peter), carried whole
 
-**Source.** The orchestrator's record `consults-2026-11-27/answers-865-866/peter-896-forks.md`, outside the repository, carried below byte for byte inside a four-backtick fence, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In the record, only quoted words are Peter's; the "Reading" lines and the framing of each question are the orchestrator's, as it marks them. The record also carries ballot 1's F-1 ruling (with #896 F-5) and the check on raw steering, which ballot 1 § 13 carries too. Since R3 it has eleven more sections (the flagged deviations; item 2 and F-8 in three; ballot 1 F-2; ballot 1 F-3 in two; the word growth, the orchestrator as a party and F-4; the two confirmations; F-6; F-7), and ballot 1 § 13 and ballot 2 § 12 carry the same bytes.
+**Source.** The orchestrator's record `consults-2026-11-27/answers-865-866/peter-896-forks.md`, outside the repository, carried below byte for byte inside a four-backtick fence, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In the record, only quoted words are Peter's; the "Reading" lines and the framing of each question are the orchestrator's, as it marks them. The record also carries ballot 1's F-1 ruling (with #896 F-5) and the check on raw steering, which ballot 1 § 13 carries too. Since R3 it has eleven more sections (the flagged deviations; item 2 and F-8 in three; ballot 1 F-2; ballot 1 F-3 in two; the word growth, the orchestrator as a party and F-4; the two confirmations; F-6; F-7), and ballot 1 § 13 and ballot 2 § 12 carry the same bytes. *R7*: re-carried as it stands after its four 2026-11-30 afternoon sections (the order consult, the clean-end shape, Peter's 13:53:24Z answer and the upgrade rehearsal), sha256 `51dcdd9dceee11db2bc4cc0b2f21393e298e958a141eaba27aa733fcb11c026d`; `924f0076…` at R6. Ballot 2's text, with its § 12, is now in Spec 131 as an inbound (carried at R7).
 
-#### `peter-896-forks.md` (`924f0076da663eb1…`)
+#### `peter-896-forks.md` (`51dcdd9dceee11db…`)
 
-sha256 `924f0076da663eb1e24e10c8a404447eb445366a760945b7e88e2a6d6afdf2c1`
+sha256 `51dcdd9dceee11db2bc4cc0b2f21393e298e958a141eaba27aa733fcb11c026d`
 
 ````markdown
 # Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
@@ -2002,6 +2013,49 @@ Reading:
 - F-7 is ruled (a): the paragraph is cut.
 - Whether a pointer stays is delegated to Thurgood and the orchestrator, to decide together. If they disagree, under F-3 (ii) (the orchestrator as a party) both positions go to Peter.
 - The class option was not addressed, so it is not adopted.
+
+## Ballot 1 F-5: discussion, and the order consult (received 2026-11-30T13:18:22Z)
+
+*Not a ruling. F-5 stays open.* Peter asked to have (a) and the class option expanded; asked "Was the freeze intended to start before, or as part of, 131?" (orchestrator: the record does not say; evidence both ways laid out); asked "And what's the risk of going with (c) over the recommeded (a)?"; then asked "What if we just did 131?" The orchestrator read that as putting 131 ahead of 132's first family, which changes the (x′) order Peter ruled on 2026-11-05, and proposed a blind consult. Peter, verbatim:
+
+> "Yes, run the consult with all five seats, please"
+
+The five seats: Thurgood, Leonardo, Stacy, Kenya, Data. Brief: `order-131-vs-132-consult-brief.md`.
+
+**Correction (orchestrator, same day):** the "(x′) order" in the entry above is stale. Peter's 2026-11-28T03:45:37Z pivot ("Yes to 1, U2 before 132, keep 131. …") put 133's token half ahead of 132; 132's outline is settled, not a placeholder. Kenya caught it; the consult brief carries a CORRECTION section.
+
+## The order consult's result, and the clean-end shape (received 2026-11-30T13:41:11Z)
+
+*Not a ruling on F-5, #901 or the ratification test.* The order consult (two rounds, five seats; `order-131-vs-132-consult-brief.md`, `order-131-cross-read-brief.md`, and the ten `*-order-131-*.md` answers) converged on keeping the 2026-11-28 order. Peter then said, verbatim:
+
+> "I think I'm trying to "have my cake and eat it, too" here. I'd like us to be able to leverage these now if possible, but I also want us to be setup for success and leave a scope of work with a clean end — even if it's only a partial scope of work that blends into another spec like 131. Honest thoughts?"
+
+The orchestrator proposed a shape (its words, in `clean-end-consult-brief.md`). Peter, verbatim:
+
+> "Yes, brief Thurgood and Stacy on that shape, please. Read them into the class option for consideration, too, please."
+
+## Ballot 1 F-5, #901 carried, the clean-end shape and its class option (received 2026-11-30T13:53:24Z)
+
+Put to Peter (orchestrator's summary, after the order consult and the clean-end consult with its cross-read; answer files `*-order-131-*.md` and `*-clean-end*.md`): (1) F-5, where the order consult converged on (a); (2) carry #901 into 131, a change to his 2026-11-29T14:52:02Z approval of two ballots; (3) the clean-end shape as the two seats settled it; (4) the class option, practised now and handed to 131. The upgrade rehearsal was named as separate and still open. Peter, verbatim:
+
+> "Proceed as the team has recommended — includes (a) if I understand correctly."
+
+**Reading** (orchestrator): yes, (a) is the team's recommendation. Covered, as recommended:
+- **F-5 (a)**: the freeze is not in force until 131 puts it in place. The inbound ballot 1 leaves for 131 lists the law these ballots add. Native's exemption is handed to 131 as the team's principle: when the freeze applies, it exempts law that a spec already in the order (132, 133) names in its requirements or tasks; whether native's freeze starts at 132's first green or is in force with that exemption is left to 131's requirements round.
+- **#901 carried into 131**: its whole text moved into 131 as an inbound, a CARRIED stub at its ballot path (Spec 128 precedent); #900 corrects only the sites that would read false; the seat-merge scope stays `proposed`. § 2's merging sentence is Peter's to correct at ratification.
+- **The clean-end shape**: #896 and #900 proceed after a served-doc pass, with the remaining always-loaded delta reported as re-runnable command output against a stated net (#896 F-3 point 1); one ruling record under `.kiro/issues/` holds the scope, the end event (all three ballots terminal on `main` and the 131 inbound filed), its Trigger (131's `requirements.md`) and the stop rule (new ballots citing this stream's ids, listed at the walk, Peter decides each; exempt: #900's own narrowing and widening, CORRECTION edits, errata Peter orders, ballots Peter opens); the adopter-ballot record re-ruled to 131.
+- **The class option**: practised now (this stream's ruling record is its first instance), with the rule handed to 131 in the inbound; not #900 Item 23.
+- **The order consult's no-decision items**: the 2026-11-28 order stands; T-17 committed now; record-only intake lines in 131 per ratified ballot; governance sessions per unit recorded for 133 and 132's first family (an input to their tasks rounds).
+
+**Not covered** (named to Peter as separate and open): the upgrade rehearsal (go, owner, report-first or blocking). Not stretched to it.
+
+## The upgrade rehearsal (received 2026-11-30T13:54:43Z)
+
+Put to Peter: the team's recommendation from the order consult (add-on E; `*-order-131-*.md`): start the release rehearsal's upgrade leg now, as a per-release instrument by its own small RELEASE-FLOW ballot, separate from the freeze (Thurgood consented to the re-homing as 131's formalizer); owner Leonardo, beside the onboarding trio (his offer; Stacy's lean); report-only for one release, then blocking (Leonardo; Stacy's default, matching item 6's trio). Peter, verbatim:
+
+> "Yes, go with the team's recommendation on the rehearsal too"
+
+**Reading** (orchestrator): go; owner Leonardo; report-only for the first release it runs in, then a failing upgrade leg blocks the tag. Its own ballot, outside the delegation stream (a ballot Peter opens, so exempt from that stream's stop rule). Not covered: N for the freeze and anything else in 131's F-7 or F-12 beyond this instrument's owner.
 ````
 
 
