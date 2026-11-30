@@ -23,7 +23,7 @@
 
 ## 1. Authority (Peter's words, verbatim, with receipt times)
 
-Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`72f4402133f613f1…` at R3; `5265d1429742d27a…` at R2), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
+Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`924f0076da663eb1…` at R3; `5265d1429742d27a…` at R2), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
 
 - **Merging, first answer** (received before 2026-11-29T00:10:07Z; exact time not taken), to "Should merging change too? Today you merge every PR. One option is that agents merge on green for technical units, while governance changes stay yours.": "Agreed."
 - **2026-11-29T00:13:09Z**, quoting "Or wait for what the seats say about how trustworthy today's checks are?": "Wait for the seats, please". The 10-24 condition was held for the consult.
@@ -636,7 +636,7 @@ A grows only if "continue" runs between Peter's sittings, and that is a forecast
 
 ## 12. Rulings (Peter), carried whole
 
-**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2). Since R2 the second record has seven more sections, the same bytes as ballot 1 § 13 and #896 § 19 carry.
+**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2). Since R2 the second record has eleven more sections, the same bytes as ballot 1 § 13 and #896 § 19 carry.
 
 #### `peter-role-direction-draft.md` (`26ed2e4a656e5be6…`)
 
@@ -830,9 +830,9 @@ Reading: the consult runs, and the class option is added to it, since it touches
 - To "Is 'bursty, with long gaps' still true?" (the NYC note): "Still true."
 ````
 
-#### `peter-896-forks.md` (`72f4402133f613f1…`)
+#### `peter-896-forks.md` (`924f0076da663eb1…`)
 
-sha256 `72f4402133f613f108c38a079d86d391107875d14740d72401a8fd66ebd3dd69`
+sha256 `924f0076da663eb1e24e10c8a404447eb445366a760945b7e88e2a6d6afdf2c1`
 
 ````markdown
 # Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
@@ -994,4 +994,53 @@ Reading:
 - Both open points are adopted. The additions are approved as listed.
 - The class option is adopted: every disagreement between agents, not only two seats over a surface, is settled by the one bounded process with a kept record, and only what it cannot settle, or what is in Peter's list, reaches him. Its placement and wording are Thurgood's; where it reaches beyond ballot 1's decision classes (for example spec feedback rounds), he names each place for Peter's ratification read.
 - Peter's statement line is rewritten by Thurgood, marked †, and is Peter's to correct at ratification; Peter has not read the new wording.
+
+## The word growth, the orchestrator as a party, and ballot 1 F-4: Peter's answers (verbatim), received 2026-11-30T04:37:29Z
+
+The orchestrator asked:
+1. "Move the disagreement steps (and possibly the widening rule) to a looked-up doc, keeping one sentence in every session: yes or no."
+2. "When I'm a party: (i) another seat relays (Thurgood, unless he's the other side); (ii) both sides' entries come straight to you." (Recommended (ii).)
+3. "F-4 from my last message: (a); (b); or (b) with the list from a script, plus a default number of lines or pick freely."
+
+Peter: "Re: 1, Yes. Re: 2, (ii). Re: 3, (b) with the list from a script, plus a default number of lines or pick freely"
+
+Reading:
+- 1: the disagreement steps move to a served (looked-up) doc; one sentence stays always-loaded. **Not yet confirmed**: whether "Yes" also covers the widening rule, which the question named only as "possibly". Asked back.
+- 2: ruled (ii). When the orchestrator is one side, both sides' entries go straight to Peter.
+- 3: F-4 is (b) with the list produced by a script. **Not yet confirmed**: Peter repeated "a default number of lines or pick freely" without choosing between them. Asked back. The script shape goes to Stacy and Thurgood before it is written in, as the orchestrator said it would.
+
+## The two confirmations: Peter's answers (verbatim), received 2026-11-30T04:46:06Z
+
+The orchestrator asked:
+1. "Does your "Yes" also move the 76-word widening rule, or only the disagreement steps?"
+2. "(i) A default of five lines … (ii) Pick freely each time … (iii) Both: the script offers five, some drawn at random, and you can take more, fewer or others." Both seats and the orchestrator recommended (iii); the seats' shape is a seeded random draw of five (seed: S's SHA), with Peter's free picks recorded apart.
+
+Peter: "Re: 1, rule to the looked-up doc
+Re: 2, As you and the seats recommend, please"
+
+Reading:
+- 1: both move to a served (looked-up) doc: the disagreement steps and the widening rule. One sentence for each stays always-loaded, pointing there.
+- 2: F-4 is (b), the list from a script, with (iii): a seeded random draw of five plus any lines Peter picks, his picks recorded apart. The number is Peter's to change at any sitting. The script's shape is Thurgood's and Stacy's converged reads (`thurgood-f4-script.md`, `stacy-f4-script.md`).
+
+## Ballot 1 F-6 (old plans with no dependencies) and its class option: Peter's ruling (verbatim), received 2026-11-30T04:50:44Z
+
+The orchestrator presented F-6: (a) keep Thurgood's Item 9 sentence (in a plan merged before ballot 1, every earlier unit counts as a dependency until the plan's owner says otherwise; recommended); (b) strike it, and each owner declares dependencies before the next unit of an old plan starts.
+Class option: "when a new rule meets old records written without it, the default keeps the old behaviour, and the owner can opt in."
+
+Peter: "(a), and let's address the class option"
+
+Reading:
+- F-6 is ruled (a): the Item 9 sentence stays.
+- The class option is adopted. Its placement and wording are Thurgood's; the meaning is the sentence quoted above. Where it would change an existing rule's treatment of old records, he names the place for Peter's ratification read.
+
+## Ballot 1 F-7 (the TCP history paragraph): Peter's ruling (verbatim), received 2026-11-30T04:53:04Z
+
+The orchestrator presented F-7: (a) cut the 136-word paragraph (recommended); (b) keep it. Its view: (a) with a one-line pointer to ballot 125-A Task 1 left in place (about 10 words). Class option offered: "always-loaded docs carry the current rule plus at most a pointer to its history, never the history itself."
+
+Peter: "Consult Thurgood, please. The two of you decide between (a) with or without the pointer"
+
+Reading:
+- F-7 is ruled (a): the paragraph is cut.
+- Whether a pointer stays is delegated to Thurgood and the orchestrator, to decide together. If they disagree, under F-3 (ii) (the orchestrator as a party) both positions go to Peter.
+- The class option was not addressed, so it is not adopted.
 ````
