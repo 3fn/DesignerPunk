@@ -1,15 +1,15 @@
 # Ballot Measure: who decides, and keeping the work going — the autonomy dial elected (delegation ballot 1 of 2)
 
-**Date**: 2026-11-29 (drafted from 2026-11-29T15:03:52Z, `date -u`; **R2, the joint pass with #896, from 2026-11-29T17:03:27Z**; **R3, Peter's rulings of 2026-11-30 folded, from 2026-11-30T03:33:16Z**)
+**Date**: 2026-11-29 (drafted from 2026-11-29T15:03:52Z, `date -u`; **R2, the joint pass with #896, from 2026-11-29T17:03:27Z**; **R3, Peter's rulings of 2026-11-30 folded, from 2026-11-30T03:33:16Z**; **R4, F-3 folded, from 2026-11-30T04:28:05Z**)
 **Drafted by**: Thurgood (Civitas steward; owner of Task-Completion-Protocol, Start Up Tasks, Core Goals, AI-Collaboration-Principles, Agent-Directory, Process-Spec-Planning and Process-Development-Workflow, and profile author of their operative sets; formalizer of Spec 131; owner of `.kiro/issues/2026-10-24-autonomy-dial-re-deferral-trigger.md`).
-**Status**: **DRAFT, revised at R3**. Nothing here is applied. A merge of this file's PR ratifies nothing; only Peter's dated words in this Status line do (`.kiro/docs/ballots/README.md` § "The Ratification Protocol"). Peter has approved the points this ballot carries and ruled its F-1 (§ 1; the rulings logs are carried whole in § 13). **He has not read its text.** The statement in § 2 is my wording at R2, from his corrected draft, the points he approved and his words, for him to read and correct at ratification. R2 is a joint pass with #896's R3 (`2026-11-28-values-and-humorphism`; Peter, #896 F-3, 2026-11-29T16:33:43Z, "Agreed."), and the two are applied in one PR (§ 10). **R3** folds Peter's rulings of 2026-11-30 (§ 1): F-8 (a), "mechanical checks, not an agent's claim"; the widening rule's evidence (#896's item 2, ruled (a)); the class option, which becomes Item 16; and F-2, ruled (c): this ballot does not claim to be Spec 131's "one delegation ballot", and its application files an inbound for 131 to judge (Item 17). The R3 ledger is § 12, "Incorporation at R3".
+**Status**: **DRAFT, revised at R4**. Nothing here is applied. A merge of this file's PR ratifies nothing; only Peter's dated words in this Status line do (`.kiro/docs/ballots/README.md` § "The Ratification Protocol"). Peter has approved the points this ballot carries and ruled its F-1 (§ 1; the rulings logs are carried whole in § 13). **He has not read its text.** The statement in § 2 is my wording at R2, from his corrected draft, the points he approved and his words, for him to read and correct at ratification. R2 is a joint pass with #896's R3 (`2026-11-28-values-and-humorphism`; Peter, #896 F-3, 2026-11-29T16:33:43Z, "Agreed."), and the two are applied in one PR (§ 10). **R3** folds Peter's rulings of 2026-11-30 (§ 1): F-8 (a), "mechanical checks, not an agent's claim"; the widening rule's evidence (#896's item 2, ruled (a)); the class option, which becomes Item 16; and F-2, ruled (c): this ballot does not claim to be Spec 131's "one delegation ballot", and its application files an inbound for 131 to judge (Item 17). **R4** folds F-3 (Peter, 2026-11-30T04:17:18Z and 04:24:41Z): the disagreement process in Item 1, with its class option; one count in Item 11; Civitas-System-Overview's "Peter arbitrates" line re-pointed (Item 18); the § 2 line rewritten, marked †. The R3 and R4 ledgers are § 12, "Incorporation at R3" and "Incorporation at R4".
 **Read at**: `origin/main` `ff0d3ff67` for every line number and before-text below. #896 at `origin/ballot/values-and-humorphism`, R3 (the head this R2 names in its PR body). Branch protection read through the API at 2026-11-29T14:57:34Z.
 **Owner**: Thurgood.
 **Required reviewer**: **Stacy**, mandate: **attack the width of "the owning seat decides"**, and confirm the stops are decidable without asking the author. She is the C1 confirmer and signer of every Thurgood-owned always-set unit this ballot changes, the census reader, and the claims-pass reader whose new read is Item 11.
 **Consulted**: all eight seats and the charter-free outside reader, in two rounds (R1 `delegation-consult-brief.md`, cross-read `delegation-cross-read-brief.md`), and Thurgood, Stacy and the outside reader in a stacking solution round (`stacking-solution-round-brief.md`); every answer is spliced in § 12. **At R2**, four more consults are spliced there: the three challenges (Thurgood, Stacy), the adopter coupling (Leonardo, Lina, Thurgood) and the F-3 recompute (Thurgood); #896 R3's other consults are spliced in that ballot. One-line reads: Ada — (b), two ballots, "can be undone" judged at the release, published names hers to protect; Lina — (b), decision class separate from merge class, API names as burden examples; Leonardo — (b) as the dial's election, design direction is Peter's, consumers' agents are in the burden; Kenya — (b), burden members named by example, a platform minimum looked like a pin; Data — (b), changes to checks are never "confirmed by checks", a named reader for red push runs; Sparky — (b), continuing never creates a stack, web has no rendered-behaviour check; Stacy — (b), "can be undone" is self-attestation without a non-model proxy, `**Decided**:` replaces `**Open for Peter**:` on technical forks; the outside reader — (b), F-2's already-ruled items missing from the draft list, "fewer forks" rewards silence; Thurgood — (b), "who owns what" is Peter's, #896's proactive line contradicts the rule.
 **Class**: LAW. It changes when an agent must stop, who decides what, and what goes to Peter.
 **Vehicle**: the **autonomy dial's election** (Spec 125-B Req 15: "a policy section amending Task-Completion-Protocol scope — NOT new machinery"), at the trigger of `.kiro/issues/2026-10-24-autonomy-dial-re-deferral-trigger.md`, which Peter ruled fired (§ 1). It also rests on **Spec 131's F-2 ruling**, "Trust, but verify" (`.kiro/specs/131-governance-simplification/design-outline.md` § 5), because it amends more than the Task-Completion-Protocol: Core Goals, AI-Collaboration-Principles, Agent-Directory, Start Up Tasks, Process-Spec-Planning, Process-Development-Workflow and the eight charters. **It does not claim to be, or to satisfy, the "one delegation ballot" that F-2's outline line names** (Peter, F-2 of this ballot, ruled (c), 2026-11-30T03:41:40Z): whether these two ballots meet what 131 intended is 131's to judge, from the inbound Item 17 files.
-**Amends**: `.kiro/steering/Task-Completion-Protocol.md` (a new section, Item 1; the three STOP rows and their restatements, with one offset cut at L75, Item 2; § "Completion State in the PR Flow" point 3 and § "Coherent Units" L101, Item 3); `.kiro/steering/start-up-tasks.md` items 3 and 7 (Item 4); `.kiro/steering/core-goals.md` L40 (Item 5); `.kiro/steering/AI-Collaboration-Principles.md` § "Counter-Argument Requirement" step 3 (Item 6); `.kiro/steering/Agent-Directory.md` § "Human Lead" (Item 7); `canonical/agents/{ada,data,kenya,lina,leonardo,sparky,stacy,thurgood}.md`, one line each (Item 8); `governance/Process-Spec-Planning.md` § "The Declared Merge Units block" (Item 9); `governance/Process-Development-Workflow.md` L81 (Item 10); `canonical/agents/stacy.md` § "The claims-pass record" (Item 11); the consumer profile (Item 12, fork F-1); `.kiro/issues/2026-10-24-autonomy-dial-re-deferral-trigger.md`, closed (Item 13); `governance/classification-map.md`, a new row `delegation-classes` (Item 14); a new record, `.kiro/issues/2026-11-29-adopter-delegation-ballot-owed.md`, filed in this PR (Item 15); `.kiro/docs/ballots/README.md` § "Conventions", one bullet (Item 16, added at R3); a new inbound, `.kiro/specs/131-governance-simplification/inbound-from-thurgood-<application date>-delegation-ballots.md`, filed at application (Item 17, added at R3); and, by the application sweep, `governance/AI-Collaboration-Framework.md` Protocol 1 step 3 and `governance/completion-documentation-guide.md` L624 (§ 10 step 8).
+**Amends**: `.kiro/steering/Task-Completion-Protocol.md` (a new section, Item 1; the three STOP rows and their restatements, with one offset cut at L75, Item 2; § "Completion State in the PR Flow" point 3 and § "Coherent Units" L101, Item 3); `.kiro/steering/start-up-tasks.md` items 3 and 7 (Item 4); `.kiro/steering/core-goals.md` L40 (Item 5); `.kiro/steering/AI-Collaboration-Principles.md` § "Counter-Argument Requirement" step 3 (Item 6); `.kiro/steering/Agent-Directory.md` § "Human Lead" (Item 7); `canonical/agents/{ada,data,kenya,lina,leonardo,sparky,stacy,thurgood}.md`, one line each (Item 8); `governance/Process-Spec-Planning.md` § "The Declared Merge Units block" (Item 9); `governance/Process-Development-Workflow.md` L81 (Item 10); `canonical/agents/stacy.md` § "The claims-pass record" (Item 11); the consumer profile (Item 12, fork F-1); `.kiro/issues/2026-10-24-autonomy-dial-re-deferral-trigger.md`, closed (Item 13); `governance/classification-map.md`, a new row `delegation-classes` (Item 14); a new record, `.kiro/issues/2026-11-29-adopter-delegation-ballot-owed.md`, filed in this PR (Item 15); `.kiro/docs/ballots/README.md` § "Conventions", one bullet (Item 16, added at R3); a new inbound, `.kiro/specs/131-governance-simplification/inbound-from-thurgood-<application date>-delegation-ballots.md`, filed at application (Item 17, added at R3); `.kiro/steering/Civitas-System-Overview.md` L93 (Item 18, added at R4); and, by the application sweep, `governance/AI-Collaboration-Framework.md` Protocol 1 step 3 and `governance/completion-documentation-guide.md` L624 (§ 10 step 8).
 **Does not amend**: § "The Merge Rule", the governance carve-out, or who merges. **Until ballot 2 (`2026-11-29-seat-merges-dormant.md`) is armed, Peter merges every PR.** Thurgood's charter § "Spec Formalization Is NOT Autonomous" is unchanged: a spec's requirements set the goal, and a merged `tasks.md` is the approved plan, so both stay Peter's.
 **Unit**: a standalone record-first ballot. Application touches `.kiro/steering/**`, `governance/**` and `canonical/agents/**`, so **Peter merges the application PR** under the carve-out. Order (Peter, 2026-11-29T14:52:02Z, § 1): #895 merges first; then this ballot and #896 together, in **one application PR** (#896 F-3 point 2 and F-4 (a), § 1).
 
@@ -21,7 +21,7 @@
 
 ## 1. Authority (Peter's words, verbatim, with receipt times)
 
-Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`67c79ec3d039660b…` at R3; `5265d1429742d27a…` at R2). **Both are carried whole in § 13**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt. Only the lines below are quoted as Peter's; the records' "Reading" lines are the orchestrator's.
+Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`72f4402133f613f1…` at R4; `5265d1429742d27a…` at R2). **Both are carried whole in § 13**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt. Only the lines below are quoted as Peter's; the records' "Reading" lines are the orchestrator's.
 
 - **The question that opened it** (received before 2026-11-28T23:17:24Z; exact time not taken; one typo corrected by the orchestrator, "workout" → "work out", marked there as [sic-corrected]): "I'd actually like to work out the conflict between "keep the work going" and "stop and wait". Shall we discuss?"
 - **The direction** (same receipt): "We have to evolve where you and the other agents can make more technical decisions independently. You need freedom to execute within a well-framed, well-informed, planned goal. We need to proactively communicate when optimal solutions present themselves, and challenges are exceeding expectations."
@@ -42,6 +42,8 @@ Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-ro
 - **2026-11-30T03:11:59Z**, F-8, quoting "(a) "Mechanical checks, not an agent's claim" (recommended).": "Agreed." The orchestrator's options were (a) that wording, (b) "Mechanical checks, not written assertions", the wording Peter had offered at 03:09:38Z ("What are your honest thoughts on something like "mechanical checks, not written assertions"?"), and (c) something else.
 - **2026-11-30T03:23:35Z**, to Ada's and Stacy's shared fix for the widening rule (points 1–6, and the scoped "Contribute without being summoned" line in #896) and to the class option "every rule that widens agent freedom states which outside-the-model detector its evidence comes from, and treats a zero with no detector as no evidence.": "(a), please. Let's also go with the class option." Not adopted: the orchestrator's other class option, on term clashes in the overlap list.
 - **2026-11-30T03:41:40Z**, this ballot's F-2, to "shall I record F-2 as your third option: an inbound for 131 to judge whether these ballots meet its needs, ballot 1 worded so it doesn't claim to, and Thurgood filing the inbound, with ballot 1's application?": "Yes, record F-2 that way, please." His thought before it (2026-11-30, exact time not taken): "My thought is to leave an inbound for 131 to evaluate if what we've accomplished with this effort satisfies the needs and requirements 131 intended, and the spec can be updated accordingly. Honest thoughts?"
+- **2026-11-30T04:17:18Z**, F-3, on his own proposal ("rather than "time", what if we used "process"?", four steps, received before it, exact time not taken) and the orchestrator's four refinements: "With the four refinements, please, then run Thurgood and Stacy".
+- **2026-11-30T04:24:41Z**, to the two open points, Thurgood's and Stacy's converged additions and the class option "one bounded process with a kept record, and only what it can't settle reaches you.": "Re: 1, Adopt both / Re: 2, Yes / Let's also pursue the class option" (three lines in his message).
 - **Spec 131 F-2** (Peter, 2026-10-24, `[PETER R3]` item 3, as recorded in the outline § 5): "one thing I need is to know that any one agent isn't working unilaterally"; "Let's give it a shot." The ruled outline line: "**One ballot delegates this, once.**"
 
 **What is approved and what is not.** Peter approved the points, not the text. § 2 is new wording, mine at R2; Items 1–15 are new law text derived from it. Every sentence that comes from a consult answer rather than from an approved point is marked *(from the consults)* where it first appears, so Peter can see what he is reading for the first time.
@@ -68,7 +70,7 @@ Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-ro
 > - can be undone † (if what we publish is byte-for-byte the same afterwards, it can; if not, we judge it when we release);
 > - † are confirmed by mechanical checks, not an agent's claim: CI, rehearsals and the harness, not agents agreeing with each other.
 >
-> The seat that owns the surface decides. Where two seats disagree, the decision comes to me.
+> The seat that owns the surface decides. † Where agents disagree, they settle it by one short process, with a kept record: each reviews the other's proposal, revises its own, and says whether it can live with the other's. What they cannot settle, and anything on my list, comes to me with both proposals.
 >
 > **When the agents come to me without waiting to be asked.**
 > - **An opportunity**: a better solution than the plan, and with what it would cost to switch. Or an agent needs to deviate from the planned goal or technical requirements of a spec.
@@ -92,6 +94,7 @@ Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-ro
 > **What does not change.** Authority is a record: a new freedom is written down before anyone uses it. I can narrow any autonomy at any time. The agents stay candid with me, and that includes saying when they think I am wrong.
 
 **Key to the statement.**
+- **† The disagreement line** (R4): F-3, ruled (2026-11-30T04:17:18Z and 04:24:41Z). It replaces his draft's "Where two seats disagree, the decision comes to me." with my wording of the process he proposed and the points he approved. He has not read it; it is his to correct at ratification. "The seat that owns the surface decides." is his draft's, kept.
 - **Peter's corrected draft, carried verbatim** (§ 13, the record's "Draft statement" section): every unmarked sentence. Three of his edits are in it: "deviate" for his "deliniate", which he confirmed ("Yes to all, please", 2026-11-29T00:10:07Z, to "Is 'deliniate' meant as 'deviate', and does Peter want the goal-versus-technical split?"); the split under "An opportunity", which is the orchestrator's proposal he answered "Yes to all, please", carried here without its label; and the overrun line without its "or", which he removed (it ends without a full stop, as he left it).
 - **† The burden examples and the six added lines under "What I decide"**: the approved point "the corrections to 'What I decide'" (2026-11-29T14:52:02Z, "I approve."), whose list in the cross-read brief (point 6) is: removing or weakening checks that run the real artifact; creating or removing tokens; merge authority and the agent model; changes to a seat's scope or grants; design direction; burden members by example (platform minimums, support claims, what an adopter can install); "can be undone" judged at the release. *(From the consults, not in that list)*: "what an adopter's agents will recommend" (Leonardo, delegation R1 item 2); "renaming" a published name (Ada, cross item 6); a check's expected lists and self-tests (Kenya cross item 2; Stacy cross item 6).
 - **† The release test for "can be undone"**: the same approval.
@@ -106,7 +109,7 @@ Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-ro
 
 ## 3. What this ballot does, and what it leaves
 
-**Does**: puts the decision classes, the three triggers, keeping the work going, the unit report, narrowing and widening, and the measures into law (Item 1); turns every "stop and wait" into "carry on or stop" (Items 2–4, 10); scopes "the pick is the human's" to Peter's classes (Item 6); points Core Goals and the Agent-Directory at the classes, and cuts the charters' "He makes final decisions" (Items 5, 7, 8); makes units declare their dependencies (Item 9); gives Stacy one counting read (Item 11); closes the dial record (Item 13); adds the register row that holds the classes and their history (Item 14); files the record for a later adopter ballot (Item 15); adds the class option, widening evidence, to the ballots README (Item 16); and, at application, files an inbound for Spec 131 saying what these two ballots delegate and what they leave to it (Item 17).
+**Does**: puts the decision classes, the three triggers, keeping the work going, the unit report, narrowing and widening, and the measures into law (Item 1); turns every "stop and wait" into "carry on or stop" (Items 2–4, 10); scopes "the pick is the human's" to Peter's classes (Item 6); points Core Goals and the Agent-Directory at the classes, and cuts the charters' "He makes final decisions" (Items 5, 7, 8); makes units declare their dependencies (Item 9); gives Stacy one counting read (Item 11); closes the dial record (Item 13); adds the register row that holds the classes and their history (Item 14); files the record for a later adopter ballot (Item 15); adds the class option, widening evidence, to the ballots README (Item 16); at application, files an inbound for Spec 131 saying what these two ballots delegate and what they leave to it (Item 17); settles every disagreement between agents by one bounded process with a kept record (Item 1, F-3); and re-points Civitas-System-Overview's "Peter arbitrates" line at it (Item 18).
 
 **Leaves to ballot 2**: every seat merge; `strict`; Thurgood's stacking rule; `merge-hold` as a required check; the merge record; the classifier. The register row this ballot adds (Item 14) records seat merges as `proposed` until ballot 2 arms.
 
@@ -133,7 +136,9 @@ Every before-text below is quoted from `origin/main` `ff0d3ff67`. Line numbers c
 
 **Peter decides** the goal (what is built, for whom, and how success is known); values and identity; who carries a new burden (adopters, designers, Peter's time — for example a platform minimum, a support claim, what an adopter can install, or what an adopter's agents will recommend); design direction; creating a token, and renaming or removing a published name (a token, component, prop or tag name); removing or weakening a check that runs the real artifact, its expected lists and self-tests included; merge authority and the agent model; who owns what, and any change to a seat's scope or grants; anything hard to undo, judged at the release, not in git; and anything that changes the goal.
 
-**The owning seat decides every other technical choice** that sits inside an approved plan, can be undone, and is confirmed by mechanical checks, not an agent's claim. A change that leaves the published package's bytes unchanged can be undone; any other is judged at the release. The owning seat is the seat whose write scope lists the path. Two seats that disagree take it to Peter.
+**The owning seat decides every other technical choice** that sits inside an approved plan, can be undone, and is confirmed by mechanical checks, not an agent's claim. A change that leaves the published package's bytes unchanged can be undone; any other is judged at the release. The owning seat is the seat whose write scope lists the path.
+
+**When agents disagree.** Any disagreement between agents is settled this way, with a kept record; only what this cannot settle, or anything in Peter's decisions, reaches him. It starts with a written objection (a `**Review**: object` line, or a consult answer that objects); one over a matter in Peter's decisions, or over whether a matter is his, goes straight to him. Otherwise, one round: each agent reviews the other's proposal, revises its own on the feedback it accepts, then gives its final position and whether it can live with the other's, never as a vote and blind to who leans which way; a swap is unresolved. If both can live with an option, the owning seat picks it (Peter, where neither owns the surface). If not, an agent may consult another for what it knows, never to break a tie, and a tie goes to Peter as an `**Open for Peter**:` line with both final proposals. Agreement picks the option; mechanical checks still confirm it. The orchestrator relays and drafts nothing; the owning seat is accountable. The committed record (the spec's feedback doc, otherwise a committed file, never an issue record) holds each agent's own entries: its original proposal and its review of the other's, its revision, its final position and live-with answer; and it cites the orchestrator's briefs and ends with the outcome, who picked, and the confirming check. The `**Decided**:` line ends `— disputed: <the record's path>`. An objection with no record is a finding.
 
 **Go to Peter without being asked** with an **opportunity** (a better solution than the plan, and what it costs to switch); a **deviation** that changes the goal, the outcome or a burden, before making it (a change to a spec's technical requirements alone is decided by the spec's owner and the affected seats, written down and reported); or an **overrun** (cost, time or scope past what was expected, or a check that cannot be satisfied).
 
@@ -148,7 +153,8 @@ Every before-text below is quoted from `origin/main` `ff0d3ff67`. Line numbers c
 - **From a ruling at R2**: the paragraph "Narrowing and widening" is #896 F-3 points 3 and 4 (Peter, 2026-11-29T16:33:43Z, "Agreed."): a seat may propose widening a class on Stacy's findings counts, never approval counts, and Peter decides; each move is a dated line in the register row (Item 14). It also holds what #896 R2's Empowering line said about how autonomy widens and narrows, which the joint pass moved here.
 - **From the rulings at R3** (Peter, 2026-11-30): "mechanical checks, not an agent's claim" is F-8 (a) (03:11:59Z, "Agreed."). The middle three sentences of "Narrowing and widening" are #896 item 2's shared fix, points 1–5 (03:23:35Z, "(a), please."), in my wording of Ada's and Stacy's cross-read sentences (`ada-item2-cross.md`, `stacy-item2-cross.md`, § 12); point 6 is the existing "Peter decides, by a recorded rule". **The one sentence F-4 bears on** is the sample sentence. Point 5 says "Peter's latest release sample for the class"; the law says "Peter's latest sample of `**Decided**:` lines", so that it reads the same under either F-4 answer: under (b) his latest sample is his release sample, and under (a) it is whichever sample he last drew. The paragraph states the rule once; #896's "Earn autonomy" line points here, under the overlap-list convention. It is the class option (Item 16) applied to decision classes.
 - *(from the consults)*: "approved plan" = a merged `tasks.md` or a ratified ballot's steps (Stacy R1 item 3, Kenya R1 item 3, Leonardo R1 item 3); the eight stops (Thurgood R1 item 3, Stacy R1 item 3, Kenya R1 item 3, Lina R1 item 3, Leonardo R1 item 3, Ada R1 item 3, Sparky R1 item 3, the outside R1 item 3); "the seat whose write scope lists the path" (Thurgood R1 item 7); the unit report being the existing summary doc (Thurgood R1 item 6; the outside R1 item 6: no new record type) and the `**Decided**:` line form (Stacy R1 items 6 and 7, Sparky cross item 7); "never how often Peter approved" (Thurgood and Stacy, three challenges item 1: Peter mostly answers "as recommended", so approval counts measure assent, not whether the decisions were right).
-- **Not adopted from the consults**, with reason: a deadline for a two-seat disagreement (Thurgood R1 item 2) — no seat proposed a number (fork F-3, § 8); computing "overrun" from estimates (the outside R1 item 2) — no plan states an estimate today, so there is nothing to compute against.
+- **From the rulings at R4** (F-3, § 1): "When agents disagree" is Peter's four steps (review, revise, decide together, then consult or Peter) with the four refinements: agreement picks the option but the mechanical checks confirm it; a final position with "can you live with theirs?", blind, never a vote, a swap unresolved; one round; a consulted agent gives what it knows and never breaks a tie, and a tie comes to Peter. Both open points are adopted: a matter in Peter's decisions, or a dispute over whether it is one, goes straight to him; what reaches him after the round comes as an `**Open for Peter**:` line with both final proposals, which merge-hold already holds open. The additions are Thurgood's and Stacy's converged cross-reads (`thurgood-f3-cross.md`, `stacy-f3-cross.md`, § 12): the written objection that starts it; the owning seat picking at a mutual yes, or Peter where neither owns the surface; the committed record, its contents and its home, never an issue record; the relay that drafts nothing; the owning seat accountable; an objection with no record a finding. **The class option** is the paragraph's first sentence: every disagreement between agents, not only two seats over a decision class. Its reach beyond this ballot is listed in § 11.
+- **Not adopted from the consults**, with reason: a deadline for a two-seat disagreement (Thurgood R1 item 2) — Peter chose a process instead (F-3, § 8); computing "overrun" from estimates (the outside R1 item 2) — no plan states an estimate today, so there is nothing to compute against.
 
 ### Item 2 — the three STOP rows become one rule (LAW)
 
@@ -485,11 +491,12 @@ A spec that declares merge units SHALL declare them under this heading, as this 
 **After** (new bullet):
 
 ````markdown
-- **The delegation read** *(ballot 2026-11-29-delegation-decision-classes item 11)*: on every unit in the population, count (1) deviations from its merged `tasks.md` (an artifact outside its rows, a changed criterion, a unit started before a declared dependency merged) with no `**Decided**:` line in its unit report; (2) `**Decided**:` lines whose named check did not run at the PR head; and (3) reverts, required-check failures, rehearsal findings and first-real-app findings traced to a `**Decided**:` line, naming for each class which of these detectors ran over its lines. (1) and (2) are findings. Report the number of forks that reached Peter as a cost, never as a success. Whether a decision was good is not yours to read: Peter's own sample of `**Decided**:` lines, asking only "was this decision mine?", is his, recorded apart from your counts.
+- **The delegation read** *(ballot 2026-11-29-delegation-decision-classes item 11)*: on every unit in the population, count (1) deviations from its merged `tasks.md` (an artifact outside its rows, a changed criterion, a unit started before a declared dependency merged) with no `**Decided**:` line in its unit report; (2) `**Decided**:` lines whose named check did not run at the PR head; (3) reverts, required-check failures, rehearsal findings and first-real-app findings traced to a `**Decided**:` line, naming for each class which of these detectors ran over its lines; and (4) disagreements per class, by outcome (settled at step 3, after a consult, or sent to Peter), with swaps counted. An objection with no disagreement record is a finding. (1) and (2) are findings. Report the number of forks that reached Peter as a cost, never as a success. Whether a decision was good is not yours to read: Peter's own sample of `**Decided**:` lines, asking only "was this decision mine?", is his, recorded apart from your counts.
 ````
 
 - The counts are Peter's approved measures (§ 2, "How we will know it worked"). *(from the consults)*: the read's shape is Stacy R1 item 7 ("The claims pass adds one read … Whether a decision was good is not mine to read").
 - *R3*: count (3) gains required-check failures, and names for each class which of these detectors ran over its lines, so that the counts Item 1's widening paragraph cites exist (#896 item 2, points 2 and 3, ruled 2026-11-30T03:23:35Z). The wording is mine, for Stacy's confirm and Peter's read.
+- *R4*: count (4) is Stacy's (`stacy-f3-process.md` item 2, "disagreements per class, by outcome, with swaps counted"), approved by Peter at 04:24:41Z with the finding for an objection that has no record.
 - Its operative-set item is added to `canonical/operative-sets/stacy.yaml`; Stacy confirms.
 
 ### Item 12 — the consumer profile (EXECUTION, F-1 ruled (a))
@@ -503,6 +510,8 @@ A spec that declares merge units SHALL declare them under this heading, as this 
 4. `consumer-entry.parity.test.ts` is green, which holds the shipped emit lane to the signed `_consumer-output` rendering.
 
 **The raw `.kiro/steering` copies** (Peter's "Re: 2, Yes"; *verified by reading the code at `ff0d3ff67`, not by running an install*). The package ships eight raw identity docs (`package.json` `files`). Adopters' agents do not load them raw: the consumer emit lane (`tools/agent-generator/consumer-entry.ts` `emitConsumer`, shipped as `dist/generator/consumer-entry.js`) reads each with its `dist/consumer-canonical/always-set/<id>.{dispositions.yaml,overlay.md}` and writes the derived identity files into the adopter's repository. The raw copy is the derivation's input, and check 4 covers what comes out. The adopter's docs MCP serves one root, `governance/` (`mcp-server/src/index.ts`, `resolvePackageOwnedRoot`). **No widening of the fix is needed for the raw steering copies**; `governance/` is the raw surface, and check 3 covers it. A person can still open the raw files by hand; nothing loads them automatically.
+
+**Civitas-System-Overview** (Item 18): the consumer overlay keeps "your human lead arbitrates if they disagree"; the unit's disposition gains the removal that drops the new pointer, and check 2 covers it.
 
 **What diverges**, stated, not absorbed: adopters' AICP step 3 still says "the pick is the human's"; their Start Up Tasks item 3 and Task-Completion-Protocol still stop at a task's end; their charters keep "Your human lead makes final decisions."; #896's teammate lines render with Proactive's and Empowering's pre-ballot wording (#896 § 8). An adopter reading DesignerPunk's own repository sees its agents work differently from the ones it installed. Item 15 files the record for the ballot that decides whether adopters follow.
 
@@ -598,6 +607,25 @@ Peter, 2026-11-30T03:41:40Z, "Yes, record F-2 that way, please." (§ 1). At appl
 - **The filing window** (Process-Spec-Planning § "Handoff Notes", "When one may be filed"): an inbound may be filed only while 131 has a `design-outline.md` and no `requirements.md`, which holds at `c13f27055`. If 131's `requirements.md` exists when the application PR opens, the same content goes instead as my stamped entry in 131's open round's feedback doc, as that section says for input after the outline phase.
 - My act as 131's owner was consulted on this shape before the text changed: no concern (the R3 ledger, § 12).
 
+### Item 18 — Civitas-System-Overview § "The Three-Layer Boundary", L93 (LAW; added at R4)
+
+Peter, 2026-11-30T04:24:41Z, "Re: 2, Yes", to the sites, among them "Civitas-System-Overview's "Peter arbitrates" line re-pointed".
+
+**Before** (`.kiro/steering/Civitas-System-Overview.md` L93):
+
+````markdown
+- Cross-domain (docs owned by different agents disagree): Steward flags → both agents review → Peter arbitrates if they disagree
+````
+
+**After**:
+
+````markdown
+- Cross-domain (docs owned by different agents disagree): Steward flags → both agents review → if they disagree, Task-Completion-Protocol § "Who Decides, and Keeping the Work Going" settles it *(amended <application date> by ballot 2026-11-29-delegation-decision-classes item 18; prior text at `ff0d3ff67`)*
+````
+
+- L92 (intra-domain: one agent resolves) and L94 (unowned: the steward resolves) are unchanged; neither is a disagreement between agents.
+- The doc is Thurgood's, confirmed by Stacy (`canonical/operative-sets/civitas-system-overview.yaml`, `confirmer: stacy`); its `#the-three-layer-boundary` unit is re-confirmed and re-signed at application.
+
 ---
 
 ## 5. #896: three lines that must be re-pointed before it ratifies (not edited here)
@@ -649,22 +677,23 @@ Peter's 10-23 concern: "we built too many layers while closing said-vs-built gap
 | AI-Collaboration-Principles | 706 | +537 | +39 | +576 |
 | Core Goals | 547 | +20 | +20 | +40 |
 | Start Up Tasks | 1,505 | −351 | −144 | −495 |
-| Task-Completion-Protocol | 4,119 | 0 | +532 | +532 |
+| Task-Completion-Protocol | 4,119 | 0 | +771 | +771 |
 | Agent-Directory | 1,705 | 0 | −10 | −10 |
-| the other four identity docs | 3,636 | 0 | 0 | 0 |
-| **The nine identity docs** | **12,218** | **+206** | **+437** | **+643** |
+| Civitas-System-Overview | 1,177 | 0 | +20 | +20 |
+| the other three identity docs | 2,459 | 0 | 0 | 0 |
+| **The nine identity docs** | **12,218** | **+206** | **+696** | **+902** |
 
 | Seat session (identity docs + charter) | #896 alone | Ballot 1 alone | Both |
 |---|---:|---:|---:|
-| ada, leonardo, lina | +134 | +433 | **+567** |
-| data, kenya, sparky | +153 | +433 | **+586** |
-| stacy (ballot 1 item 11 adds her delegation read) | +153 | +567 | **+720** |
-| thurgood (Process-Development-Workflow L81 is in his ambient set) | +134 | +462 | **+596** |
-| the orchestrator (no charter) | +206 | +437 | **+643** |
+| ada, leonardo, lina | +134 | +692 | **+826** |
+| data, kenya, sparky | +153 | +692 | **+845** |
+| stacy (ballot 1 item 11 adds her delegation read) | +153 | +855 | **+1,008** |
+| thurgood (Process-Development-Workflow L81 is in his ambient set) | +134 | +721 | **+855** |
+| the orchestrator (no charter) | +206 | +696 | **+902** |
 
-**Against the R2 and first-draft figures**: #896 R2 was +146 and ballot 1's first draft +449, so +595 together before F-2 was ruled; with F-2 as ruled and no joint cut, the recompute put them at +635 to +676 (`thurgood-896-f3-recompute.md`). The joint pass's cuts brought them to **+566** at R2, the top of Stacy's estimate (+510 to +565). **R3 adds 77**: the widening paragraph's evidence rule, +76 in Task-Completion-Protocol (every session); F-8's wording, −2 there; and Item 11's count (3), +14 in Stacy's charter. So **+643** on the identity docs. The target is a stated net, not zero (F-3 point 1).
+**Against the R2 and first-draft figures**: #896 R2 was +146 and ballot 1's first draft +449, so +595 together before F-2 was ruled; with F-2 as ruled and no joint cut, the recompute put them at +635 to +676 (`thurgood-896-f3-recompute.md`). The joint pass's cuts brought them to **+566** at R2, the top of Stacy's estimate (+510 to +565). **R3 adds 77**: the widening paragraph's evidence rule, +76 in Task-Completion-Protocol (every session); F-8's wording, −2 there; and Item 11's count (3), +14 in Stacy's charter. So **+643** on the identity docs at R3. **R4 adds 259**: the disagreement process, +239 in Task-Completion-Protocol (every session); Item 18's pointer, +20 in Civitas-System-Overview; and Item 11's count (4), +29 in Stacy's charter. So **+902**. The target is a stated net, not zero (#896 F-3 point 1).
 
-**Ballot 1 alone** is +437 on the identity docs at R3 (+360 at R2), against the first draft's +449. **The offset sentence, corrected** (`thurgood-896-f3-recompute.md`): the first draft offered #896's item 5 (Start Up Tasks items 4–5 leaving the always-loaded set) as a fallback offset. That is wrong: #896's own figure already spends item 5, so no offset remains outside these two ballots. The joint pass's cuts are listed under "What this ballot removes" and in #896 § 9.
+**Ballot 1 alone** is +696 on the identity docs at R4 (+437 at R3, +360 at R2), against the first draft's +449. **The offset sentence, corrected** (`thurgood-896-f3-recompute.md`): the first draft offered #896's item 5 (Start Up Tasks items 4–5 leaving the always-loaded set) as a fallback offset. That is wrong: #896's own figure already spends item 5, so no offset remains outside these two ballots. The joint pass's cuts are listed under "What this ballot removes" and in #896 § 9.
 
 **The overlap list** (the convention this ballot pair adds: `2026-11-28-values-and-humorphism` item 8, Peter's F-3 point 1). It covers the joint application of both ballots, because they are applied in one PR. The terms are the new texts' own: the stop rule's words, the decision words, the seven trait names and the trait lines' limits. The always-loaded set is the nine identity docs `CLAUDE.md` imports and the eight charters; the one ambient embed with a hit is noted under the table.
 
@@ -714,6 +743,30 @@ git grep -n -i -E "mechanical check|an agent's claim|agent's word|detector|outsi
 | 2 | stacy L404: the ARMING read "never widens a grant" | **kept**: it agrees; selecting a read widens nothing |
 | 5 | AI-Collaboration-Principles L96 ("a zero-hit"); stacy L421, L426 (rot-mode detectors; "a zero sample written `0 / N`"); thurgood L542 (the lapse detector) | **kept**: another sense of the word |
 
+**R4's terms** (the disagreement process), over the same set at `ff0d3ff67`:
+
+```
+git grep -n -i -E "disagree|arbitrat|live with|objection|\bobjects?\b|\btie\b|swap" ff0d3ff67 -- <the same nine identity docs> 'canonical/agents/*.md'
+```
+
+23 lines, every one disposed:
+
+| Lines | Where (line at `ff0d3ff67`) | Disposition |
+|---:|---|---|
+| 1 | Civitas-System-Overview L93, "Peter arbitrates if they disagree" | **replaced** (Item 18) |
+| 1 | Civitas-System-Overview L92, intra-domain | **kept**: one agent resolves; no disagreement between agents |
+| 1 | Agent-Directory L165, "When agents disagree with Peter's decision" | **replaced** already (Item 7 cuts it) |
+| 2 | AI-Collaboration-Principles L75, § "When Human and AI Disagree"; L49, "an absorbable objection" | **kept**: the human edge, not a disagreement between agents (Peter, 04:24:41Z: AICP unchanged); L49 another sense |
+| 4 | ada L428, leonardo L577, lina L596, thurgood L691, § "When You and Peter Disagree" | **replaced** already (#896 item 6 deletes them) |
+| 4 | ada L326, data L294, kenya L292, thurgood L379: the review entry ending `**Review**: object — <reason>`, its objection "carried as an `**Open for Peter**:` line" (the same lines also say "the code disagrees with that text", another sense) | **kept, for Peter's read** (§ 11, reach 3) |
+| 1 | stacy L404, the ARMING read of an objection's `**Open for Peter**:` line | **kept, for Peter's read** (§ 11, reach 3) |
+| 3 | data L392, kenya L390, sparky L399, "If you disagree with a cross-platform decision's impact …, make your case clearly and then accept the outcome" | **kept, for Peter's read** (§ 11, reach 4) |
+| 2 | thurgood L525, the steward's cross-domain path, "If they disagree, Peter arbitrates"; L524, intra-domain | L525 **kept, for Peter's read** (§ 11, reach 2); L524 **kept** |
+| 1 | stacy L471, "Arbitration, all three mechanisms" (the Q5 seam) | **kept** (§ 11, reach 6) |
+| 3 | stacy L385, thurgood L581 ("where this text and they disagree"); stacy L578 ("my own overhead objection") | **kept**: another sense |
+
+One related line outside the grep: thurgood L598, "contested items go to Peter" (§ 11, reach 5).
+
 **Read it for what it is.** I chose the terms, so the list is self-attested (`thurgood-three-challenges.md`, residual). Stacy reads that it is present and complete against its own command; whether the terms are enough is Peter's read.
 
 **The honest reading.** In the always-loaded set these ballots add text: the classes did not exist in law, and they are the point. The target is a stated net, not zero (Peter, #896 F-3 point 1). The saving is in human attention: technical forks and unit-start waits leave Peter's sittings.
@@ -732,6 +785,7 @@ git grep -n -i -E "mechanical check|an agent's claim|agent's word|detector|outsi
 3. **"The owning seat" is a write-scope proxy.** `writeScope` says who may write a path, not whose surface a change reaches (every R1 item 5). A generator change can alter what Lina's components read while sitting in Ada's scope (Ada R1 item 5). The crossing stop helps only where the author sees the crossing; computed reach is 131's.
 4. **Widening rests on counts the same model family keeps** (Stacy, three challenges, residual). R3 narrows this: only findings from detectors outside the model count, and a zero counts only where one ran over the class's lines (#896 item 2, ruled). What survives: Stacy still decides which finding traces to which `**Decided**:` line, so a missed trace still reads as no finding (Ada, item 2 consult). Peter's sample is the only read outside the family; it is cited, never a gate, and its mechanics are fork F-4.
 5. **One rule now has two texts.** Adopters keep the old rule (Item 12), so every later edit to these lines owes two texts and a re-sign (Leonardo, Lina, adopter coupling).
+6a. **The disagreement process rests on how it is relayed** (R4; Stacy, F-3 item 5). Seats cannot message each other, so the orchestrator's framing decides how blind step 3 really is; citing its briefs makes that readable, not prevented. One model family also tends to converge under "can you live with theirs", and the deciding seat can skip the process by not consulting at all (residual 1).
 6. **For product work, little changes** (Leonardo R1 residual): almost everything a product seat makes reaches consumers, so it stays Peter's under the burden class.
 
 **The fork this exposes, surfaced and not picked**: whether residual 1 is acceptable before 131's computed reach exists. Peter has already chosen to proceed ("Let's give it a shot", F-2; "I approve", 14:52:02Z), so this is restated for the record, not reopened.
@@ -750,6 +804,8 @@ The six below were "could not place" items in the first draft (§ 11), and one i
 - (a) Yes: these two ballots are that delegation, and the three pieces stay with Spec 131's own units. *Recommended at R2.*
 - (b) No: Spec 131 still owes a delegation ballot of its own.
 - *What survives (a)*: 131 loses its promise that delegation happens in one place, once.
+
+**F-3 — RULED: a process, not a deadline** (Peter, 2026-11-30T04:17:18Z, "With the four refinements, please, then run Thurgood and Stacy"; and 04:24:41Z, "Re: 1, Adopt both / Re: 2, Yes / Let's also pursue the class option"; § 1). Item 1's "When agents disagree" carries it; the class option is its first sentence. The fork as asked at R2:
 
 **F-3 — How long can a disagreement between two seats wait for you?** When two seats disagree, the decision comes to you, with no deadline.
 - (a) No deadline. *Recommended*: a deadline would decide for you how long you may take, and no seat proposed a number.
@@ -795,7 +851,7 @@ The draft statement says the agents' decisions are confirmed by "checks that no 
 - **Item 14** `**Census**: not in scope — 122-sweep-1-refs (tools/agent-generator/sweeps) — the new entry id delegation-classes is kebab-case, unique and in no substring relation with the 45 ids at ff0d3ff67 (checked by script at R2), so no § citation can resolve differently`
 - **Item 16** `**Census**: not in scope — edit-kind-pointers (scripts/completion-claims/edit-kind-pointers.ts) and 122-sweep-1-refs (tools/agent-generator/sweeps) — the first implements README § "Conventions", "Where the pointer is owed", which Item 16 does not touch; the second resolves § citations to headings, and Item 16 adds a bullet, no heading`
 - **Items 1–11** `**Census**: not in scope — Section Citation Guard (scripts/check-section-citations.ts) — every new § citation names Task-Completion-Protocol § "Who Decides, and Keeping the Work Going", § "Completion State in the PR Flow" or AI-Collaboration-Principles § "Counter-Argument Requirement", each of which exists at the application head; the guard runs on the application PR as a required check`
-- **The joint governance-examples census, run at R3** over both ballots' texts: #896 § 12 carries it, because #896's item 5 is the one item that moves it.
+- **The joint governance-examples census, run at R3** over both ballots' texts: #896 § 12 carries it, because #896's item 5 is the one item that moves it. **Re-run at R4** with Item 1's process and Item 18 applied (both are census inputs): the proposed digest is unchanged, `e7eb05b2…`; #896's appendix carries the R4 scratch diff.
 
 ---
 
@@ -803,9 +859,9 @@ The draft statement says the agents' decisions are confirmed by "checks that no 
 
 1. **Order**: #895 merged; this ballot and #896 ratified; then **one application PR for both** (#896 F-3 point 2; F-4 (a)), with one authoring commit, one regeneration, one lock refresh and one confirm per changed unit. Each charter is edited once: this ballot's items 8 and 11 and #896's item 6 together. Branch `ballot/apply-values-and-delegation` from `main`. This ballot's items never apply after #896's, or #896's pointers to Item 1's section dangle.
 2. **Author**: Thurgood, every hunk of both ballots (F12′ for the charters).
-3. **Edits**: Items 1–11, 14, 16 and 17 exactly as written; `<application date>` filled; #896's items 1–8 (its § 13).
+3. **Edits**: Items 1–11, 14 and 16–18 exactly as written; `<application date>` filled; #896's items 1–8 (its § 13).
 4. **Profile**: operative-set items for every changed unit (Thurgood, profile author); the new TCP unit's items; Item 12 per F-1.
-5. **Seat acts** (the authoring commit never moves a `canonicalHash`): **Stacy** re-confirms (C16) and re-signs (C1) the changed units of Start Up Tasks, TCP (the new unit included), Core Goals, AICP, Agent-Directory and Thurgood's charter; **Ada, Data, Kenya, Lina, Leonardo, Sparky and Stacy** each re-confirm their own charter unit and re-sign their consumer overlay.
+5. **Seat acts** (the authoring commit never moves a `canonicalHash`): **Stacy** re-confirms (C16) and re-signs (C1) the changed units of Start Up Tasks, TCP (the new unit included), Core Goals, AICP, Agent-Directory Civitas-System-Overview's `#the-three-layer-boundary` (Item 18) and Thurgood's charter; **Ada, Data, Kenya, Lina, Leonardo, Sparky and Stacy** each re-confirm their own charter unit and re-sign their consumer overlay.
 6. **Regenerate**: `.claude/agents/*`, `.kiro/agents/*`, `CLAUDE.md` inputs, `canonical/_consumer-output/**`, `canonical/generated.lock`. `122-diff-guard` green.
 7. **Item 13**: the dial record's lines and archive move, in the same PR.
 7a. **Item 12's four checks**, pasted in the PR body: `_consumer-output` unchanged; no "Who Decides" in it; every "Who Decides" hit in `governance/` scoped; the parity test green.
@@ -822,6 +878,17 @@ The draft statement says the agents' decisions are confirmed by "checks that no 
 At R2, the first draft's items 1–5 are forks F-2 to F-6 (§ 8), with the TCP history cut as F-7 and a new wording question as F-8. The first draft's item 6 is not a fork: **the monthly health check is overdue** (the newest record is `2026-10-17.md`); it is mine, owed before application, and outside this ballot.
 
 **At R3**, F-2 is ruled (§ 8). **One reading left for Peter**: Item 16 says "every rule that widens agent freedom". Read literally, that reaches a grant record (an issue-row grant or a `tasks.md` row's write-scope grant), which widens what a seat may write on Peter's word, with no evidence cited. I have not extended Item 16 to say grants must cite a detector, and I have not narrowed it to exclude them: either would change what Peter adopted. My reading: a grant rests on Peter's word, not on evidence, so Item 16 has nothing to ask of it. If Peter means it to reach grants, each grant would have to name a detector, and none does today. That is his read at ratification.
+
+**At R4: where the disagreement process reaches beyond this ballot** (the class option, "every disagreement between agents"). Each place below is not edited here; it is named for Peter's ratification read, with what I would change:
+1. **Spec feedback rounds** (Spec-Feedback-Protocol, identity). An objection in a round opens the process, and the feedback doc is its record, as Item 1 says. I would add one pointer line to its § "Resolution Tracking".
+2. **The steward's cross-domain path** (thurgood L525, "If they disagree, Peter arbitrates"), the same rule as Item 18's line. I would re-point it in the joint charter edit, as Item 18 does.
+3. **Review entries** (ada L326, data L294, kenya L292, thurgood L379; read by stacy L404): "an objection is carried … as an `**Open for Peter**:` line" sends an objecting review straight to Peter. Under the class option the objection first opens the process, and only what it cannot settle is carried as that line. I would change each to say so; they are law from ballot `2026-11-07-native-lane-ownership` and its amendments.
+4. **Cross-platform decisions** (data L392, kenya L390, sparky L399: "make your case clearly and then accept the outcome"). I would add "through the process" with Item 1's pointer.
+5. **Contested standards items** (thurgood L598, the Q5 loop: "contested items go to Peter"). I would route them through the process first; Q5 is co-signed law, so Stacy reads it too.
+6. **The Q5 tiebreaker** (stacy L471: "ambiguity resolves to Stacy, always"). I would keep it: it is Peter's recorded rule on who owns a verification question, which is in his list, so the process sends no new question to him.
+7. **Ballot reviews.** A reviewer's objection to a ballot draft is settled in the review round by the process; the ballot's text is Peter's at ratification in any case. No change.
+
+**At R4, could not place without stretching Peter's words**: a disagreement **with the orchestrator**. The class option says "every disagreement between agents", and the process has the orchestrator relay. When the orchestrator is one side, someone else has to relay, or the two sides' entries go to Peter directly. Peter's words do not say which, so I wrote neither.
 
 ---
 
@@ -1921,6 +1988,135 @@ sha256 `dd1b4df96e32359dc9550eda4c2c81a414c30632429ed69358b86a7847594345`
 - **Where the rule lives**: Item 1 states it; #896's "Earn autonomy" points here.
 - **Cost**: +77 always-loaded words (§ 6): +76 in Task-Completion-Protocol, −2 for F-8, +14 in Stacy's charter. **The surviving counter-argument**: the evidence rule is read when a seat proposes a widening, which is rare, and it costs every session about 76 words. Stating it in #896's "Earn autonomy" line, served and not always loaded, with Item 1 pointing there, would save about 65 of them. I kept it in Item 1, because Item 1 is the classes' law home, Stacy's read starts there, and the Framework ships raw to adopters, where the rule would sit under a scope phrase. That choice is Peter's to reverse at ratification.
 
+### Round 6 — F-3, the disagreement process (R4)
+
+Peter, 2026-11-30T04:17:18Z: "then run Thurgood and Stacy". Each answered alone, then read the other's answer. Briefs, named by sha256: `f3-process-consult-brief.md` `d4f87ebd6e3c4969…`; `f3-cross-read-brief.md` `9ca80beb71efb63a…`.
+
+#### `thurgood-f3-process.md` (`34364a60319cbe64…`)
+
+sha256 `34364a60319cbe649f308793ede70273c0da916b96e113572942b817b1149738`
+
+````markdown
+#### [THURGOOD] Ballot 1 F-3: the disagreement process (read only)
+
+**Premises.**
+- *Verified* at `c5aced320`: Item 1 says "Two seats that disagree take it to Peter." Its stops include "the next step crosses another owner's surface without that owner's read, or the read objects". The `**Decided**:` line form is Item 1's. The § 2 statement line is the one the brief quotes.
+- *Verified* in the log: the F-3 section, its words and its Reading.
+- *Unverified*: that no seat can message another directly. I take this from how every consult so far has run.
+
+**1. Does it work as law?** Yes, once two things are added.
+- **When it starts.** A disagreement opens when a seat objects in writing to another seat's proposal or decision on a surface it was consulted on. A `**Review**: object` line counts, and so does a consult answer that objects. This ties it to Item 1's "the read objects" stop.
+- **Where the positions live.** "Keeps both original positions" can only be checked if the positions are committed files. A file left in the orchestrator's folder is invisible to Stacy.
+
+**2. Who runs it.**
+- The owning seat (Item 1's decider) is accountable for the process.
+- The orchestrator relays steps 1–3, because the seats work in separate sessions. It relays with no draft of its own and asks step 3's question blind, per refinement 2.
+- The record is one extended `**Decided**:` line: `— disputed by <Seat>: positions <path>, <path>; outcome: agreed | lived-with | to Peter`. Each path is a committed file.
+- With that line, Stacy can count the disputes, the swaps and any dispute that has no positions on record (a finding). Peter's sample sees the same line.
+
+**3. The two unruled points: I recommend both.**
+- **A matter in Peter's list goes straight to him.** Item 1 already makes those matters his. Without this point, two seats could settle a matter that is his, so it is a clarification and costs about 10 words.
+- **After step 4, both final proposals reach him and stay open.** "Open" maps to an `**Open for Peter**:` marker in the unit's PR body. Merge-hold already holds that marker until he answers, and Item 1's unanswered-question stop already halts the work that depends on it. So nothing new is built.
+
+**4. Sites and words.**
+- Item 1: the sentence becomes about 70 words.
+- § 2: the statement line, marked †.
+- Item 11: one count of about 15 words.
+- AI-Collaboration-Principles § "When Human and AI Disagree" and its step 3: **unchanged**. They govern the human edge, not disputes between seats.
+- Agent-Directory: unchanged.
+- **Net**: about +65 words per session, and +80 for Stacy.
+
+**5. Where it fails in practice.**
+- One model family tends to converge under "can you live with theirs" (swaps).
+- The deciding seat can skip the process by never consulting. That is residual 1 again.
+
+**Final position**: adopt the process as ruled, with the start trigger, committed positions and the extended `**Decided**:` line. Adopt both unruled points.
+````
+
+#### `stacy-f3-process.md` (`aee54a97ebe9c186…`)
+
+sha256 `aee54a97ebe9c186232438d62c50156673f750bf4a0b7a6852a6f5dfbb4ba03b`
+
+````markdown
+#### [STACY] Ballot 1 F-3, the disagreement process (read only)
+
+**Premises.** *Verified*: ballot 1 at `c5aced320` (Peter's draft L71; Item 1 L136, "Two seats that disagree take it to Peter"; the stop for an objecting read; the `**Decided**:` grammar L142; Item 11 L488; F-3 L754); `peter-896-forks.md`, last section; AICP § "When Human and AI Disagree" at `origin/main`; Civitas-System-Overview § "The Three-Layer Boundary" ("Peter arbitrates if they disagree"). *Unverified*: none.
+
+**1. It works as law, with two gaps.** Step 3 does not say who picks when both seats can live with the other's option. Make it the owning seat, per L136; where neither owns the surface, the pick is Peter's. Nothing detects a disagreement nobody records, so an objecting read with no disagreement record should be a finding.
+
+**2. Who runs it.** The orchestrator relays, because seats can't message each other, and each seat writes its own entries. The record has to be committed. Consult scratch files sit on Peter's disk and bind nobody. For a spec, the record goes in its feedback doc, stamped; for other work, in an issue record. It holds:
+- each seat's original proposal and its review of the other's;
+- the revised proposals;
+- each seat's final position, and whether it can live with the other's;
+- the outcome: settled at step 3, after a consult (whom, on what question), or sent to Peter;
+- the check that confirmed the result.
+
+The `**Decided**:` line cites that record. My count adds disagreements per class, by outcome, with swaps counted.
+
+**3. Both points: recommend.**
+- **Peter's-list matters go straight to him.** If seats settle a matter that isn't theirs, it looks decided. Steps 1–2 may still sharpen the options, but step 3 never runs. A dispute over *whether* a matter is his goes to him too, because ownership is on his list.
+- **After step 4, it stays on the open list.** It arrives as an `**Open for Peter**:` line with both final proposals, and the existing stop holds only the step that depends on it.
+
+**4. Law sites.** Replace L136's sentence. L71 is Peter's own text, so the change needs his words. Point Civitas-System-Overview's "Peter arbitrates" line at the new process. Leave AICP alone: it covers human-and-AI disagreement, not seat-and-seat. Add one count to Item 11, and close F-3.
+
+**5. Risk.** The orchestrator's framing decides how blind the process is. Its briefs belong in the record.
+
+**Final position:** adopt it, with the owning seat picking at a mutual yes, a committed record that the `**Decided**:` line cites, both smaller points, and an objecting read with no record treated as a finding.
+````
+
+#### `thurgood-f3-cross.md` (`216a9427d012fef0…`)
+
+sha256 `216a9427d012fef08306c2fd803747dea4cbc1df84ff95bde8629d49171ed5fd`
+
+````markdown
+#### [THURGOOD F-3 CROSS] (read only; I read `stacy-f3-process.md`)
+
+**1. Final position, one line per element.**
+- **When a disagreement starts:** a seat objects in writing to another seat's proposal or decision on a surface it was consulted on. An objecting read with no disagreement record is a finding (Stacy's point, taken).
+- **Who picks when both can live with the other's option:** the owning seat. Where neither seat owns the surface, Peter picks (Stacy's point, taken).
+- **Where the record lives:** a committed record. For spec work, that is stamped entries in the spec's feedback doc; for other work, a committed file. Each seat writes its own entries, and the briefs are cited too. The record holds the original positions, the reviews, the revised positions, each final position with its "can you live with theirs", the outcome and the confirming check. The `**Decided**:` line cites the record and names the outcome.
+- **Law sites:**
+  - Item 1's sentence is replaced.
+  - § 2 L71 is changed, marked † and left for Peter to correct.
+  - Item 11 gains one count.
+  - Civitas-System-Overview's "Peter arbitrates" line points at the new process (Stacy's catch).
+  - AICP and Agent-Directory are unchanged.
+  - F-3 is closed.
+- **The two unruled points:** both, including Stacy's "a dispute over whether a matter is his goes to him".
+
+**2. Where we differ.**
+- **The record's home.** Mine put the positions in the `**Decided**:` line; hers cites a separate record. I take hers.
+- **Issue records.** For non-spec work she names an issue record. Issue records hold obligations, and a settled disagreement is not one. I would prefer the unit's `evidence/` directory or the PR body. **I can live with hers.**
+
+**Final position**: Stacy's shape, with mine folded in.
+````
+
+#### `stacy-f3-cross.md` (`6fd96ac5a77d0e20…`)
+
+sha256 `6fd96ac5a77d0e202cf7bbb3c52e9e3dc6f567c161bef6d173e2efe1af5908e7`
+
+````markdown
+#### [STACY] Ballot 1 F-3 cross-read (read only; I read `thurgood-f3-process.md`)
+
+**1. Final position.**
+- **Start**: Thurgood's trigger. A written objection opens a disagreement, either a `**Review**: object` line or a consult answer that objects. An objection with no positions on record is a finding.
+- **Mutual yes**: the owning seat picks. Where neither seat owns the surface, the pick is Peter's.
+- **Record**: Thurgood's extended `**Decided**:` line, citing committed files. Each file holds the seat's original proposal and its review of the other's, the revised proposal, its final position and its live-with answer. The orchestrator's briefs are cited too.
+- **Sites**: Item 1's sentence, the § 2 line marked †, and one count in Item 11. AICP and Agent-Directory stay as they are. Civitas-System-Overview's "Peter arbitrates" line goes on the overlap list.
+- **Unruled points**: adopt both, with the `**Open for Peter**:` mapping as Thurgood describes it.
+
+**2. Differences.**
+- **Mutual yes.** Thurgood's "lived-with" outcome leaves the pick unnamed. I can live with his line only if the pick is written down.
+- **Civitas line.** I can live with it unchanged if the overlap list marks it "kept because".
+- **Briefs in the record.** He doesn't include them, and I can live with that. Without them, though, how blind step 3 was can't be checked.
+````
+
+### Incorporation at R4
+
+- **F-3**, ruled (04:17:18Z, 04:24:41Z): Item 1's "When agents disagree" paragraph replaces "Two seats that disagree take it to Peter."; § 2's line is rewritten, marked †; Item 11 gains count (4); Item 18 re-points Civitas-System-Overview L93; F-3 is closed with a Ruled line. AICP and Agent-Directory are unchanged.
+- **The class option** is Item 1's first sentence on disagreements, in Task-Completion-Protocol, so it loads in every session and needs no site of its own. Its reach beyond this ballot is § 11's list, not edited.
+- **Cost**: +259 always-loaded words (§ 6): +239 in Task-Completion-Protocol, +20 in Civitas-System-Overview, +29 in Stacy's charter. **The surviving counter-argument**: about 240 words load in every session for a process a seat runs only when it objects. Moving the paragraph to a served doc, with Item 1 keeping its first sentence and a pointer, would save about 200 words a session; I kept it in Item 1, the site Peter approved, because an objecting seat has to know the steps when it objects, not after a query. That is Peter's to reverse at ratification.
+
 ---
 
 ## 13. Rulings (Peter), carried whole
@@ -2119,9 +2315,9 @@ Reading: the consult runs, and the class option is added to it, since it touches
 - To "Is 'bursty, with long gaps' still true?" (the NYC note): "Still true."
 ````
 
-#### `peter-896-forks.md` (`67c79ec3d039660b…`)
+#### `peter-896-forks.md` (`72f4402133f613f1…`)
 
-sha256 `67c79ec3d039660b1c2c178ad84ab27f4d97dcb4d87ad0177262a7944dc8a7ed`
+sha256 `72f4402133f613f108c38a079d86d391107875d14740d72401a8fd66ebd3dd69`
 
 ````markdown
 # Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
@@ -2246,4 +2442,41 @@ Reading:
 - F-2 is ruled as a third option, (c). Ballot 1 does not claim to be, or to satisfy, Spec 131's "one delegation ballot". It cites 131's F-2 ruling as part of its authority, and names the inbound.
 - Thurgood files an inbound in `.kiro/specs/131-governance-simplification/` with ballot 1's application. It reports what these ballots delegate and what they leave untouched, for 131 to judge against its own aims and update the spec accordingly. It holds context, not an obligation, and it decides nothing for 131.
 - Thurgood, as 131's owner, reads this shape before ballot 1's wording changes; anything he raises comes back to Peter.
+
+## Ballot 1 F-3 (seat disagreements): Peter's proposal and ruling (verbatim)
+
+The orchestrator presented F-3: (a) no deadline; (b) a deadline in days; (c) no deadline, never out of sight, optionally with a solution round first.
+
+Peter, received 2026-11-30 (before the ruling below; exact time not taken): "Here's a thought: rather than "time", what if we used "process"? What if: 1. When there's a disagreement, each agent evaluates the other's proposal to provide feedback. 2. The agents revise their proposals on the feedback they accept and share the revised proposals. 3. The agents collectively decide between the proposals. 4. If there's still disagreement, either consult another relevant agents or me.
+Honest thoughts?"
+
+The orchestrator offered four refinements:
+1. Agreement picks the option but is not the evidence: the mechanical checks still confirm the result, and the record keeps both original positions.
+2. Step 3 asks each agent for its final position and "can you live with theirs?", never a vote, without saying who leans which way; a swap counts as unresolved.
+3. One round of steps 1–2, then step 3 or step 4.
+4. Another agent is consulted for what it knows, never to break a tie; a tie comes to Peter.
+And two smaller points: a disagreement over a matter in Peter's list (who owns a surface, a burden, something hard to undo) goes straight to Peter; what reaches Peter after step 4 comes with both final proposals and stays on the open list until he rules.
+
+Peter, received 2026-11-30T04:17:18Z: "With the four refinements, please, then run Thurgood and Stacy"
+
+Reading:
+- F-3 is ruled: Peter's four-step process, with the four refinements.
+- The two "smaller points" were offered in the same message but are not named in "the four refinements". They are carried as questions for the Thurgood and Stacy read and come back to Peter; they are not ruled.
+- Thurgood (author) and Stacy (her counts read the record) read the shape before Thurgood writes it in.
+
+## Ballot 1 F-3 additions, the two open points and the class option: Peter's ruling (verbatim), received 2026-11-30T04:24:41Z
+
+The orchestrator presented Thurgood's and Stacy's converged reads (`thurgood-f3-cross.md`, `stacy-f3-cross.md`) and asked:
+1. The two open points: (i) a disagreement over a matter in Peter's list, including whether a matter is in it, goes straight to Peter; (ii) what reaches Peter after step 4 arrives as an `**Open for Peter**:` line with both final proposals and stays open until he rules. Adopt both (recommended), or not.
+2. The additions: a disagreement starts with a seat's written objection, and an objection left with no record is a finding; when both seats can live with the other's option the owning seat picks, and Peter picks where neither owns the surface; a committed record, each seat writing its own entries (original proposal and review of the other's, revised proposal, final position and live-with answer, outcome and confirming check; the orchestrator's briefs cited), in the spec's feedback doc for spec work and a committed file otherwise (not an issue record), cited by the `**Decided**:` line; the orchestrator relays without drafting and the owning seat is accountable; the sites (ballot 1 Item 1's sentence, one Item 11 count, Civitas-System-Overview's "Peter arbitrates" line re-pointed, Peter's statement line rewritten and marked † for him to correct at ratification; AICP and Agent-Directory unchanged). Yes, or changes.
+Class option: "one bounded process with a kept record, and only what it can't settle reaches you."
+
+Peter: "Re: 1, Adopt both
+Re: 2, Yes
+Let's also pursue the class option"
+
+Reading:
+- Both open points are adopted. The additions are approved as listed.
+- The class option is adopted: every disagreement between agents, not only two seats over a surface, is settled by the one bounded process with a kept record, and only what it cannot settle, or what is in Peter's list, reaches him. Its placement and wording are Thurgood's; where it reaches beyond ballot 1's decision classes (for example spec feedback rounds), he names each place for Peter's ratification read.
+- Peter's statement line is rewritten by Thurgood, marked †, and is Peter's to correct at ratification; Peter has not read the new wording.
 ````
