@@ -379,20 +379,21 @@ Peter, 2026-11-29T16:33:43Z, "Agreed." to F-3's points 1–5 (§ 19). Point 1: "
 | AI-Collaboration-Principles | 706 | +537 | +39 | +576 |
 | Core Goals | 547 | +20 | +20 | +40 |
 | Start Up Tasks | 1,505 | −351 | −144 | −495 |
-| Task-Completion-Protocol | 4,119 | 0 | +532 | +532 |
+| Task-Completion-Protocol | 4,119 | 0 | +771 | +771 |
 | Agent-Directory | 1,705 | 0 | −10 | −10 |
-| the other four identity docs | 3,636 | 0 | 0 | 0 |
-| **The nine identity docs** | **12,218** | **+206** | **+437** | **+643** |
+| Civitas-System-Overview | 1,177 | 0 | +20 | +20 |
+| the other three identity docs | 2,459 | 0 | 0 | 0 |
+| **The nine identity docs** | **12,218** | **+206** | **+696** | **+902** |
 
 | Seat session (identity docs + charter) | #896 alone | Ballot 1 alone | Both |
 |---|---:|---:|---:|
-| ada, leonardo, lina | +134 | +433 | **+567** |
-| data, kenya, sparky | +153 | +433 | **+586** |
-| stacy (ballot 1 item 11 adds her delegation read) | +153 | +567 | **+720** |
-| thurgood (Process-Development-Workflow L81 is in his ambient set) | +134 | +462 | **+596** |
-| the orchestrator (no charter) | +206 | +437 | **+643** |
+| ada, leonardo, lina | +134 | +692 | **+826** |
+| data, kenya, sparky | +153 | +692 | **+845** |
+| stacy (ballot 1 item 11 adds her delegation read) | +153 | +855 | **+1,008** |
+| thurgood (Process-Development-Workflow L81 is in his ambient set) | +134 | +721 | **+855** |
+| the orchestrator (no charter) | +206 | +696 | **+902** |
 
-**Against the R2 and first-draft figures**: #896 R2 was +146 and ballot 1's first draft +449, so +595 together before F-2 was ruled; with F-2 as ruled and no joint cut, the recompute put them at +635 to +676 (`thurgood-896-f3-recompute.md`). The joint pass's cuts brought them to **+566** at R3, the top of Stacy's estimate (+510 to +565). **R4 adds 77, all in ballot 1's text**: the widening paragraph's evidence rule (+76 in Task-Completion-Protocol, every session), F-8's wording (−2 there) and Stacy's count (3) (+14 in her charter). So **+643** on the identity docs. This ballot alone is unchanged at **+206**: R4 changes it only in the Framework, which is served, not always loaded. The target is a stated net, not zero (F-3 point 1).
+**Against the R2 and first-draft figures**: #896 R2 was +146 and ballot 1's first draft +449, so +595 together before F-2 was ruled; with F-2 as ruled and no joint cut, the recompute put them at +635 to +676 (`thurgood-896-f3-recompute.md`). The joint pass's cuts brought them to **+566** at R3, the top of Stacy's estimate (+510 to +565). **R4 adds 77, all in ballot 1's text**: the widening paragraph's evidence rule (+76 in Task-Completion-Protocol, every session), F-8's wording (−2 there) and Stacy's count (3) (+14 in her charter). So **+643** on the identity docs at R4; **ballot 1's F-3 fold then adds 259** (its disagreement process, +239 in Task-Completion-Protocol; the Civitas-System-Overview pointer, +20; Stacy's count (4), +29), so **+902**. This ballot alone is unchanged at **+206**: R4 changes it only in the Framework, which is served, not always loaded. The target is a stated net, not zero (F-3 point 1).
 
 - **What AICP gains alone**: item 1 is 267 words, of which Peter's four definitions are about 110; item 2 is 265 words (R2: 207). Item 2b is word-neutral once its pointer is counted.
 - **What leaves**: Start Up Tasks items 4–5, 470 words of command reference, lane history and decision tree, become a 119-word stub; their text moves to the served Test-Development-Standards (item 5). Item 6 takes 53 words from four charters (data, kenya, sparky, stacy) and 72 from the other four.
@@ -1774,11 +1775,11 @@ sha256 `dd1b4df96e32359dc9550eda4c2c81a414c30632429ed69358b86a7847594345`
 
 ## 19. Rulings (Peter), carried whole
 
-**Source.** The orchestrator's record `consults-2026-11-27/answers-865-866/peter-896-forks.md`, outside the repository, carried below byte for byte inside a four-backtick fence, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In the record, only quoted words are Peter's; the "Reading" lines and the framing of each question are the orchestrator's, as it marks them. The record also carries ballot 1's F-1 ruling (with #896 F-5) and the check on raw steering, which ballot 1 § 13 carries too. At R4 it has four more sections (the flagged deviations, item 2, ballot 1 F-8, ballot 1 F-2), and ballot 1 § 13 and ballot 2 § 12 carry the same bytes.
+**Source.** The orchestrator's record `consults-2026-11-27/answers-865-866/peter-896-forks.md`, outside the repository, carried below byte for byte inside a four-backtick fence, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In the record, only quoted words are Peter's; the "Reading" lines and the framing of each question are the orchestrator's, as it marks them. The record also carries ballot 1's F-1 ruling (with #896 F-5) and the check on raw steering, which ballot 1 § 13 carries too. Since R3 it has seven more sections (the flagged deviations; item 2 and F-8 in three; ballot 1 F-2; ballot 1 F-3 in two), and ballot 1 § 13 and ballot 2 § 12 carry the same bytes.
 
-#### `peter-896-forks.md` (`67c79ec3d039660b…`)
+#### `peter-896-forks.md` (`72f4402133f613f1…`)
 
-sha256 `67c79ec3d039660b1c2c178ad84ab27f4d97dcb4d87ad0177262a7944dc8a7ed`
+sha256 `72f4402133f613f108c38a079d86d391107875d14740d72401a8fd66ebd3dd69`
 
 ````markdown
 # Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
@@ -1903,6 +1904,43 @@ Reading:
 - F-2 is ruled as a third option, (c). Ballot 1 does not claim to be, or to satisfy, Spec 131's "one delegation ballot". It cites 131's F-2 ruling as part of its authority, and names the inbound.
 - Thurgood files an inbound in `.kiro/specs/131-governance-simplification/` with ballot 1's application. It reports what these ballots delegate and what they leave untouched, for 131 to judge against its own aims and update the spec accordingly. It holds context, not an obligation, and it decides nothing for 131.
 - Thurgood, as 131's owner, reads this shape before ballot 1's wording changes; anything he raises comes back to Peter.
+
+## Ballot 1 F-3 (seat disagreements): Peter's proposal and ruling (verbatim)
+
+The orchestrator presented F-3: (a) no deadline; (b) a deadline in days; (c) no deadline, never out of sight, optionally with a solution round first.
+
+Peter, received 2026-11-30 (before the ruling below; exact time not taken): "Here's a thought: rather than "time", what if we used "process"? What if: 1. When there's a disagreement, each agent evaluates the other's proposal to provide feedback. 2. The agents revise their proposals on the feedback they accept and share the revised proposals. 3. The agents collectively decide between the proposals. 4. If there's still disagreement, either consult another relevant agents or me.
+Honest thoughts?"
+
+The orchestrator offered four refinements:
+1. Agreement picks the option but is not the evidence: the mechanical checks still confirm the result, and the record keeps both original positions.
+2. Step 3 asks each agent for its final position and "can you live with theirs?", never a vote, without saying who leans which way; a swap counts as unresolved.
+3. One round of steps 1–2, then step 3 or step 4.
+4. Another agent is consulted for what it knows, never to break a tie; a tie comes to Peter.
+And two smaller points: a disagreement over a matter in Peter's list (who owns a surface, a burden, something hard to undo) goes straight to Peter; what reaches Peter after step 4 comes with both final proposals and stays on the open list until he rules.
+
+Peter, received 2026-11-30T04:17:18Z: "With the four refinements, please, then run Thurgood and Stacy"
+
+Reading:
+- F-3 is ruled: Peter's four-step process, with the four refinements.
+- The two "smaller points" were offered in the same message but are not named in "the four refinements". They are carried as questions for the Thurgood and Stacy read and come back to Peter; they are not ruled.
+- Thurgood (author) and Stacy (her counts read the record) read the shape before Thurgood writes it in.
+
+## Ballot 1 F-3 additions, the two open points and the class option: Peter's ruling (verbatim), received 2026-11-30T04:24:41Z
+
+The orchestrator presented Thurgood's and Stacy's converged reads (`thurgood-f3-cross.md`, `stacy-f3-cross.md`) and asked:
+1. The two open points: (i) a disagreement over a matter in Peter's list, including whether a matter is in it, goes straight to Peter; (ii) what reaches Peter after step 4 arrives as an `**Open for Peter**:` line with both final proposals and stays open until he rules. Adopt both (recommended), or not.
+2. The additions: a disagreement starts with a seat's written objection, and an objection left with no record is a finding; when both seats can live with the other's option the owning seat picks, and Peter picks where neither owns the surface; a committed record, each seat writing its own entries (original proposal and review of the other's, revised proposal, final position and live-with answer, outcome and confirming check; the orchestrator's briefs cited), in the spec's feedback doc for spec work and a committed file otherwise (not an issue record), cited by the `**Decided**:` line; the orchestrator relays without drafting and the owning seat is accountable; the sites (ballot 1 Item 1's sentence, one Item 11 count, Civitas-System-Overview's "Peter arbitrates" line re-pointed, Peter's statement line rewritten and marked † for him to correct at ratification; AICP and Agent-Directory unchanged). Yes, or changes.
+Class option: "one bounded process with a kept record, and only what it can't settle reaches you."
+
+Peter: "Re: 1, Adopt both
+Re: 2, Yes
+Let's also pursue the class option"
+
+Reading:
+- Both open points are adopted. The additions are approved as listed.
+- The class option is adopted: every disagreement between agents, not only two seats over a surface, is settled by the one bounded process with a kept record, and only what it cannot settle, or what is in Peter's list, reaches him. Its placement and wording are Thurgood's; where it reaches beyond ballot 1's decision classes (for example spec feedback rounds), he names each place for Peter's ratification read.
+- Peter's statement line is rewritten by Thurgood, marked †, and is Peter's to correct at ratification; Peter has not read the new wording.
 ````
 
 
@@ -1927,7 +1965,7 @@ Reading:
 
 **Guard, full run over the proposed tree**: exit 0; `1949 candidates; 1945 resolve (1832 key, 16 channel, 88 namespace, 8 dtcg-path, 1 glob); 4 file names; 4 declared paths (4 resolve); 1 token-file shapes (1 pass); 14 import lines (14 type-check); 154 tags (154 registered); 393 attributes (393 pass); 88 enumerated values (88 pass); 0 css self-references; not read: 10 of 34; 28 opted out (26 generic, 2 consumer; 26 would fail if read); 0 pending`.
 
-**Scratch diff** (R4, whole; it applies with `git apply` at `ff0d3ff67`; sha256 `15183302cb49dccae40fc27e8f63e7329bac130a44ab1b484c117284e882d97e`):
+**Scratch diff** (R4, whole, re-taken with ballot 1's R4 text, the disagreement process and the Civitas-System-Overview pointer applied; both digests are unchanged; it applies with `git apply` at `ff0d3ff67`; sha256 `735ccb2b1f88eaef2f3c56ad437b8c91beebd0e98e81c61ef6310faefa11cd04`):
 
 ````diff
 diff --git a/.kiro/steering/AI-Collaboration-Principles.md b/.kiro/steering/AI-Collaboration-Principles.md
@@ -2013,8 +2051,21 @@ index 3e36868d3..45f28e671 100644
  
 -**Peter Michaels Allen** — makes all final decisions. Agents are partners, not tools. Peter has authority over scope, priorities, and direction. When agents disagree with Peter's decision, they document the alternative and proceed constructively.
 +**Peter Michaels Allen** — makes the decisions Task-Completion-Protocol § "Who Decides, and Keeping the Work Going" names as his. Agents are partners, not tools.
+diff --git a/.kiro/steering/Civitas-System-Overview.md b/.kiro/steering/Civitas-System-Overview.md
+index 85e368f1f..1a8805666 100644
+--- a/.kiro/steering/Civitas-System-Overview.md
++++ b/.kiro/steering/Civitas-System-Overview.md
+@@ -90,7 +90,7 @@ Governance responsibilities are distributed across three layers:
+ 
+ **Resolution path for flagged inconsistencies:**
+ - Intra-domain (two docs owned by the same agent disagree): Steward flags → domain agent resolves
+-- Cross-domain (docs owned by different agents disagree): Steward flags → both agents review → Peter arbitrates if they disagree
++- Cross-domain (docs owned by different agents disagree): Steward flags → both agents review → if they disagree, Task-Completion-Protocol § "Who Decides, and Keeping the Work Going" settles it *(amended 2026-12-01 by ballot 2026-11-29-delegation-decision-classes item 18; prior text at `ff0d3ff67`)*
+ - Unowned (infrastructure-level): Steward resolves directly
+ 
+ ---
 diff --git a/.kiro/steering/Task-Completion-Protocol.md b/.kiro/steering/Task-Completion-Protocol.md
-index 7d2c08dd9..cd60cc4ab 100644
+index 7d2c08dd9..fc4cae655 100644
 --- a/.kiro/steering/Task-Completion-Protocol.md
 +++ b/.kiro/steering/Task-Completion-Protocol.md
 @@ -3,13 +3,13 @@ id: task-completion-protocol
@@ -2094,7 +2145,7 @@ index 7d2c08dd9..cd60cc4ab 100644
  - **Write scope inside a unit**: a parent's assignment row in a **merged** `tasks.md` grants its PRIMARY and tiered secondary agents write access to **exactly that parent's listed Primary Artifacts**, on the unit's branch, until the unit merges. It supplements the charter's write scope, grants no ratification authority, and an out-of-list edit is a claims-pass finding. **It never grants a `.github/**` path**: that takes an issue-row grant (`.kiro/issues/README.md` rule 8) or a charter standing scope. Rule and limits: `.kiro/docs/ballots/2026-09-26-tasks-row-write-scope-grant.md` (register row `tasks-row-write-scope-grant`). *(amended 2026-11-07 by ballot 2026-11-07-github-grants-are-issue-row-grants item 3; prior text at `f3f25d2b0`)*
  - **On merge, the unit's branch is deleted** (remote auto-deleted by repo setting; local deleted on return to `main`); stale/unmerged branches are swept in the monthly Civitas health check — see § "Branch Cleanup".
  
-@@ -134,6 +133,22 @@ When the gate must be bypassed (broken gate, urgent fix the checks themselves bl
+@@ -134,6 +133,24 @@ When the gate must be bypassed (broken gate, urgent fix the checks themselves bl
  
  **In-repo rollback is not exempt**: rollback procedures illustrated in the release-tool consumer docs end in `git push origin main` — valid for consumer repos, rejected in this repo. An in-repo rollback traverses a PR or this emergency path.
  
@@ -2104,7 +2155,9 @@ index 7d2c08dd9..cd60cc4ab 100644
 +
 +**Peter decides** the goal (what is built, for whom, and how success is known); values and identity; who carries a new burden (adopters, designers, Peter's time — for example a platform minimum, a support claim, what an adopter can install, or what an adopter's agents will recommend); design direction; creating a token, and renaming or removing a published name (a token, component, prop or tag name); removing or weakening a check that runs the real artifact, its expected lists and self-tests included; merge authority and the agent model; who owns what, and any change to a seat's scope or grants; anything hard to undo, judged at the release, not in git; and anything that changes the goal.
 +
-+**The owning seat decides every other technical choice** that sits inside an approved plan, can be undone, and is confirmed by mechanical checks, not an agent's claim. A change that leaves the published package's bytes unchanged can be undone; any other is judged at the release. The owning seat is the seat whose write scope lists the path. Two seats that disagree take it to Peter.
++**The owning seat decides every other technical choice** that sits inside an approved plan, can be undone, and is confirmed by mechanical checks, not an agent's claim. A change that leaves the published package's bytes unchanged can be undone; any other is judged at the release. The owning seat is the seat whose write scope lists the path.
++
++**When agents disagree.** Any disagreement between agents is settled this way, with a kept record; only what this cannot settle, or anything in Peter's decisions, reaches him. It starts with a written objection (a `**Review**: object` line, or a consult answer that objects); one over a matter in Peter's decisions, or over whether a matter is his, goes straight to him. Otherwise, one round: each agent reviews the other's proposal, revises its own on the feedback it accepts, then gives its final position and whether it can live with the other's, never as a vote and blind to who leans which way; a swap is unresolved. If both can live with an option, the owning seat picks it (Peter, where neither owns the surface). If not, an agent may consult another for what it knows, never to break a tie, and a tie goes to Peter as an `**Open for Peter**:` line with both final proposals. Agreement picks the option; mechanical checks still confirm it. The orchestrator relays and drafts nothing; the owning seat is accountable. The committed record (the spec's feedback doc, otherwise a committed file, never an issue record) holds each agent's own entries: its original proposal and its review of the other's, its revision, its final position and live-with answer; and it cites the orchestrator's briefs and ends with the outcome, who picked, and the confirming check. The `**Decided**:` line ends `— disputed: <the record's path>`. An objection with no record is a finding.
 +
 +**Go to Peter without being asked** with an **opportunity** (a better solution than the plan, and what it costs to switch); a **deviation** that changes the goal, the outcome or a burden, before making it (a change to a spec's technical requirements alone is decided by the spec's owner and the affected seats, written down and reported); or an **overrun** (cost, time or scope past what was expected, or a check that cannot be satisfied).
 +
@@ -2117,7 +2170,7 @@ index 7d2c08dd9..cd60cc4ab 100644
  ---
  
  ## Tier Selection (which docs, how much detail)
-@@ -148,7 +163,7 @@ When the gate must be bypassed (broken gate, urgent fix the checks themselves bl
+@@ -148,7 +165,7 @@ When the gate must be bypassed (broken gate, urgent fix the checks themselves bl
  
  - **Implementation / Architecture tasks**: the unit's required checks enforce a green suite at merge — local validation before completion catches failures early.
  - **All parent tasks**: create BOTH the completion doc AND the summary doc, on the task branch.
