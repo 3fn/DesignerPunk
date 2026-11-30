@@ -1774,11 +1774,11 @@ sha256 `dd1b4df96e32359dc9550eda4c2c81a414c30632429ed69358b86a7847594345`
 
 ## 19. Rulings (Peter), carried whole
 
-**Source.** The orchestrator's record `consults-2026-11-27/answers-865-866/peter-896-forks.md`, outside the repository, carried below byte for byte inside a four-backtick fence, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In the record, only quoted words are Peter's; the "Reading" lines and the framing of each question are the orchestrator's, as it marks them. The record also carries ballot 1's F-1 ruling (with #896 F-5) and the check on raw steering, which ballot 1 § 13 carries too. At R4 it has three more sections (the flagged deviations, item 2, ballot 1 F-8), and ballot 1 § 13 and ballot 2 § 12 carry the same bytes.
+**Source.** The orchestrator's record `consults-2026-11-27/answers-865-866/peter-896-forks.md`, outside the repository, carried below byte for byte inside a four-backtick fence, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In the record, only quoted words are Peter's; the "Reading" lines and the framing of each question are the orchestrator's, as it marks them. The record also carries ballot 1's F-1 ruling (with #896 F-5) and the check on raw steering, which ballot 1 § 13 carries too. At R4 it has four more sections (the flagged deviations, item 2, ballot 1 F-8, ballot 1 F-2), and ballot 1 § 13 and ballot 2 § 12 carry the same bytes.
 
-#### `peter-896-forks.md` (`e5c8d1e265f2bfea…`)
+#### `peter-896-forks.md` (`67c79ec3d039660b…`)
 
-sha256 `e5c8d1e265f2bfea2c4465576391c0eb7bc93e55595fe415cb36211f29076fc8`
+sha256 `67c79ec3d039660b1c2c178ad84ab27f4d97dcb4d87ad0177262a7944dc8a7ed`
 
 ````markdown
 # Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
@@ -1888,6 +1888,21 @@ Reading:
 - The class option is adopted. Its placement and wording are Thurgood's; the meaning is the sentence quoted above.
 - Not adopted: the orchestrator's earlier class option on term clashes in the overlap list (Peter's F-8 "Agreed." quoted option (a) only).
 - Thurgood files all of these, in #896 and ballot 1 (#900); ballot 2 (#901) is checked against the class option.
+
+## Ballot 1 F-2 (is this 131's "one delegation ballot"?): Peter's ruling (verbatim)
+
+The orchestrator presented F-2: (a) these ballots are 131's delegation, with 131's three pieces left to its own units; (b) 131 still owes its own delegation ballot.
+
+Peter, received 2026-11-30 (before the ruling below; exact time not taken): "My thought is to leave an inbound for 131 to evaluate if what we've accomplished with this effort satisfies the needs and requirements 131 intended, and the spec can be updated accordingly. Honest thoughts?"
+
+The orchestrator agreed, with three adjustments, and asked: "shall I record F-2 as your third option: an inbound for 131 to judge whether these ballots meet its needs, ballot 1 worded so it doesn't claim to, and Thurgood filing the inbound, with ballot 1's application?"
+
+Peter, received 2026-11-30T03:41:40Z: "Yes, record F-2 that way, please."
+
+Reading:
+- F-2 is ruled as a third option, (c). Ballot 1 does not claim to be, or to satisfy, Spec 131's "one delegation ballot". It cites 131's F-2 ruling as part of its authority, and names the inbound.
+- Thurgood files an inbound in `.kiro/specs/131-governance-simplification/` with ballot 1's application. It reports what these ballots delegate and what they leave untouched, for 131 to judge against its own aims and update the spec accordingly. It holds context, not an obligation, and it decides nothing for 131.
+- Thurgood, as 131's owner, reads this shape before ballot 1's wording changes; anything he raises comes back to Peter.
 ````
 
 
