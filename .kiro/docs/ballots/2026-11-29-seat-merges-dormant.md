@@ -23,7 +23,7 @@
 
 ## 1. Authority (Peter's words, verbatim, with receipt times)
 
-Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`67c79ec3d039660b…` at R3; `5265d1429742d27a…` at R2), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
+Source: the orchestrator's records `consults-2026-11-27/answers-865-866/peter-role-direction-draft.md` (sha256 `26ed2e4a656e5be6…` at R2; `061e0bf9…` at the first draft, before its last two sections were added) and `peter-896-forks.md` (`72f4402133f613f1…` at R3; `5265d1429742d27a…` at R2), **both carried whole in § 12**, so that this ballot rests on no uncommitted file (Stacy, `stacy-three-challenges.md` item 3). Receipt times are the orchestrator's `date -u` at receipt.
 
 - **Merging, first answer** (received before 2026-11-29T00:10:07Z; exact time not taken), to "Should merging change too? Today you merge every PR. One option is that agents merge on green for technical units, while governance changes stay yours.": "Agreed."
 - **2026-11-29T00:13:09Z**, quoting "Or wait for what the seats say about how trustworthy today's checks are?": "Wait for the seats, please". The 10-24 condition was held for the consult.
@@ -636,7 +636,7 @@ A grows only if "continue" runs between Peter's sittings, and that is a forecast
 
 ## 12. Rulings (Peter), carried whole
 
-**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2). At R3 the second record has four more sections, the same bytes as ballot 1 § 13 and #896 § 19 carry.
+**Source.** The orchestrator's two records, carried below byte for byte inside four-backtick fences (Stacy, `stacy-three-challenges.md` item 3; #895 § 13's practice). Receipt times are the orchestrator's `date -u` at receipt. In each record, only quoted words are Peter's; the framing of each question and the "Reading" lines are the orchestrator's, as the records mark them. The first record's "Revised statement" section is the orchestrator's wording; ballot 1 § 2 does not carry it, and this ballot quotes ballot 1's R2 statement instead (§ 2). Since R2 the second record has seven more sections, the same bytes as ballot 1 § 13 and #896 § 19 carry.
 
 #### `peter-role-direction-draft.md` (`26ed2e4a656e5be6…`)
 
@@ -830,9 +830,9 @@ Reading: the consult runs, and the class option is added to it, since it touches
 - To "Is 'bursty, with long gaps' still true?" (the NYC note): "Still true."
 ````
 
-#### `peter-896-forks.md` (`67c79ec3d039660b…`)
+#### `peter-896-forks.md` (`72f4402133f613f1…`)
 
-sha256 `67c79ec3d039660b1c2c178ad84ab27f4d97dcb4d87ad0177262a7944dc8a7ed`
+sha256 `72f4402133f613f108c38a079d86d391107875d14740d72401a8fd66ebd3dd69`
 
 ````markdown
 # Peter's answers to #896's forks (values and Humorphism ballot), verbatim with `date -u` receipt times
@@ -957,4 +957,41 @@ Reading:
 - F-2 is ruled as a third option, (c). Ballot 1 does not claim to be, or to satisfy, Spec 131's "one delegation ballot". It cites 131's F-2 ruling as part of its authority, and names the inbound.
 - Thurgood files an inbound in `.kiro/specs/131-governance-simplification/` with ballot 1's application. It reports what these ballots delegate and what they leave untouched, for 131 to judge against its own aims and update the spec accordingly. It holds context, not an obligation, and it decides nothing for 131.
 - Thurgood, as 131's owner, reads this shape before ballot 1's wording changes; anything he raises comes back to Peter.
+
+## Ballot 1 F-3 (seat disagreements): Peter's proposal and ruling (verbatim)
+
+The orchestrator presented F-3: (a) no deadline; (b) a deadline in days; (c) no deadline, never out of sight, optionally with a solution round first.
+
+Peter, received 2026-11-30 (before the ruling below; exact time not taken): "Here's a thought: rather than "time", what if we used "process"? What if: 1. When there's a disagreement, each agent evaluates the other's proposal to provide feedback. 2. The agents revise their proposals on the feedback they accept and share the revised proposals. 3. The agents collectively decide between the proposals. 4. If there's still disagreement, either consult another relevant agents or me.
+Honest thoughts?"
+
+The orchestrator offered four refinements:
+1. Agreement picks the option but is not the evidence: the mechanical checks still confirm the result, and the record keeps both original positions.
+2. Step 3 asks each agent for its final position and "can you live with theirs?", never a vote, without saying who leans which way; a swap counts as unresolved.
+3. One round of steps 1–2, then step 3 or step 4.
+4. Another agent is consulted for what it knows, never to break a tie; a tie comes to Peter.
+And two smaller points: a disagreement over a matter in Peter's list (who owns a surface, a burden, something hard to undo) goes straight to Peter; what reaches Peter after step 4 comes with both final proposals and stays on the open list until he rules.
+
+Peter, received 2026-11-30T04:17:18Z: "With the four refinements, please, then run Thurgood and Stacy"
+
+Reading:
+- F-3 is ruled: Peter's four-step process, with the four refinements.
+- The two "smaller points" were offered in the same message but are not named in "the four refinements". They are carried as questions for the Thurgood and Stacy read and come back to Peter; they are not ruled.
+- Thurgood (author) and Stacy (her counts read the record) read the shape before Thurgood writes it in.
+
+## Ballot 1 F-3 additions, the two open points and the class option: Peter's ruling (verbatim), received 2026-11-30T04:24:41Z
+
+The orchestrator presented Thurgood's and Stacy's converged reads (`thurgood-f3-cross.md`, `stacy-f3-cross.md`) and asked:
+1. The two open points: (i) a disagreement over a matter in Peter's list, including whether a matter is in it, goes straight to Peter; (ii) what reaches Peter after step 4 arrives as an `**Open for Peter**:` line with both final proposals and stays open until he rules. Adopt both (recommended), or not.
+2. The additions: a disagreement starts with a seat's written objection, and an objection left with no record is a finding; when both seats can live with the other's option the owning seat picks, and Peter picks where neither owns the surface; a committed record, each seat writing its own entries (original proposal and review of the other's, revised proposal, final position and live-with answer, outcome and confirming check; the orchestrator's briefs cited), in the spec's feedback doc for spec work and a committed file otherwise (not an issue record), cited by the `**Decided**:` line; the orchestrator relays without drafting and the owning seat is accountable; the sites (ballot 1 Item 1's sentence, one Item 11 count, Civitas-System-Overview's "Peter arbitrates" line re-pointed, Peter's statement line rewritten and marked † for him to correct at ratification; AICP and Agent-Directory unchanged). Yes, or changes.
+Class option: "one bounded process with a kept record, and only what it can't settle reaches you."
+
+Peter: "Re: 1, Adopt both
+Re: 2, Yes
+Let's also pursue the class option"
+
+Reading:
+- Both open points are adopted. The additions are approved as listed.
+- The class option is adopted: every disagreement between agents, not only two seats over a surface, is settled by the one bounded process with a kept record, and only what it cannot settle, or what is in Peter's list, reaches him. Its placement and wording are Thurgood's; where it reaches beyond ballot 1's decision classes (for example spec feedback rounds), he names each place for Peter's ratification read.
+- Peter's statement line is rewritten by Thurgood, marked †, and is Peter's to correct at ratification; Peter has not read the new wording.
 ````
