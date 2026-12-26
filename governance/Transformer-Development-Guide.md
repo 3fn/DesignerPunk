@@ -487,6 +487,6 @@ return { content, filename, warnings };
 ## Related Documentation
 
 - [DTCG Integration Guide](dtcg-integration-guide) — DTCG format overview, token groups, extensions schema, tool integrations, Figma token push workflow
-- [MCP Integration Guide](mcp-integration-guide) — Loading and querying DTCG tokens programmatically
+- [DTCG Token Consumption Guide](mcp-integration-guide) — Loading and querying DTCG tokens programmatically *(amended 2026-11-29 by ballot 2026-11-28-governance-write-scope-by-file Item 7; prior text at `c13f27055`)*
 - [DTCG Format Module 2025.10 Specification](https://tr.designtokens.org/format/)
 - [Figma Token Push Design](../.kiro/specs/054a-figma-token-push/design.md) — Architecture and data models for the Figma sync workflow

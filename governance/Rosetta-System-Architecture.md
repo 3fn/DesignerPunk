@@ -628,7 +628,7 @@ The exemption is **not silent**: each exempt subsystem has a **paired boot/smoke
 - [DTCG Integration Guide](dtcg-integration-guide) - Integrating DesignerPunk tokens with external design tools via DTCG format
 - [Figma Workflow Guide](figma-workflow-guide) - Bidirectional Figma integration: token push and design extraction
 - [Transformer Development Guide](transformer-development-guide) - Building custom token transformers for tool-specific formats
-- [MCP Integration Guide](mcp-integration-guide) - Programmatic token loading, parsing, and querying
+- [DTCG Token Consumption Guide](mcp-integration-guide) - Programmatic token loading, parsing, and querying *(amended 2026-11-29 by ballot 2026-11-28-governance-write-scope-by-file Item 7; prior text at `c13f27055`)*
 
 ### Component Development
 - [Component Development Guide](component-development-guide) - Token selection and component patterns

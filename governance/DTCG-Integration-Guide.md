@@ -597,4 +597,4 @@ generator.writeToFile('dist/DesignTokens.resolved.dtcg.json');
 - [Figma Workflow Guide](figma-workflow-guide) — Complete Figma integration: token push, design extraction, MCP setup, Desktop Bridge, troubleshooting
 - [Token System Overview](../docs/token-system-overview.md) — Complete Rosetta token system documentation
 - [Transformer Development Guide](transformer-development-guide) — Building custom transformers for tool-specific output
-- [MCP Integration Guide](mcp-integration-guide) — Loading and querying DTCG tokens programmatically
+- [DTCG Token Consumption Guide](mcp-integration-guide) — Loading and querying DTCG tokens programmatically *(amended 2026-11-29 by ballot 2026-11-28-governance-write-scope-by-file Item 7; prior text at `c13f27055`)*
