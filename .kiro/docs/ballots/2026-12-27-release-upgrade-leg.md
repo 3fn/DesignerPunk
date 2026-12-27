@@ -2,7 +2,7 @@
 
 **Date**: 2026-12-27 (drafted from 2026-12-27T01:41:10Z, `date -u`)
 **Drafted by**: Thurgood (Civitas steward; owner of `.kiro/hooks/RELEASE-FLOW.md` and of `governance/release-management-system.md`). Design: Leonardo, the leg's owner, `leonardo-upgrade-leg-design-r2.md` (sha256 `edb3b0fd…`), §§ 4–6 and its closing "From Thurgood" item 1. Direction: Peter's words in § 1, each with the orchestrator's receipt time; the full rulings log for this stream is carried verbatim in § 12. The orchestrator's brief: `upgrade-leg-thurgood-ballot-brief.md` (2026-12-27), `**Draft carried**: none`.
-**Status**: **DRAFT (R2)**, not ratified. No edit site below is applied. A merge of this file while this line reads DRAFT records the measure and ratifies nothing. Only Peter's dated words in this Status line ratify it. *R1 head `2f75912f3`. R2 (2026-12-27) splices the seven R1 reads, four cross-reads and Leonardo's three owner answers (§ 11), folds them (`[THURGOOD R2]`), and records Peter's cadence ruling (§ 1, § 12).*
+**Status**: **DRAFT (R3)**, not ratified. No edit site below is applied. A merge of this file while this line reads DRAFT records the measure and ratifies nothing. Only Peter's dated words in this Status line ratify it. *R1 head `2f75912f3`. R2 (2026-12-27) splices the seven R1 reads, four cross-reads and Leonardo's three owner answers (§ 11), folds them (`[THURGOOD R2]`), and records Peter's cadence ruling (§ 1, § 12). R2 head `4ae18ee28`. R3 splices Lina's L-2 answer and folds her conditions into site D item 2 (`[THURGOOD R3]`); Q-7 is closed.*
 **Owner**: Thurgood (sites A–F, RELEASE-FLOW; site G, the recipe; site H, Stacy's charter, as drafter under F12′). The leg, its records, `pcs.yaml` and `expected.tsv` are Leonardo's; the driver is Ada's (§ 3).
 **Required reviewer**: **Stacy**. Phase 1 is hers, the never-a-gate sentence binds her seat, and she is the census reader.
 **Consulted seats**: **Leonardo** (owner), **Stacy**, **Ada**, **Lina**, **Sparky**, **Kenya**, **Data**. Pre-draft reads (before R1): `stacy-upgrade-leg-predraft.md` (sha256 `4c0a4beb…`), `lina-upgrade-leg-predraft.md` (`9da176d4…`), `sparky-upgrade-leg-predraft.md` (`65d6b585…`), `ada-upgrade-leg-size.md` (`953d506b…`), `ada-upgrade-leg-asks.md` (`e702b1ea…`). R1 reads of this text, cross-reads and owner answers: spliced in § 11, each with its sha256.
@@ -99,7 +99,7 @@ Each quotation is verbatim, with the orchestrator's receipt time. The Readings a
 The release rehearsal's upgrade leg upgrades consumer projects from an earlier release to the candidate tarball, the way an adopter would, and checks the result. Its owner is Leonardo. Its driver is `scripts/upgrade-rehearsal/driver.ts`. Its checks, with the legs, sub-legs and platforms each applies to, whether it gates, and the control that must fail, are listed in `tests/upgrade-rehearsal/pcs.yaml`; its known failures are in `tests/upgrade-rehearsal/expected.tsv`. This section sets when the leg runs, when it refuses, what it records, and what only Peter can change. The checks themselves live in those files.
 
 1. **Activation and role.** This section, and every step that cites it, applies to a commit whose tree holds both `scripts/upgrade-rehearsal/driver.ts` and `tests/upgrade-rehearsal/pcs.yaml` (`git cat-file -e <sha>:<path>` for each). For any other commit, no step runs the leg and no record of it is owed. A run's role is decided from git alone: `role: S` when the commit is an ancestor of `origin/main` and the tag `v<version>` does not exist; `role: pre-S` when the commit is not on `origin/main`; otherwise the leg does not run, and the dry run prints a line saying so.
-2. **Legs and platforms.** Leg H is a project born fresh at each run on the newest public release below the candidate, with a committed overlay. Leg S is a committed snapshot of a standing pre-123 consumer, run as two sub-legs: S-auth and S-noauth-pinned. Records write `S-noauth-pinned`; the phase-1 line shortens it to `S-noauth`. S-auth also runs with one injected copy: every file of `Input-Radio-Base` except `__tests__`, taken from the tag `v11.2.1`, replacing test01's own copy of that component in the scratch copy only. Its record reads `replaces test01's copy of Input-Radio-Base`, and its expected verdict is `unmodified`, with `matchedVersion` 11.2.1. Leg S runs at every release until a recorded rule retires it, citing Peter's quoted, dated words; retiring Leg S retires both its sub-legs, and a retired leg reads `retired <record>@<sha>` and leaves the applicable set. The platforms are web and package. iOS and Android are outside the applicable set and read `not-run (no native claim)` until `pcs.yaml` lists a check for that platform. Such a check upgrades a consumer born on the prior public release, by the candidate's upgrade sequence, then regenerates it and builds it as that platform's Spec 132 D4 fixture app, with the toolchain pinned in `harness/pins.yaml`, which the leg never edits. It is listed only after that fixture app has a green, and its entry cites the check or record that carries that green. The platform's lane owner authors its entries: Kenya for iOS, Data for Android. A `not-run` from any cause, infrastructure included, counts like any other.
+2. **Legs and platforms.** Leg H is a project born fresh at each run on the newest public release below the candidate, with a committed overlay. Leg S is a committed snapshot of a standing pre-123 consumer, run as two sub-legs: S-auth and S-noauth-pinned. Records write `S-noauth-pinned`; the phase-1 line shortens it to `S-noauth`. S-auth also runs with one injected copy of `Input-Radio-Base` from the tag `v11.2.1`, in the scratch copy only: test01's own `Input-Radio-Base/` directory is deleted, never overlaid, and every file of the tag's component except `__tests__`, dotfiles included, is copied in its place. Its record reads `replaces test01's copy of Input-Radio-Base`, gives the displaced copy's verdict from an S-auth report on the snapshot as committed, before the injection, and expects `unmodified`, with `matchedVersion` 11.2.1. If the displaced copy's verdict is `modified`, the injection does not use that component: Leonardo picks another component of `v11.2.1` whose files carry the pre-104 build import, and the record names it. Leg S runs at every release until a recorded rule retires it, citing Peter's quoted, dated words; retiring Leg S retires both its sub-legs, and a retired leg reads `retired <record>@<sha>` and leaves the applicable set. The platforms are web and package. iOS and Android are outside the applicable set and read `not-run (no native claim)` until `pcs.yaml` lists a check for that platform. Such a check upgrades a consumer born on the prior public release, by the candidate's upgrade sequence, then regenerates it and builds it as that platform's Spec 132 D4 fixture app, with the toolchain pinned in `harness/pins.yaml`, which the leg never edits. It is listed only after that fixture app has a green, and its entry cites the check or record that carries that green. The platform's lane owner authors its entries: Kenya for iOS, Data for Android. A `not-run` from any cause, infrastructure included, counts like any other.
 3. **The applicable set** of a record is `pcs.yaml` in the tree of the commit that record tested, never what the run wrote.
 4. **The mode.** The gate is report-only until it is armed. It is armed at a release when the `role: S` record of an earlier release's tagged S (the commit `git rev-parse v<V>^{commit}` prints), in that S's tree, is complete for both legs: Leg H, S-auth and S-noauth-pinned each have at least one gating check applicable on web and on package; on each of those, the checks that ran equal the applicable set and none is `not-run`; every gating check's control reads `failed-as-expected`; and the mode was `report-only`. A refused attempt's record never arms the gate. It is one record, never a combination across releases. If Leg S is retired before such a record exists, complete means Leg H alone. Once armed, a check blocks on a platform only when such a record ran it completely there: every sub-check ran on every applicable leg and none is `not-run`, and its control reads `failed-as-expected`. So a check added later first gets a report-only release of its own. The driver computes the mode from committed records alone and writes it with the paths of the records it read, so it can be recomputed with `git show`.
 5. **Refusal.** At 5.1, once armed, a blocking check whose result on a platform is `fail`, `stale` or `not-run` makes 5.1 refuse. Every check whose entry in `pcs.yaml` reads `gates: yes` names its control. An entry that reads `gates: yes` and names no control is malformed: that check counts as `not-run` on every leg and platform it lists. A gating check whose control does not read `failed-as-expected` in that run counts as `not-run`. A check that is not to gate reads `gates: no`. A failure that a row of `expected.tsv` matches (`known-fail`) does not refuse. The remedy is 5.1's own: fix on a branch, re-merge, cut again. The leg runs at 5.1 only, never at 5.3.
@@ -115,7 +115,7 @@ The release rehearsal's upgrade leg upgrades consumer projects from an earlier r
 **Drafter's notes on site D** (not law text):
 - Item 1's role rule is Ada's (R1, Q-2), so a record's role can be checked from git.
 - Item 2's cadence sentence stands on Peter's 2026-12-27T02:05:41Z ruling (§ 1). The hands-on run at retirement is an owed act in the stream's records, not law here.
-- Item 2's injected copy is Leonardo's L-2 text: he keeps the pre-104 copy and takes Input-Radio-Base, not Lina's Avatar-Base. Every component in `v11.2.1`'s `core/` is also in test01's, so the copy replaces one rather than adding one. **Pending Lina's confirmation** that a recorded replacement meets her "real snapshot plus one" condition (§ 7, Q-7). R2 § 2.4's last sentence was wrong: the injection tests `unmodified` at 11.2.1, not `cannot-tell`. S-noauth covers `cannot-tell` (Lina R1).
+- Item 2's injected copy is Leonardo's L-2 text: he keeps the pre-104 copy and takes Input-Radio-Base, not Lina's Avatar-Base. Every component in `v11.2.1`'s `core/` is also in test01's, so the copy replaces one rather than adding one. **Confirmed by Lina** (R2 asks, § 11), with three conditions now in the item: the directory is replaced, not overlaid; dotfiles are copied (the tag ships `.gitkeep` files under the component); and the record gives the displaced copy's real-snapshot verdict, with another component picked if that verdict is `modified`, so a real fork is never hidden from PC-12b. Her residual: Input-Radio-Base proves the identity branch through one file (`radio-sizing.tokens.ts`), a thinner bite than Avatar-Base's two. R2 § 2.4's last sentence was wrong: the injection tests `unmodified` at 11.2.1, not `cannot-tell`. S-noauth covers `cannot-tell` (Lina R1).
 - Item 2's native join is Leonardo's L-3 text. It answers Kenya's tightening fork (D4's green proves only that a fixture app renders), names the lane owners (Kenya), keeps the pinned toolchain unmoved (Kenya), names the carrier of the green and counts an infra-caused `not-run` like any other (Data). The first native release is report-only under item 4's per-check rule.
 - Items 4, 5, 6 and 8 are Leonardo's text: his R1 item 4 with Ada's V-3 (a) and (b), and his L-1 item 5 and item 8, which replace his cross-read's. Stacy and Ada hold the same rule. The cost: a check with no control cannot block, even on a real `fail` (§ 10).
 - Item 9's version-list sentence is Lina's PC-12b/h point (R1).
@@ -186,7 +186,7 @@ The release rehearsal's upgrade leg upgrades consumer projects from an earlier r
 - #863 item 2 replaces RELEASE-FLOW step 6's "**Where a release's records live.**" sentence and its three bullets (L234–L237 at its base `3a3bd072b`; the same lines, byte-exact, at `3f44ea527`; VERIFIED, `git diff 3a3bd072b origin/main` changes only L37 of the file) with one line. It lists as unchanged "the list of the release's other fixed-path records".
 - This ballot adds lines elsewhere in step 6 (sites E and F) and outside it. Site F inserts into that unchanged list, after L242. No site of this ballot touches L234–L237, and #863 touches no line this ballot quotes.
 
-**Which lands first**: **#863, on the expected order.** It is at R3, signed by Stacy, waiting on Peter's F-1 and his ratification; this ballot is at R2, with Stacy's read of R2 and Lina's Q-7 ahead of it.
+**Which lands first**: **#863, on the expected order.** It is at R3, signed by Stacy, waiting on Peter's F-1 and his ratification; this ballot is at R3, with Stacy's read ahead of it.
 
 **One file both touch, at different lines**: site H edits `canonical/agents/stacy.md` L400 (her RELEASE row); #863 item 3 edits L417 of the same file. Neither quotes the other's line, so both apply in either order, but her template unit is then edited and re-signed twice, once per application PR.
 
@@ -240,8 +240,9 @@ Its text is mine: under F12′, charter text in a signing range is Thurgood's, a
 - **Q-5**: Lina and Sparky: no site reads differently (§ 3).
 - **Q-6**: Kenya and Data: Leonardo's L-3 text in site D item 2 takes their amendments and Kenya's tightening.
 
-**Still routed** (no Peter decision asked):
-- **Q-7, Lina — pending her confirmation**: site D item 2's injected copy, on Leonardo's L-2 text: Input-Radio-Base from `v11.2.1`, replacing test01's own copy, recorded as a replacement. Does a recorded replacement meet her "real snapshot plus one" condition? Leonardo keeps the pre-104 half, so her residual (whether to keep it) is settled and goes to no one else. If she cannot accept the replacement, the item's text comes back to Leonardo; it would reach Peter only as an `**Open for Peter**:` line if the two of them split.
+- **Q-7, Lina — confirmed**: a recorded replacement meets her "real snapshot plus one" condition; her three conditions are folded into site D item 2 (R3).
+
+Nothing else is routed.
 
 ## 8. Review round: who is asked what
 
@@ -249,9 +250,8 @@ R1's asks are answered (§ 11). R2 asks:
 
 | Seat | Asked |
 |---|---|
-| **Stacy** (required) | The verifiability read of R2: sites C1, D (items 1, 4, 5, 8, 10), E, E2 and H against her V-1 to V-5 and E-2 residue; her sign or her objections; the census lines (§ 6, § 13). |
+| **Stacy** (required) | The verifiability read of R3: sites C1, D (items 1, 4, 5, 8, 10), E, E2 and H against her V-1 to V-5 and E-2 residue; her sign or her objections; the census lines (§ 6, § 13). |
 | **Leonardo** | That sites D and E carry his L-1 to L-3 and cross-read text as he wrote it. |
-| **Lina** | Q-7. |
 | **Ada** | Site D items 1, 9 and 10 (the role rule, the version-list sentence, the timestamp on pre-S records). |
 
 ## 9. Application (after the Status commit)
@@ -272,7 +272,7 @@ R1's asks are answered (§ 11). R2 asks:
 
 ## 10. Recommendation, counter-argument (fold-back applied), residual
 
-**Recommendation**: ratify sites A–H as written at R2, once Stacy signs R2 and Lina answers Q-7.
+**Recommendation**: ratify sites A–H as written at R3, once Stacy signs.
 
 **The counter-argument I ran against it**: this is a release gate written in law before its instrument exists, governed by two data files (`pcs.yaml`, `expected.tsv`) that its owners can edit by an ordinary PR. A gate whose scope is a YAML file can be narrowed by a merge nobody reads as law, and a gate that looks this rigorous earns more trust than a model registry, a self-computed mode and owner-written controls can carry.
 
@@ -927,6 +927,34 @@ Three changes to the record:
 - Lina: the version list and its `not-run` (D item 9); the `offered:` fallback (§ 3); R2 § 2.4's `cannot-tell` sentence corrected (D notes). L-2: Leonardo keeps the pre-104 copy and takes Input-Radio-Base (D item 2), pending Lina (Q-7).
 - Kenya, Data: Leonardo's L-3 text in D item 2; Kenya's window in § 10 residual 7.
 - Sparky: Fork A registers `button-cta`, Fork B stays `lendly-badge`; PC-7b's control verified; no site changes.
+
+### `lina-upgrade-leg-r2-l2.md` (sha256 `00c5f3142b0bf6fd4503f290a6c19c81f26a7485ad7552064558666f1a260e5c`)
+
+<!-- BEGIN SPLICE lina-upgrade-leg-r2-l2.md -->
+# Lina: L-2, the injected pre-104 copy (R2 asks)
+
+Read only. V = verified; U = unverified.
+
+**Confirm, with two conditions.** A recorded replacement meets my "real snapshot plus one" point, because my point was that the record must say which result came from the injection. Leonardo is right that my two conditions (a name test01 lacks; the real copies untouched) cannot both hold if all 34 of the tag's components are in test01 (his count, U by me). My name condition falls, and the record line "replaces test01's copy of Input-Radio-Base" does the work it was for.
+
+**Input-Radio-Base is sound.** V: `v11.2.1` has `radio-sizing.tokens.ts` L17 `import { defineComponentTokens } from '../../../build/tokens'`, so the identity branch (init never mentions `rewriteBuildImports`) is the only way it can hash as `unmodified`. It is the one `.ts` file in that component with the pre-104 form (the others are `types.ts`, `InputRadioBase.web.ts` and the rest, which I did not check for the import; U), so the injection proves the identity branch through one file. That is enough, but it is a thinner bite than Avatar-Base's two; a failure would show in one file's hash.
+
+**Conditions the replacement must meet:**
+1. **Replace the directory, do not overlay it.** V: `Migration.ts` judges every file under the copy (`listFiles`, only `__tests__` skipped). Any test01 file in the old copy that `v11.2.1` does not ship stays in the directory and is not in the package's file set, so it never matches and the component reads `modified`. Delete test01's `Input-Radio-Base/` first, then copy the tag's tree.
+2. **Copy all non-`__tests__` files, dotfiles included.** V: the tag ships `.gitkeep` files under the component, `platforms/ios/` and `platforms/web/`. A `git archive` of the component path brings them; a glob that skips dotfiles does not, and the missing files make it a fork (`deletedFiles`).
+3. **Record the replacement and what it displaced**: the displaced copy's verdict from the real-snapshot run, so the record shows the same component's result before and after replacement. Without it the PC-12b/PC-12h counts move by one component with no explanation.
+
+**Expected result:** `unmodified`, `matchedVersion` 11.2.1, removed by `--migrate-components` (requires the registry to list 11.0.0 through the installed version, as in my R1 answer).
+
+**Surviving**: a replaced copy is no longer a snapshot of test01's real state. Leonardo's record line covers that. If the displaced copy was itself `modified` in test01, replacing it hides a real fork from PC-12b; check the real-snapshot verdict of Input-Radio-Base first and pick another component if it was a fork (U; nobody has run it).
+<!-- END SPLICE lina-upgrade-leg-r2-l2.md -->
+
+#### [THURGOOD R3]
+
+*2026-12-27. Folded Lina's L-2 answer; nothing else changes.*
+
+- Site D item 2: the injected copy replaces test01's `Input-Radio-Base/` directory whole, copies every non-`__tests__` file with dotfiles, records the displaced copy's real-snapshot verdict, and uses another pre-104 component if that verdict is `modified`. Her name condition falls, as she says, because the record line names the replacement.
+- Q-7 closed as confirmed (§ 7); site D's note records her residual.
 
 ## 12. Peter's words, carried verbatim
 
