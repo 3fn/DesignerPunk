@@ -940,4 +940,13 @@ describe('makeRecordLookup (exported from the lookup compareRepo uses)', () => {
     const r = run(repo, iosTokens());
     expect(red(r).join('\n')).toMatch(/archive/i);
   });
+
+  it('takes the narrowed base: a readable base with a sha alone re-rules a record new at the head', () => {
+    const repo = buildRepo({ head: { [`.kiro/issues/2026-01-08-new-record.md`]: record('`path:fires/**`') }, history: [{ 'fires/x.txt': 'x\n' }] });
+    const g = new GitReader(repo.dir);
+    const lookup = makeRecordLookup(g, repo.head, { kind: 'readable', sha: repo.base }, repo.base);
+    expect(lookup('2026-01-08-new-record.md')).toMatchObject({ where: 'root', token: 'path:fires/**', fired: null });
+    const noBase = makeRecordLookup(g, repo.head, { kind: 'none' }, repo.head);
+    expect(noBase('2026-01-08-new-record.md').token).toBe('path:fires/**');
+  });
 });

@@ -1095,11 +1095,16 @@ export class GitReader {
 
 /**
  * The record lookup the tag rules read (design § 3): a record as the head holds it, by file name,
- * cached per call. `base` is the merge base as read (`{ kind: 'none' }` for a run with none) and
+ * cached per call. `base` is the merge base as read, narrowed to the two fields the lookup reads (`kind` and, when readable, `sha`; `BaseState` is assignable, and `{ kind: 'none' }` is a run with none) and
  * `ground` the commit whose first-parent history the Trigger rules read. Hoisted out of
  * `compareRepo` and exported for `scripts/upgrade-rehearsal/**` (no behaviour change).
  */
-export function makeRecordLookup(git: GitReader, headSha: string, base: BaseState, ground: string): (name: string) => RecordInfo {
+export function makeRecordLookup(
+  git: GitReader,
+  headSha: string,
+  base: { kind: 'none' } | { kind: 'unreadable' } | { kind: 'readable'; sha: string },
+  ground: string,
+): (name: string) => RecordInfo {
   const cache = new Map<string, RecordInfo>();
   const record = (name: string): RecordInfo => {
     const hit = cache.get(name);
