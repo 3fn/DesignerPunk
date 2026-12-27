@@ -2,7 +2,7 @@
 
 **Date**: 2026-12-27 (drafted from 2026-12-27T01:41:10Z, `date -u`)
 **Drafted by**: Thurgood (Civitas steward; owner of `.kiro/hooks/RELEASE-FLOW.md` and of `governance/release-management-system.md`). Design: Leonardo, the leg's owner, `leonardo-upgrade-leg-design-r2.md` (sha256 `edb3b0fd…`), §§ 4–6 and its closing "From Thurgood" item 1. Direction: Peter's words in § 1, each with the orchestrator's receipt time; the full rulings log for this stream is carried verbatim in § 12. The orchestrator's brief: `upgrade-leg-thurgood-ballot-brief.md` (2026-12-27), `**Draft carried**: none`.
-**Status**: **DRAFT (R4)**, not ratified. No edit site below is applied. A merge of this file while this line reads DRAFT records the measure and ratifies nothing. Only Peter's dated words in this Status line ratify it. *R1 head `2f75912f3`. R2 (2026-12-27) splices the seven R1 reads, four cross-reads and Leonardo's three owner answers (§ 11), folds them (`[THURGOOD R2]`), and records Peter's cadence ruling (§ 1, § 12). R2 head `4ae18ee28`. R3 splices Lina's L-2 answer and folds her conditions into site D item 2 (`[THURGOOD R3]`); Q-7 is closed. R3 head `f00e50cbd`. R4 splices the five R2 reads (Stacy, Leonardo, Ada, Kenya, Data) and Leonardo's K-3 answer, and folds them (`[THURGOOD R4]`); the cadence wording is on hold for Peter's confirmation of the orchestrator's Reading.*
+**Status**: **DRAFT (R5)**, not ratified. No edit site below is applied. A merge of this file while this line reads DRAFT records the measure and ratifies nothing. Only Peter's dated words in this Status line ratify it. *R1 head `2f75912f3`. R2 (2026-12-27) splices the seven R1 reads, four cross-reads and Leonardo's three owner answers (§ 11), folds them (`[THURGOOD R2]`), and records Peter's cadence ruling (§ 1, § 12). R2 head `4ae18ee28`. R3 splices Lina's L-2 answer and folds her conditions into site D item 2 (`[THURGOOD R3]`); Q-7 is closed. R3 head `f00e50cbd`. R4 splices the five R2 reads (Stacy, Leonardo, Ada, Kenya, Data) and Leonardo's K-3 answer, and folds them (`[THURGOOD R4]`); the cadence wording is on hold for Peter's confirmation of the orchestrator's Reading. R4 head `d64e9cdb2`. R5 records Peter's (A) on the hands-on run's timing (2026-12-27T03:09:40Z, § 1, § 12) and releases the hold.*
 **Owner**: Thurgood (sites A–F, RELEASE-FLOW; site G, the recipe; site H, Stacy's charter, as drafter under F12′). The leg, its records, `pcs.yaml` and `expected.tsv` are Leonardo's; the driver is Ada's (§ 3).
 **Required reviewer**: **Stacy**. Phase 1 is hers, the never-a-gate sentence binds her seat, and she is the census reader.
 **Consulted seats**: **Leonardo** (owner), **Stacy**, **Ada**, **Lina**, **Sparky**, **Kenya**, **Data**. Pre-draft reads (before R1): `stacy-upgrade-leg-predraft.md` (sha256 `4c0a4beb…`), `lina-upgrade-leg-predraft.md` (`9da176d4…`), `sparky-upgrade-leg-predraft.md` (`65d6b585…`), `ada-upgrade-leg-size.md` (`953d506b…`), `ada-upgrade-leg-asks.md` (`e702b1ea…`). R1 reads of this text, cross-reads and owner answers: spliced in § 11, each with its sha256.
@@ -32,7 +32,8 @@ Each quotation is verbatim, with the orchestrator's receipt time. The Readings a
   - **(2) was not ruled by these words.** Ada picked neither cadence option, so the reading rested on the orchestrator. R1 carried it as O-1. **Peter ruled it at 2026-12-27T02:05:41Z (below).**
 - **The forks.** 2026-12-26T23:47:38Z: "Let's go with Leonardo's leans on the rehearsal questions assuming what comes back from the re-run doesn't change anything." Read as: fork 1, a stale `expected.tsv` row **fails the run**; fork 2 (a), a one-time packages read token, **yes**, created by Peter; fork 2 (b), a credential in every release run, **no**. The condition: #905's iOS harness re-run (run 46435361697) changes nothing. **Met**: #905 merged (`3f44ea527`, VERIFIED `git log`); its fresh run was 29/29 green (CARRIED, the orchestrator's brief).
 - **Both stages now.** 2026-12-26T23:48:45Z: "Have Leonardo send me the file list first; build both stages, please".
-- **Leg S's cadence, RULED.** 2026-12-27T02:05:41Z: "Yes, save Stacy's text; go with (i) plus the hands-on run". Read as: Leg S runs every release until a recorded retirement (test01 upgrades for real, or Peter rules that no pre-123 adopter is left), **plus** one hands-on, judgment-led upgrade rehearsal of test01 at its real upgrade, the moment Leg S retires. O-1 is closed. Site D item 2's cadence sentence stands. The hands-on run is an owed act of the stream's records (owner Leonardo), not a release step, so no site carries it. Not covered: a hands-on rehearsal at every major release (the class option), and a standing append-only scope for records (its own ballot).
+- **Leg S's cadence, RULED.** 2026-12-27T02:05:41Z: "Yes, save Stacy's text; go with (i) plus the hands-on run". Read as: Leg S runs every release until a recorded retirement (test01 upgrades for real, or Peter rules that no pre-123 adopter is left), **plus** one hands-on, judgment-led upgrade rehearsal of test01 at test01's real upgrade, on a scratch copy before it (as Peter ruled at 03:09:40Z, below). O-1 is closed. Site D item 2's cadence sentence stands. The hands-on run is an owed act of the stream's records (owner Leonardo), not a release step, so no site carries it. Not covered: a hands-on rehearsal at every major release (the class option), and a standing append-only scope for records (its own ballot).
+- **The hands-on run's timing, RULED (A).** 2026-12-27T03:09:40Z: "Go with (A)". Read as: the hands-on run happens **at test01's real upgrade, on a scratch copy before it**: Leonardo upgrades a scratch copy of the real test01 by hand and files what he finds, then Peter upgrades the real one. This replaces "the moment Leg S retires" in the 02:05:41Z Reading. Running the copy on the same machine as the real upgrade is how (A) is run, not law, so no site carries it.
 - **The snapshot's contents.** 2026-12-27T01:30:00Z, "Let's go (b)"; 01:35:17Z, "Proceed as you recommend"; 01:35:58Z, "Yes, the 827-file list is confirmed". Fork 3 is confirmed. No site here names the snapshot's contents.
 
 ## 2. The edit sites (before → after, base `3f44ea527`)
@@ -114,7 +115,7 @@ The release rehearsal's upgrade leg upgrades consumer projects from an earlier r
 
 **Drafter's notes on site D** (not law text):
 - Item 1's role rule is Ada's (R1, Q-2), so a record's role can be checked from git.
-- Item 2's cadence sentence stands on Peter's 2026-12-27T02:05:41Z ruling (§ 1). The hands-on run at retirement is an owed act in the stream's records, not law here.
+- Item 2's cadence sentence stands on Peter's 2026-12-27T02:05:41Z ruling (§ 1). The hands-on run, at test01's real upgrade, on a scratch copy before it (Peter's (A), 03:09:40Z), is an owed act in the stream's records, not law here: it is no release step, and retiring Leg S still needs its own recorded rule.
 - Item 2's injected copy is Leonardo's L-2 text: he keeps the pre-104 copy and takes Input-Radio-Base, not Lina's Avatar-Base. Every component in `v11.2.1`'s `core/` is also in test01's, so the copy replaces one rather than adding one. **Confirmed by Lina** (R2 asks, § 11), with three conditions now in the item: the directory is replaced, not overlaid; dotfiles are copied (the tag ships `.gitkeep` files under the component); and the record gives the displaced copy's real-snapshot verdict, with another component picked if that verdict is `modified`, so a real fork is never hidden from PC-12b. Her residual: Input-Radio-Base proves the identity branch through one file (`radio-sizing.tokens.ts`), a thinner bite than Avatar-Base's two. At R4, Leonardo's text fixes the component once, at stage 2's intake, so no one picks during a release run; a run that finds the displaced copy `modified` reads `not-run`. R2 § 2.4's last sentence was wrong: the injection tests `unmodified` at 11.2.1, not `cannot-tell`. S-noauth covers `cannot-tell` (Lina R1).
 - Item 2's native join is Leonardo's L-3 text. It answers Kenya's tightening fork (D4's green proves only that a fixture app renders), names the lane owners (Kenya), keeps the pinned toolchain unmoved (Kenya), names the carrier of the green and counts an infra-caused `not-run` like any other (Data). The first native release is report-only under item 4's per-check rule.
 - Items 4, 5, 6 and 8 are Leonardo's text: his R1 item 4 with Ada's V-3 (a) and (b), and his L-1 item 5 and item 8, which replace his cross-read's. Stacy and Ada hold the same rule. The cost: a check with no control cannot block, even on a real `fail` (§ 10).
@@ -175,7 +176,7 @@ The release rehearsal's upgrade leg upgrades consumer projects from an earlier r
 - **The write grants** (`scripts/upgrade-rehearsal/**` for Ada; `tests/upgrade-rehearsal/**` for Leonardo, with Sparky's PC-7 path), **the stream's opening record**, and **the `compare.ts` record-lookup export** (no behaviour change): briefed to another Thurgood session, in parallel. Site D item 6 says the driver imports `compare.ts` and never edits it; that holds with or without the export (R2 § 5: a ten-line copy pinned by a test until it lands).
 - **The `offered:` catalog erratum**: it waits for Ada's `sync` change. No site names the `offered:` line. Until `sync` prints it, the driver applies flags from Lina's closed allow-list (`--migrate-components`, `--repair-npmrc`, `--repair-tsconfig`, `--repair-mcp-config`, `--migrate-legacy`) matched against the report's prose, in the report's order (R2 § 2.5 step 4), so no step depends on a line that does not exist yet (Lina R1).
 - **The checks' content**: `pcs.yaml`, PC-1 to PC-12, the overlay and the snapshot are Leonardo's, Ada's, Lina's and Sparky's, in those files. No site names a check's content beyond site D item 2's injected copy. Lina's PC-12b/h and PC-12i clarifications, and Fork A registering `button-cta` with `lendly-badge` unchanged (Sparky; Leonardo F-C), change no site (§ 7, Q-5).
-- **The hands-on run at Leg S's retirement** (Peter, 2026-12-27T02:05:41Z): an owed act in the stream's records, owner Leonardo. Retiring Leg S still needs its own recorded rule (site D item 2).
+- **The hands-on run at test01's real upgrade, on a scratch copy before it** (Peter, 2026-12-27T02:05:41Z and 03:09:40Z): an owed act in the stream's records, owner Leonardo. Retiring Leg S still needs its own recorded rule (site D item 2).
 - **A standing append-only scope for `tests/upgrade-rehearsal/records/**`**: the class option Ada, Stacy and Leonardo support, `expected.tsv` excluded. It is Peter's choice, by its own ballot, and is not drafted here.
 - **The register row for the driver's own decisions**, with a census mode (Ada): filed at the driver PR (§ 6).
 - **A judgment-led run at every major release**: the class option of Peter's cadence ruling, not covered by his words. Not here.
@@ -244,8 +245,7 @@ Its text is mine: under F12′, charter text in a signing range is Thurgood's, a
 
 - **K-3, closed at R4 (second commit)**: item 4 now reads as Leonardo wrote it: the record is found in the tree of the S being cut, and judged against `pcs.yaml` in the earlier tagged S's tree (`leonardo-upgrade-leg-k3.md`, § 11). Ada's latest-stamp clause stays inside its parenthesis.
 
-**On hold for Peter** (the orchestrator has asked him; nothing here changes until his answer):
-- **The hands-on run's timing.** § 1 reads Peter's 2026-12-27T02:05:41Z words as "at its real upgrade, the moment Leg S retires". Leonardo proposes "at test01's real upgrade, on a scratch copy before it", which matches the stream's owed act. That reading is the orchestrator's, and Peter has been asked to confirm it. § 1 is unchanged at R4.
+- **The hands-on run's timing, closed (RULED (A))**: Peter, 2026-12-27T03:09:40Z, "Go with (A)": at test01's real upgrade, on a scratch copy before it (§ 1, § 12).
 
 ## 8. Review round: who is asked what
 
@@ -1231,9 +1231,17 @@ The rest of item 4 is unchanged. Its "such a record" in the per-check sentence t
 - Item 10: `sub` and `subs`, with Leonardo's three rules: a sub-check inherits its check's legs, platforms, `gates` and control (PC-3a/b, PC-7a–c and PC-12a–j are checks; PC-4 and PC-6 have `subs`); an unnamed sub-check writes `"sub": null`; all sub-checks of one check, leg and platform carry one control value. **[drafter's text — Leonardo, Stacy read]** "where they differ, that check counts as `not-run` on that leg and platform" is my law-side rendering of his "a difference fails", chosen so a mismatch makes a record incomplete (item 4) and refuses once armed (item 5).
 - Cadence timing: still on hold.
 
+#### [THURGOOD R5]
+
+*2026-12-27. Peter's (A) on the hands-on run's timing, carried; the hold is released.*
+
+- § 1: the 02:05:41Z Reading now says "at test01's real upgrade, on a scratch copy before it", and a new entry carries 03:09:40Z's "Go with (A)" with its Reading.
+- Site D item 2: its law text never carried the hands-on run (Leonardo L-2: a record-level act, not a release step), so there was no "the moment Leg S retires" to replace there. The new wording is in item 2's drafter's note and in § 3; the law text is unchanged. The same-machine point is method, left out.
+- § 7: the hold is closed as ruled. § 12 carries the log through L339.
+
 ## 12. Peter's words, carried verbatim
 
-From `consults-2026-11-27/answers-865-866/peter-896-forks.md` (outside the repo; sha256 `5e564f284309eaad74e089a46e51dc0d15256abeb7f6a8e7b8af4304dfc03a04` at R2; at R1 the file ended at L319, sha256 `5da046cf…`), its sections from "The upgrade rehearsal" (2026-11-30T13:54:43Z) to "Leg S's cadence: RULED; Stacy's cross-read file" (2026-12-27T02:05:41Z), byte-exact (the log's L245 to its end, L331; L320–L331 added at R2). The Readings in it are the orchestrator's.
+From `consults-2026-11-27/answers-865-866/peter-896-forks.md` (outside the repo; sha256 `d268d9ca3e2424a297259fe3f258ba5b41bae6b2ddc17823261d26824953efd4` at R5, `5e564f28…` at R2; at R1 the file ended at L319, sha256 `5da046cf…`), its sections from "The upgrade rehearsal" (2026-11-30T13:54:43Z) to "The hands-on run's timing: RULED (A)" (2026-12-27T03:09:40Z), byte-exact (the log's L245 to its end, L339; L320–L331 added at R2, L332–L339 at R5). The Readings in it are the orchestrator's.
 
 <!-- BEGIN CARRIED LOG -->
 ## The upgrade rehearsal (received 2026-11-30T13:54:43Z)
@@ -1323,6 +1331,14 @@ Put to Peter on 2026-12-27 (#909 § 7 O-1): (i) Leg S every release until a reco
 2. **Stacy's file**: the orchestrator saves her cross-read text verbatim, as she sent it, to `stacy-upgrade-leg-r1-cross.md`.
 
 **Not covered:** the class option (a hands-on rehearsal at every major release, for all upgrade paths); the standing append-only scope for records, which goes to its own ballot.
+
+## The hands-on run's timing: RULED (A) (received 2026-12-27T03:09:40Z)
+
+Put to Peter on 2026-12-27, after he asked for more context: what "at test01's real upgrade" means for the hands-on run. (A) a rehearsal on a copy first: when Peter decides to upgrade test01, Leonardo copies the real test01 to a scratch folder, upgrades the copy by hand, notes and files what he finds, then Peter upgrades the real one. (B) the real upgrade itself is the hands-on run, with no separate copy. Orchestrator recommended (A), with the folded counter-argument: run the copy on the same machine as the real upgrade, and Leonardo may stay on hand during the real one. Peter, verbatim:
+
+> "Go with (A)"
+
+**Reading (orchestrator):** The hands-on run happens **at test01's real upgrade, on a scratch copy before it**: Leonardo upgrades a scratch copy of the real test01 by hand, files what he finds, and then Peter upgrades the real one. This replaces "the moment Leg S retires" in the 02:05:41Z Reading. Folded into the recommendation, and taken as how (A) is run, not as law: the copy runs on the same machine as the real upgrade. Not covered: whether Leonardo must attend the real upgrade (optional).
 <!-- END CARRIED LOG -->
 
 ## 13. Census appendix
