@@ -5,20 +5,21 @@
 **Trigger**: `manual` — the event that owes the close is the merge of Leonardo's stage-2 PR (the unit that commits the snapshot), which ends the grant (README rule 8: "until that PR merges"). It is re-ruled to `merge:#<N>` when that PR opens.
 **Class**: P3 improvement · grant *(set 2026-12-27, Thurgood, filer, rule 12, on the precedent of the onboarding trio's grants. The stream's charter is `.kiro/issues/2026-12-27-upgrade-leg-stream.md`; this record only carries the grant. The owner may re-class it.)*
 **Source**: the stream's charter, "Owed acts" item 2, and design R2 § 7 (who builds what).
-**Consulted**: Leonardo — the grantee and the design's owner, who lists this path in R2 § 8. Not in another seat's standing scope. Sparky's PC-7 path lies inside this path; his own record carries it, with Leonardo consulted.
+**Consulted**: Leonardo — the grantee and the design's owner, who lists this path in R2 § 8. Not in another seat's standing scope.
 
 ---
 
-**Grant paths**: `tests/upgrade-rehearsal/**`
+**Grant paths**: `tests/upgrade-rehearsal/fixtures/test01/**`, `tests/upgrade-rehearsal/fixtures/injected/**`, `tests/upgrade-rehearsal/pcs.yaml`
 
 ## What the path is for
 
-- **`tests/upgrade-rehearsal/**`**: the confirmed test01 snapshot (827 files at `1db44a5`, with the (b) replacements) under `tests/upgrade-rehearsal/fixtures/test01/`, its `SANITIZED.md` (with the scope line Peter's 2026-12-27T01:35:17Z answer asked for), the injected pre-104 copy, and the `pcs.yaml` and `expected.tsv` rows stage 2 adds.
-- The snapshot is exactly the list Peter confirmed ("Yes, the 827-file list is confirmed", 2026-12-27T01:35:58Z). A file outside that list is a claims-pass finding.
+- **`fixtures/test01/**`**: the confirmed test01 snapshot at `1db44a5` with the (b) replacements, its `SANITIZED.md` (with the scope line Peter's 2026-12-27T01:35:17Z answer asked for) and the written `.npmrc`. The extent is **the 827 confirmed files** ("Yes, the 827-file list is confirmed", 2026-12-27T01:35:58Z) **plus the written `.npmrc` (the pin line only) and `SANITIZED.md`: 829 files**. A file outside those is a claims-pass finding.
+- **`fixtures/injected/**`**: the injected pre-104 copy, which replaces one of test01's real copies (the record says which; Leonardo's answer L-2 takes Input-Radio-Base, Lina to confirm).
+- **`pcs.yaml`**: the rows stage 2 adds (PC-12 and the S legs).
 
 **Not in the grant**:
-- `tests/upgrade-rehearsal/records/**` (per-release grants);
-- stage 1's pieces, which took the stage-1 grant.
+- `tests/upgrade-rehearsal/expected.tsv` and `tests/upgrade-rehearsal/records/**`, which are written at release;
+- stage 1's pieces, which took the stage-1 grant;
 - any `governance/**`, `.kiro/steering/**`, `.kiro/docs/ballots/**` or `canonical/agents/**` path, which an issue grant can never grant (rule 8);
 - any `.github/**` path (this grant carries none).
 

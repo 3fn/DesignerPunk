@@ -5,20 +5,18 @@
 **Trigger**: `manual` — the event that owes the close is the merge of Leonardo's stage-1 PR (the unit that carries `pcs.yaml`, the overlay and the record template), which ends the grant (README rule 8: "until that PR merges"). It is re-ruled to `merge:#<N>` when that PR opens.
 **Class**: P3 improvement · grant *(set 2026-12-27, Thurgood, filer, rule 12, on the precedent of the onboarding trio's grants. The stream's charter is `.kiro/issues/2026-12-27-upgrade-leg-stream.md`; this record only carries the grant. The owner may re-class it.)*
 **Source**: the stream's charter, "Owed acts" item 2, and design R2 § 7 (who builds what).
-**Consulted**: Leonardo — the grantee and the design's owner, who lists this path in R2 § 8. Not in another seat's standing scope. Sparky's PC-7 path lies inside this path; his own record carries it, with Leonardo consulted.
+**Consulted**: Leonardo — the grantee and the design's owner, who lists this path in R2 § 8. Not in another seat's standing scope.
 
 ---
 
-**Grant paths**: `tests/upgrade-rehearsal/**`
+**Grant paths**: `tests/upgrade-rehearsal/README.md`, `tests/upgrade-rehearsal/pcs.yaml`, `tests/upgrade-rehearsal/expected.tsv`, `tests/upgrade-rehearsal/overlay/**`, `tests/upgrade-rehearsal/schema/**`
 
 ## What the path is for
 
-- **`tests/upgrade-rehearsal/**`**: the committed check list `pcs.yaml`, the overlay (the two forks, `overlay-manifest.json`, the bundle step), the record template, the `expected.tsv` format and its first rows (design R2 §§ 3–7, stage 1). `tests/` is not packed (design R2 § 6, VERIFIED against `files[]`).
+- **`README.md`, `pcs.yaml`, `expected.tsv`, `overlay/**` and `schema/**`** under `tests/upgrade-rehearsal/`: the committed check list `pcs.yaml`, the overlay (the two forks, `overlay-manifest.json`, the bundle step; fork A registers `button-cta` and fork B `lendly-badge`), the record schema and template, and `expected.tsv` with its header only (design R2 §§ 3–7, stage 1). The rows of `expected.tsv` come at release, under the ballot's items 6 and 7, not here. `tests/` is not packed (design R2 § 6, VERIFIED against `files[]`).
 
 **Not in the grant**:
-- `tests/upgrade-rehearsal/fixtures/test01/**` and its `SANITIZED.md`, which stage 2 commits under the stage-2 grant;
-- `tests/upgrade-rehearsal/records/**`, which is written once per release and takes a per-release grant (the stream's charter, "The standing record after the end");
-- the PC-7 test path, which is Sparky's own record (he writes it, inside this path)
+- `tests/upgrade-rehearsal/fixtures/**` (stage 2), `tests/upgrade-rehearsal/records/**` (written at release) and `tests/upgrade-rehearsal/pc-7/**` (Sparky's record, his own grant);
 - any `governance/**`, `.kiro/steering/**`, `.kiro/docs/ballots/**` or `canonical/agents/**` path, which an issue grant can never grant (rule 8);
 - any `.github/**` path (this grant carries none).
 

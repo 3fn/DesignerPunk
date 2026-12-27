@@ -5,7 +5,7 @@
 **Trigger**: `manual` — the event that owes the close is the merge of Sparky's PC-7 PR, which ends the grant (README rule 8: "until that PR merges"). It is re-ruled to `merge:#<N>` when that PR opens.
 **Class**: P3 improvement · grant *(set 2026-12-27, Thurgood, filer, rule 12, on the precedent of the onboarding trio's grants. The stream's charter is `.kiro/issues/2026-12-27-upgrade-leg-stream.md`; this record only carries the grant. The owner may re-class it.)*
 **Source**: the stream's charter, "Owed acts" item 2, and design R2 § 7 (who builds what).
-**Consulted**: Leonardo — owner of the leg, and of the path this one lies inside; he is asked to confirm the directory name in a comment on the PR that adds this record. Sparky — the grantee; asked to confirm the same. Not in another seat's standing scope.
+**Consulted**: Leonardo — owner of the leg, and of the path this one lies inside; he confirmed the path in his R1 read. Sparky — the grantee; he confirmed it in his R1 read. Not in another seat's standing scope.
 
 ---
 
@@ -13,7 +13,7 @@
 
 ## What the path is for
 
-- **`tests/upgrade-rehearsal/pc-7/**`**: PC-7a (source order, with the flipped-order control), PC-7b (no double-define throw) and PC-7c (built-output order, with the planted flipped bundle) and the test file the driver copies into the consumer's jest (design R2 §§ 2.5 step 8 and 3). **The directory name `pc-7` is the filer's, not the design's** (the design names the test and no path); Sparky or Leonardo corrects it in a comment before the merge, and the merged list is the one that binds.
+- **`tests/upgrade-rehearsal/pc-7/**`**: PC-7a (source order, with the flipped-order control), PC-7b (no double-define throw) and PC-7c (built-output order, with the planted flipped bundle) and the test file the driver copies into the consumer's jest (design R2 §§ 2.5 step 8 and 3). The path is confirmed by both seats: Sparky (`sparky-upgrade-leg-r1.md`, Fact 2) and Leonardo (`leonardo-upgrade-leg-r1.md`, Fact 2). It holds the jest test the driver copies in, the PC-7a flipped-order entry, the PC-7b unguarded-define control (a double define of `button-cta` throws `NotSupportedError` in jsdom: Sparky's X-6) and the PC-7c output scan with its planted flipped bundle, which Sparky builds in the test. Fork A and fork B stay in `overlay/`, which is Leonardo's.
 
 **Not in the grant**:
 - the rest of `tests/upgrade-rehearsal/**`, which is Leonardo's record;

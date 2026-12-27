@@ -26,7 +26,7 @@
 
 - **Activation**: Peter's merge of the record-only PR that adds this file. Its body names this record and lists the path above.
 - **Expiry**: the merge of Ada's stage-2 driver PR, on Ada's branch. A change that needs a second PR needs a successor grant, filed by Thurgood on Ada's request (the trio's practice); it is not covered here.
-- **Discipline**: the fixing PR's body cites this path list verbatim. Its `git diff --name-only` must be a subset of the list as it stood at the activating merge (`git show <activating merge>:<this path>`), apart from the records the owner already owns under rule 9. An out-of-list path is a claims-pass finding on the executing agent. A test, fixture or bite under the granted path follows the file it exercises, and the PR names that file in its body.
+- **Discipline**: the fixing PR's body cites this path list verbatim. Its `git diff --name-only` must be a subset of the list as it stood at the activating merge (`git show <activating merge>:<this path>`), apart from the records the owner already owns under rule 9 and apart from paths in the grantee's standing write scope, each named in the PR body. An out-of-list path is a claims-pass finding on the executing agent. A test, fixture or bite under the granted path follows the file it exercises, and the PR names that file in its body.
 
 ## Close
 
