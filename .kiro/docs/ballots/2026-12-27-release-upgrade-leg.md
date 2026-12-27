@@ -2,21 +2,22 @@
 
 **Date**: 2026-12-27 (drafted from 2026-12-27T01:41:10Z, `date -u`)
 **Drafted by**: Thurgood (Civitas steward; owner of `.kiro/hooks/RELEASE-FLOW.md` and of `governance/release-management-system.md`). Design: Leonardo, the leg's owner, `leonardo-upgrade-leg-design-r2.md` (sha256 `edb3b0fd…`), §§ 4–6 and its closing "From Thurgood" item 1. Direction: Peter's words in § 1, each with the orchestrator's receipt time; the full rulings log for this stream is carried verbatim in § 12. The orchestrator's brief: `upgrade-leg-thurgood-ballot-brief.md` (2026-12-27), `**Draft carried**: none`.
-**Status**: **DRAFT (R1)**, not ratified. No edit site below is applied. A merge of this file while this line reads DRAFT records the measure, ratifies nothing and answers no open line in § 7. Only Peter's dated words in this Status line ratify it.
-**Owner**: Thurgood (sites A–F, RELEASE-FLOW; site G, the recipe). The leg, its records, `pcs.yaml` and `expected.tsv` are Leonardo's; the driver is Ada's (§ 3).
+**Status**: **DRAFT (R2)**, not ratified. No edit site below is applied. A merge of this file while this line reads DRAFT records the measure and ratifies nothing. Only Peter's dated words in this Status line ratify it. *R1 head `2f75912f3`. R2 (2026-12-27) splices the seven R1 reads, four cross-reads and Leonardo's three owner answers (§ 11), folds them (`[THURGOOD R2]`), and records Peter's cadence ruling (§ 1, § 12).*
+**Owner**: Thurgood (sites A–F, RELEASE-FLOW; site G, the recipe; site H, Stacy's charter, as drafter under F12′). The leg, its records, `pcs.yaml` and `expected.tsv` are Leonardo's; the driver is Ada's (§ 3).
 **Required reviewer**: **Stacy**. Phase 1 is hers, the never-a-gate sentence binds her seat, and she is the census reader.
-**Consulted seats**: **Leonardo** (owner; design R2 folds in the pre-draft reads below), **Stacy** (`stacy-upgrade-leg-predraft.md`, sha256 `4c0a4beb…`), **Lina** (`lina-upgrade-leg-predraft.md`, `9da176d4…`), **Sparky** (`sparky-upgrade-leg-predraft.md`, `65d6b585…`), **Ada** (`ada-upgrade-leg-size.md`, `953d506b…`; `ada-upgrade-leg-asks.md`, `e702b1ea…`). Each was read before this draft; none has read this text. Their R1 reads of it are asked in § 8.
-**Class**: LAW. Sites B, C and D make a red result refuse a release at 5.1, which nothing required before; site E adds to what phase 1 reads.
+**Consulted seats**: **Leonardo** (owner), **Stacy**, **Ada**, **Lina**, **Sparky**, **Kenya**, **Data**. Pre-draft reads (before R1): `stacy-upgrade-leg-predraft.md` (sha256 `4c0a4beb…`), `lina-upgrade-leg-predraft.md` (`9da176d4…`), `sparky-upgrade-leg-predraft.md` (`65d6b585…`), `ada-upgrade-leg-size.md` (`953d506b…`), `ada-upgrade-leg-asks.md` (`e702b1ea…`). R1 reads of this text, cross-reads and owner answers: spliced in § 11, each with its sha256.
+**Class**: LAW. Sites B, C and D make a red result refuse a release at 5.1, which nothing required before; sites E and E2 add to what phases 1 and 2 read; site H changes what Stacy's charter says phase 2 reads.
 **Amends** (one application PR, Peter-merged; § 9):
-- `.kiro/hooks/RELEASE-FLOW.md`: Deriving item 7 (site A); step 2 (site B); step 5.1 and one line of 5.3 (site C); a new section, § "The upgrade leg" (site D); step 6's Phase 1 bullet (site E); step 6's list of the release's other records (site F).
+- `.kiro/hooks/RELEASE-FLOW.md`: Deriving item 7 (site A); step 2 (site B); step 5.1 and one line of 5.3 (site C); a new section, § "The upgrade leg" (site D); step 6's Phase 1 bullet (site E) and Phase 2 bullet (site E2); step 6's list of the release's other records (site F).
 - `governance/release-management-system.md`: recipe step 6a (site G).
+- `canonical/agents/stacy.md` L400, her RELEASE row's phase-2 clause (site H), with its regenerated and signed surfaces.
 
-**Cap**: the seven sites above, and site H in `canonical/agents/stacy.md` only if Q-1 goes to P-α (§ 5). **Not in the cap** (§ 3): the write grants, the stream's opening record and the `compare.ts` export (briefed to another Thurgood session); the `offered:` catalog erratum (after Ada's change); any other edit to a charter; ballot `2026-11-27-release-records-home-now` (#863), which this ballot does not change (§ 4).
+**Cap**: the nine sites above (A–H, with E2). **Not in the cap** (§ 3): the write grants, the stream's opening record and the `compare.ts` export (briefed to another Thurgood session); the `offered:` catalog erratum (after Ada's change); any other edit to a charter; ballot `2026-11-27-release-records-home-now` (#863), which this ballot does not change (§ 4).
 **Retroactivity**: none. Every site applies from site D's activation condition, which no commit at or before the base meets (`scripts/upgrade-rehearsal/` and `tests/upgrade-rehearsal/` do not exist at `3f44ea527`; VERIFIED, `ls`).
 **Base**: `main` at `3f44ea527`. Every before-text below is quoted from that tree.
 
 > **Conflicts, stated first.**
-> - I own both amended docs. The design is Leonardo's; where my text goes beyond it, the site says so with **[drafter's text — <who> reads]**, and the open line or routed question is in § 7.
+> - I own both amended docs, and I draft site H in Stacy's charter. The design is Leonardo's; where my text goes beyond it, the site says so with **[drafter's text — <who> reads]**, and the open line or routed question is in § 7.
 > - Stacy named what she needs in order to check the leg (her pre-draft) and proposed no text. The phase-1 bullet (site E) is mine: her § 1.6 lists what her read would cover, Leonardo's § 6 carries the line's fields, and the wording is my own.
 
 ---
@@ -28,9 +29,10 @@ Each quotation is verbatim, with the orchestrator's receipt time. The Readings a
 - **The leg exists, its own ballot, owner Leonardo.** 2026-11-30T13:54:43Z: "Yes, go with the team's recommendation on the rehearsal too".
 - **No reduction that costs quality.** 2026-11-30T14:05:38Z: "Run the smaller-version question past Leonardo and Ada, please; but I don't want to reduce the size if it compromises quality outcomes."
 - **Source, cadence, blocking.** 2026-11-30T14:37:39Z: "Go with the team's recommendation on all three". Read as: (1) the sanitized test01 snapshot, committed; (2) Leg S every release until a recorded retirement; (3) the gate arms only after a complete run of both legs with every check.
-  - **(2) is not ruled for this ballot's purposes.** Ada picked neither cadence option, so the reading rests on the orchestrator, not on a team recommendation, and the log flags it for Peter to correct. Site D item 2 depends on it. It is carried as an `**Open for Peter**:` confirmation (§ 7, O-1).
+  - **(2) was not ruled by these words.** Ada picked neither cadence option, so the reading rested on the orchestrator. R1 carried it as O-1. **Peter ruled it at 2026-12-27T02:05:41Z (below).**
 - **The forks.** 2026-12-26T23:47:38Z: "Let's go with Leonardo's leans on the rehearsal questions assuming what comes back from the re-run doesn't change anything." Read as: fork 1, a stale `expected.tsv` row **fails the run**; fork 2 (a), a one-time packages read token, **yes**, created by Peter; fork 2 (b), a credential in every release run, **no**. The condition: #905's iOS harness re-run (run 46435361697) changes nothing. **Met**: #905 merged (`3f44ea527`, VERIFIED `git log`); its fresh run was 29/29 green (CARRIED, the orchestrator's brief).
 - **Both stages now.** 2026-12-26T23:48:45Z: "Have Leonardo send me the file list first; build both stages, please".
+- **Leg S's cadence, RULED.** 2026-12-27T02:05:41Z: "Yes, save Stacy's text; go with (i) plus the hands-on run". Read as: Leg S runs every release until a recorded retirement (test01 upgrades for real, or Peter rules that no pre-123 adopter is left), **plus** one hands-on, judgment-led upgrade rehearsal of test01 at its real upgrade, the moment Leg S retires. O-1 is closed. Site D item 2's cadence sentence stands. The hands-on run is an owed act of the stream's records (owner Leonardo), not a release step, so no site carries it. Not covered: a hands-on rehearsal at every major release (the class option), and a standing append-only scope for records (its own ballot).
 - **The snapshot's contents.** 2026-12-27T01:30:00Z, "Let's go (b)"; 01:35:17Z, "Proceed as you recommend"; 01:35:58Z, "Yes, the 827-file list is confirmed". Fork 3 is confirmed. No site here names the snapshot's contents.
 
 ## 2. The edit sites (before → after, base `3f44ea527`)
@@ -57,7 +59,7 @@ Each quotation is verbatim, with the orchestrator's receipt time. The Readings a
    - **the upgrade leg's pre-S records** (§ "The upgrade leg"): when the release branch's pushed head meets that section's activation condition, the dry run above also runs the upgrade leg on the tarball it packed and writes `tests/upgrade-rehearsal/records/<v>/pre-S-<short-sha>.{json,md}`, with `role: pre-S`. They are committed in the release PR. A red in them stops nothing at this step: it is found here so the release PR can fix it, remove a stale row, or carry Peter's waiver before S. They never count toward the mode or toward a complete run. *(added <date> by ballot 2026-12-27-release-upgrade-leg, site B)*
 ```
 
-*"A red in them stops nothing at this step" is my reading of R2 § 4, which ties refusal to 5.1 alone* **[drafter's text — Leonardo, Ada read]** (§ 7, Q-2).
+*"A red in them stops nothing at this step" is R2 § 4's intent: Leonardo and Ada confirm it (R1, Q-2), and the site stands as written. Ada's rule for telling a pre-S run from an S run by git alone is in site D item 1.*
 
 ### Site C — RELEASE-FLOW 5.1 (a new bullet after L146) and 5.3 (L157 amended)
 
@@ -66,7 +68,7 @@ Each quotation is verbatim, with the orchestrator's receipt time. The Readings a
 **C1, after**: one new bullet between them.
 
 ```
-     - **The upgrade leg** (§ "The upgrade leg"; from its activation condition): the dry run at S runs the leg on the tarball it packed, passing that tarball and its sha1 to the driver, which recomputes the sha1 and refuses on a mismatch. It writes `tests/upgrade-rehearsal/records/<v>/S-<short-sha>.{json,md}`, with `role: S`. **Once the gate is armed, a check that blocks on a platform and reads `fail`, `stale` or `not-run` there makes 5.1 refuse**, under "Nothing is published" below: no tag. Before the gate is armed, the leg reports and never refuses. Every S attempt keeps its record: a refused attempt's record is committed in the re-cut release PR, and the tagged S's record as § "The upgrade leg" item 10 says. *(added <date> by ballot 2026-12-27-release-upgrade-leg, site C1)*
+     - **The upgrade leg** (§ "The upgrade leg"; from its activation condition): the dry run at S runs the leg on the tarball it packed, passing that tarball and its sha1 to the driver, which recomputes the sha1 and refuses on a mismatch. It writes the record set under `tests/upgrade-rehearsal/records/<v>/` (§ "The upgrade leg" item 10), with `role: S`, and prints one line, `record <path> sha256 <h>`, where `<h>` is the sha256 of the set's manifest, which lists every file of the set, raw logs included, with each file's sha256. **Once the gate is armed, a check that blocks on a platform and reads `fail`, `stale` or `not-run` there makes 5.1 refuse**, under "Nothing is published" below: no tag. Before the gate is armed, the leg reports and never refuses. Right after each 5.1 run, refused or not, the operator commits that run's record set to the branch `records/upgrade-leg-<v>-S` and pushes it, before anything else is done; the sets land on `main` as § "The upgrade leg" item 10 says. *(added <date> by ballot 2026-12-27-release-upgrade-leg, site C1)*
 ```
 
 **C2, before** (L157, byte-exact):
@@ -81,7 +83,7 @@ Each quotation is verbatim, with the orchestrator's receipt time. The Readings a
      - Every 5.1 refusal applies again at the tag, the closure compare and the publish-path floor included. The upgrade leg is the one exception: it runs at 5.1 only, so its records test the 5.1 tarball and not the bytes 5.3 builds (§ "The upgrade leg" item 10). *(amended <date> by ballot 2026-12-27-release-upgrade-leg, site C2; prior text at `3f44ea527`)*
 ```
 
-*Why C2 exists*: `scripts/release-publish.ts` runs dry run and publish through one function, `runRelease` (L342; VERIFIED), and L157 says every 5.1 refusal applies again at the tag. Without C2, a leg wired into 5.1's checks reads as re-run at 5.3, after the tag is pushed, where a red leaves a tag with nothing published. R2 places the leg "inside `release-publish.ts --dry-run`" and does not address L157. C2 follows R2 **[drafter's text — Leonardo, Ada read]** (§ 7, Q-3).
+*Why C2 exists*: `scripts/release-publish.ts` runs dry run and publish through one function, `runRelease` (L342; VERIFIED), and L157 says every 5.1 refusal applies again at the tag. Without C2, a leg wired into 5.1's checks reads as re-run at 5.3, after the tag is pushed, where a red leaves a tag with nothing published. R2 places the leg "inside `release-publish.ts --dry-run`" and does not address L157. C2 is R2's intent: Leonardo and Ada confirm it (R1, Q-3). Ada's wiring calls the driver in dry-run mode only, after pack-assert and the publish-path floor, and a unit test shows that publish and census modes never call it.
 
 ### Site D — RELEASE-FLOW: a new section, § "The upgrade leg" (before § "What changed and why (Req 4.4 justification)", L249)
 
@@ -96,26 +98,29 @@ Each quotation is verbatim, with the orchestrator's receipt time. The Readings a
 
 The release rehearsal's upgrade leg upgrades consumer projects from an earlier release to the candidate tarball, the way an adopter would, and checks the result. Its owner is Leonardo. Its driver is `scripts/upgrade-rehearsal/driver.ts`. Its checks, with the legs, sub-legs and platforms each applies to, whether it gates, and the control that must fail, are listed in `tests/upgrade-rehearsal/pcs.yaml`; its known failures are in `tests/upgrade-rehearsal/expected.tsv`. This section sets when the leg runs, when it refuses, what it records, and what only Peter can change. The checks themselves live in those files.
 
-1. **Activation.** This section, and every step that cites it, applies to a commit whose tree holds both `scripts/upgrade-rehearsal/driver.ts` and `tests/upgrade-rehearsal/pcs.yaml` (`git cat-file -e <sha>:<path>` for each). For any other commit, no step runs the leg and no record of it is owed.
-2. **Legs and platforms.** Leg H is a project born fresh at each run on the newest public release below the candidate, with a committed overlay. Leg S is a committed snapshot of a standing pre-123 consumer, run as two sub-legs: S-auth and S-noauth-pinned. Leg S runs at every release until a recorded rule retires it, citing Peter's quoted, dated words; a retired leg reads `retired <record>@<sha>` and leaves the applicable set. The platforms are web and package. iOS and Android are outside the applicable set and read `not-run (no native claim)`; a native platform joins at the first release after its first green on Spec 132's D4 fixture app.
+1. **Activation and role.** This section, and every step that cites it, applies to a commit whose tree holds both `scripts/upgrade-rehearsal/driver.ts` and `tests/upgrade-rehearsal/pcs.yaml` (`git cat-file -e <sha>:<path>` for each). For any other commit, no step runs the leg and no record of it is owed. A run's role is decided from git alone: `role: S` when the commit is an ancestor of `origin/main` and the tag `v<version>` does not exist; `role: pre-S` when the commit is not on `origin/main`; otherwise the leg does not run, and the dry run prints a line saying so.
+2. **Legs and platforms.** Leg H is a project born fresh at each run on the newest public release below the candidate, with a committed overlay. Leg S is a committed snapshot of a standing pre-123 consumer, run as two sub-legs: S-auth and S-noauth-pinned. Records write `S-noauth-pinned`; the phase-1 line shortens it to `S-noauth`. S-auth also runs with one injected copy: every file of `Input-Radio-Base` except `__tests__`, taken from the tag `v11.2.1`, replacing test01's own copy of that component in the scratch copy only. Its record reads `replaces test01's copy of Input-Radio-Base`, and its expected verdict is `unmodified`, with `matchedVersion` 11.2.1. Leg S runs at every release until a recorded rule retires it, citing Peter's quoted, dated words; retiring Leg S retires both its sub-legs, and a retired leg reads `retired <record>@<sha>` and leaves the applicable set. The platforms are web and package. iOS and Android are outside the applicable set and read `not-run (no native claim)` until `pcs.yaml` lists a check for that platform. Such a check upgrades a consumer born on the prior public release, by the candidate's upgrade sequence, then regenerates it and builds it as that platform's Spec 132 D4 fixture app, with the toolchain pinned in `harness/pins.yaml`, which the leg never edits. It is listed only after that fixture app has a green, and its entry cites the check or record that carries that green. The platform's lane owner authors its entries: Kenya for iOS, Data for Android. A `not-run` from any cause, infrastructure included, counts like any other.
 3. **The applicable set** of a record is `pcs.yaml` in the tree of the commit that record tested, never what the run wrote.
-4. **The mode.** The gate is report-only until it is armed. It is armed at a release when an earlier release's `role: S` record, in S's tree, is complete for both legs: for Leg H and for both sub-legs of Leg S, on web and package, the checks that ran equal the applicable set, none is `not-run`, every control reads `failed-as-expected`, and the mode was `report-only`. It is one record, never a combination across releases. If Leg S is retired before such a record exists, complete means Leg H alone. Once armed, a check blocks on a platform only when an earlier `role: S` record ran it completely, in report-only, on that platform, so a check added later first gets a report-only release of its own. The driver computes the mode from committed records alone and writes it with the paths of the records it read, so it can be recomputed with `git show`.
-5. **Refusal.** At 5.1, once armed, a blocking check whose result on a platform is `fail`, `stale` or `not-run` makes 5.1 refuse. A failure that a row of `expected.tsv` matches (`known-fail`) does not. The remedy is 5.1's own: fix on a branch, re-merge, cut again. The leg runs at 5.1 only, never at 5.3.
-6. **The known-failure list.** Each row of `expected.tsv` is `<pc-id>.<sub-check>  <leg>  <sub-leg>  <platform>  <signature>  <count>  <tag>  <basis>`, and matches only a failure carrying its own signature. A row for PC-3 is its own row, never covered by a row on the check whose failure set it off. Tags follow the native harness's tag rules, run in the driver by importing them from `scripts/harness/compare.ts`, which the driver never edits: a tag fails when its record is archived, has no `**Trigger**:`, or its Trigger has fired. **A row whose failure does not occur at that run is `stale`, and `stale` is a failure of its check**, as in `harness/README.md` § "When the context fails". A row's basis is `baseline` only if the row was added before that check's first blocking S on that platform, and `waiver <path>@<sha>` after it; any other basis is a finding.
+4. **The mode.** The gate is report-only until it is armed. It is armed at a release when the `role: S` record of an earlier release's tagged S (the commit `git rev-parse v<V>^{commit}` prints), in that S's tree, is complete for both legs: Leg H, S-auth and S-noauth-pinned each have at least one gating check applicable on web and on package; on each of those, the checks that ran equal the applicable set and none is `not-run`; every gating check's control reads `failed-as-expected`; and the mode was `report-only`. A refused attempt's record never arms the gate. It is one record, never a combination across releases. If Leg S is retired before such a record exists, complete means Leg H alone. Once armed, a check blocks on a platform only when such a record ran it completely there: every sub-check ran on every applicable leg and none is `not-run`, and its control reads `failed-as-expected`. So a check added later first gets a report-only release of its own. The driver computes the mode from committed records alone and writes it with the paths of the records it read, so it can be recomputed with `git show`.
+5. **Refusal.** At 5.1, once armed, a blocking check whose result on a platform is `fail`, `stale` or `not-run` makes 5.1 refuse. Every check whose entry in `pcs.yaml` reads `gates: yes` names its control. An entry that reads `gates: yes` and names no control is malformed: that check counts as `not-run` on every leg and platform it lists. A gating check whose control does not read `failed-as-expected` in that run counts as `not-run`. A check that is not to gate reads `gates: no`. A failure that a row of `expected.tsv` matches (`known-fail`) does not refuse. The remedy is 5.1's own: fix on a branch, re-merge, cut again. The leg runs at 5.1 only, never at 5.3.
+6. **The known-failure list.** Each row of `expected.tsv` is `<pc-id>.<sub-check>  <leg>  <sub-leg>  <platform>  <signature>  <count>  <tag>  <basis>`, and matches only a failure carrying its own signature. A row for PC-3 is its own row, never covered by a row on the check whose failure set it off. Tags follow the native harness's tag rules, run in the driver by importing them from `scripts/harness/compare.ts`, which the driver never edits: a tag fails when its record is archived, has no `**Trigger**:`, or its Trigger has fired. **A row whose failure does not occur at that run is `stale`, and `stale` is a failure of its check**, as in `harness/README.md` § "When the context fails". A row's basis is `baseline` only if the row was added before that check's first blocking S on that platform, and `waiver <path>@<sha>` after it; any other basis is a finding. A row whose signature, count or scope is changed is a new row for the basis rule.
 7. **Waivers.** Only Peter waives. A waiver is asked as an `**Open for Peter**:` line and answered as `**Peter answered**: <time, ISO 8601 UTC> — "<his words>" — <committed path>` (Task-Completion-Protocol § "Branch and PR Conventions"), before S: in the walk record's PR, in the release PR, or in a findings record's PR before a re-cut, never in the phase-1 record. The row's `<path>@<sha>` is an ancestor of S, holds his words, is dated before S, and lies outside the diff that adds the row.
-8. **What only Peter's words change.** A change that removes a check, a sub-check, a leg, a sub-leg or a platform from the applicable set, or that retires Leg S, narrows the gate. Its PR carries an `**Open for Peter**:` line naming the narrowing, answered by a `**Peter answered**:` line, and merges only after his answer. Adding a check does not need his words.
-9. **Credentials.** No release run gives the leg a registry credential. S-auth reads a local registry the driver builds from the repository's `v11.0.0` to `v12.0.5` tags; S-noauth-pinned reads `npm.pkg.github.com` with no token. Every npm process the leg runs uses a cache of its own. A raw log is committed with machine paths and token text redacted, and the driver's scan of the log directory refuses on a secret.
-10. **Records.** `tests/upgrade-rehearsal/records/<v>/{pre-S,S}-<short-sha>.{json,md}`, never overwritten. Each record carries the line "tested: the 5.1 tarball built from S; the bytes 5.3 publishes are a separate build and were not tested", and states that it makes no visual render comparison. The tagged S's record is committed [P-α: in the step-6 release-record PR | P-β: by a record-only PR merged after 5.1 and before 5.2].
+8. **What only Peter's words change.** A change that removes a check, a sub-check, a leg, a sub-leg or a platform from the applicable set; removes the control a check's entry in `pcs.yaml` names, or changes a check from `gates: yes` to `gates: no`; or retires Leg S, narrows the gate. Its PR carries an `**Open for Peter**:` line naming the narrowing, answered by a `**Peter answered**:` line, and merges only after his answer. Adding a check does not need his words.
+9. **Credentials.** No release run gives the leg a registry credential. S-auth reads a local registry the driver builds from the repository's `v11.0.0` to `v12.0.5` tags, which answers the version list from 11.0.0 up to the installed version and serves those versions' tarballs; if the list or a tarball fetch fails, every Leg S check that depends on it reads `not-run`, never `pass`. S-noauth-pinned reads `npm.pkg.github.com` with no token. Every npm process the leg runs uses a cache of its own. A raw log is committed with machine paths and token text redacted, and the driver's scan of the log directory refuses on a secret.
+10. **Records.** `tests/upgrade-rehearsal/records/<v>/{pre-S,S}-<short-sha>-<UTC yyyymmddThhmmssZ>.{json,md}`, with the raw logs and the manifest beside them, never overwritten. Each record carries the line "tested: the 5.1 tarball built from S; the bytes 5.3 publishes are a separate build and were not tested", and states that it makes no visual render comparison. Pre-S record sets land in the release PR. Each S record set is committed and pushed to the branch `records/upgrade-leg-<v>-S` right after its 5.1 run (step 5.1); the earlier S attempts of a release are the S record sets on that branch. A refused attempt's set lands on `main` in the re-cut release PR, and the tagged S's set in the step-6 release-record PR.
 11. **Never a gate, the claims pass.** The gate is the driver's refusal at 5.1. The RELEASE claims pass reads the record; it is never the gate. A discrepancy it finds goes to Peter before the tag as an `**Open for Peter**:` line, and the tag stays his act.
 12. **Beside the trio.** The onboarding trio (Deriving item 6) is a finding, not a release gate. The upgrade leg, once armed, is a release gate. Both run.
 ```
 
 **Drafter's notes on site D** (not law text):
-- Item 2's cadence sentence ("Leg S runs at every release until …") rests on the reading in § 1 that is open (§ 7, O-1). If Peter corrects it to one hands-on rehearsal at test01's real upgrade, item 2 loses that sentence, item 4's "both sub-legs of Leg S" changes with it, and site E's line drops the S columns after that release.
-- Item 2's native-join sentence is R2 § 4's rule, which Kenya and Data have not read (R2 § 9: "Not blocking"). Routed (§ 7, Q-6).
-- Item 8 is R2 § 5's "Removing a check, or a sub-leg, … needs a recorded rule with Peter's words", widened by me to a sub-check and a platform, because each removes a row of the applicable set the same way **[drafter's text — Leonardo, Stacy read]** (§ 7, Q-4). I did **not** add a change to the mode function or a control set to `uncontrolled` to item 8. Each can narrow the gate too; whether either belongs in item 8 is Leonardo's and Stacy's to read (Q-4).
-- Item 9 states Peter's fork 2 (b), "no". The one-time token of fork 2 (a) is not a release step, so it is no law text here. It is Peter's to create, Ada's to use once outside any release run, then revoked, and its result is recorded under the stream's opening record (the other Thurgood session's brief).
-- Item 10's bracket is the one fork this draft cannot close (§ 7, Q-1). It stays bracketed until Leonardo and Stacy answer, or Peter does.
+- Item 1's role rule is Ada's (R1, Q-2), so a record's role can be checked from git.
+- Item 2's cadence sentence stands on Peter's 2026-12-27T02:05:41Z ruling (§ 1). The hands-on run at retirement is an owed act in the stream's records, not law here.
+- Item 2's injected copy is Leonardo's L-2 text: he keeps the pre-104 copy and takes Input-Radio-Base, not Lina's Avatar-Base. Every component in `v11.2.1`'s `core/` is also in test01's, so the copy replaces one rather than adding one. **Pending Lina's confirmation** that a recorded replacement meets her "real snapshot plus one" condition (§ 7, Q-7). R2 § 2.4's last sentence was wrong: the injection tests `unmodified` at 11.2.1, not `cannot-tell`. S-noauth covers `cannot-tell` (Lina R1).
+- Item 2's native join is Leonardo's L-3 text. It answers Kenya's tightening fork (D4's green proves only that a fixture app renders), names the lane owners (Kenya), keeps the pinned toolchain unmoved (Kenya), names the carrier of the green and counts an infra-caused `not-run` like any other (Data). The first native release is report-only under item 4's per-check rule.
+- Items 4, 5, 6 and 8 are Leonardo's text: his R1 item 4 with Ada's V-3 (a) and (b), and his L-1 item 5 and item 8, which replace his cross-read's. Stacy and Ada hold the same rule. The cost: a check with no control cannot block, even on a real `fail` (§ 10).
+- Item 9's version-list sentence is Lina's PC-12b/h point (R1).
+- Item 10's timestamp closes Stacy's V-1, as Ada builds it. I applied it to pre-S records too, which collide the same way on a re-run of the same head **[drafter's text — Ada, Leonardo read]**. The branch closes V-2 as far as git can: an attempt nobody pushes stays invisible (§ 10).
+- Item 9 states Peter's fork 2 (b), "no". The one-time token of fork 2 (a) is not a release step, so it is no law text here: Peter creates it, Ada uses it once outside any release run to check the other 25 tags, and it is revoked; its result is an owed act in the stream's records.
 
 ### Site E — RELEASE-FLOW step 6, the Phase 1 bullet: the upgrade-leg read (a new sub-bullet after L224)
 
@@ -124,28 +129,24 @@ The release rehearsal's upgrade leg upgrades consumer projects from an earlier r
 **After**: one new sub-bullet between them.
 
 ```
-     - **The upgrade-leg read** (§ "The upgrade leg"; from its activation condition at S): phase 1 also reads the leg's `role: S` record for S, and the record of each earlier S attempt of this release. Its record carries one line:
-       `upgrade-leg <v> @ S <sha> sha1 <sha1>: H web <p/f/k/n> ran <r>/<a> [stale <s>], H package …, S-auth web …, S-auth package …, S-noauth web …, S-noauth package …, ios not-run (no claim), android not-run (no claim); armed yes|no; record <ref>; mode recomputed | not re-verified — <why>`
-       where `<p/f/k/n>` counts pass, fail, known-fail and not-run, `<r>/<a>` is ran over applicable, and `<ref>` is [P-α: `<path> sha256 <h>`, the record as 5.1 wrote it | P-β: `<path>@<sha>`]. It reads: the record's S equal to the S being read; its sha1 equal to 5.1's; the mode, recomputed from the records it names; ran equal to applicable; each `fail` with a filed record; each known-fail row's tag still able to carry an entry; each row the delta adds to `expected.tsv`, with a basis that resolves; each change in the delta that narrows the gate, with Peter's answer cited; the earlier S attempts, each with its record; and the prior findings, carried forward as `fixed-and-observed`, `fixed-not-observed` or `still-present`. A discrepancy goes to Peter before the tag as an `**Open for Peter**:` line in the phase-1 record's PR; the read is never the gate (§ "The upgrade leg" item 11). *(added <date> by ballot 2026-12-27-release-upgrade-leg, site E)*
+     - **The upgrade-leg read** (§ "The upgrade leg"; from its activation condition at S): phase 1 also reads the leg's `role: S` record set for S from the pushed branch `records/upgrade-leg-<v>-S`, and every earlier S attempt's set on that branch. Its record carries one line:
+       `upgrade-leg <v> @ S <sha> sha1 <sha1>: H web <p/f/k/n> ctl <b>/<u> ran <r>/<a> [stale <s>], H package …, S-auth web …, S-auth package …, S-noauth web …, S-noauth package …, ios not-run (no claim), android not-run (no claim); armed yes|no; record <path> blob <blob-sha>; mode recomputed | not re-verified — <why>`
+       where `<p/f/k/n>` counts pass, fail, known-fail and not-run, `<b>/<u>` counts controls reading `broken-check` and `uncontrolled`, and `<r>/<a>` is ran over applicable. It reads: the record's S equal to the S being read, to the short sha in its filename, and on `origin/main`; the manifest's sha256 equal to the `record <path> sha256 <h>` line 5.1 printed, and each file's blob sha on the branch; its sha1 equal to 5.1's; the mode, recomputed from the records it names by § "The upgrade leg" item 4's rule, never read from the record's own field and never by running the driver; ran equal to applicable; each `retired` entry in `pcs.yaml` at S resolving to its record; each `fail` with a filed record; each known-fail row's tag still able to carry an entry; each row the delta adds to `expected.tsv`, with a basis that resolves; each change in the delta that narrows the gate, with Peter's answer cited; the earlier S attempts, each with its record; and the prior findings, carried forward as `fixed-and-observed`, `fixed-not-observed` or `still-present`. A discrepancy goes to Peter before the tag as an `**Open for Peter**:` line in the phase-1 record's PR; the read is never the gate (§ "The upgrade leg" item 11). *(added <date> by ballot 2026-12-27-release-upgrade-leg, site E)*
 ```
 
-**[P-α only] E2, Phase 2 (L225), before** (byte-exact):
+**E2, Phase 2 (L225), before** (byte-exact):
 
 ```
    - **Phase 2** is a dated section appended to the same record. It reads the committed step-6 `.txt`: the rail result and the 6b two-registry record. **Its trigger is the merge of the step-6 release-record PR.**
 ```
 
-**[P-α only] E2, after**:
+**E2, after**:
 
 ```
-   - **Phase 2** is a dated section appended to the same record. It reads the committed step-6 `.txt`: the rail result and the 6b two-registry record. From § "The upgrade leg"'s activation condition at S, it also reads that the step-6 release-record PR commits the leg's `role: S` record for S with the sha256 phase 1 named. **Its trigger is the merge of the step-6 release-record PR.** *(amended <date> by ballot 2026-12-27-release-upgrade-leg, site E2; prior text at `3f44ea527`)*
+   - **Phase 2** is a dated section appended to the same record. It reads the committed step-6 `.txt`: the rail result and the 6b two-registry record. From § "The upgrade leg"'s activation condition at S, it also reads, for each file of the leg's `role: S` record set for S, that `git rev-parse <merge>:<path>` at the step-6 release-record PR's merge equals the blob sha phase 1 cited; a mismatch is a finding routed to Peter, and a set lost before step 6 reads `not re-verified — record lost`. **Its trigger is the merge of the step-6 release-record PR.** *(amended <date> by ballot 2026-12-27-release-upgrade-leg, site E2; prior text at `3f44ea527`)*
 ```
 
-*Why the bracket*: R2 § 4 commits the tagged S's record "in the step-6 record PR", and R2 § 6's line names it as `record <path>@<sha>`. Phase 1 runs on S before the tag (L223), and the step-6 PR merges after publish. So at phase 1 that commit does not exist yet (VERIFIED, by reading L223 against step 6). The two ways out:
-- **P-α**: phase 1 reads the record as 5.1 wrote it, as phase 1 already reads 5.1's tally from the log (`.kiro/specs/123-consumer-distribution/completion/claims-pass-release-16.3.0.md` L52, and L61's heading: "handed over; I read the log"), and names its sha256. Phase 2 then confirms the committed copy (site E2). Cost: a phase-2 read, and with it Stacy's charter edit (§ 5).
-- **P-β**: the S record lands by its own record-only PR after 5.1 and before 5.2, which L139 allows ("A later record-only PR never changes what is tagged or published"), and phase 1 reads it at that merge. Cost: one more PR for Peter to merge before every tag; no phase-2 change and no charter edit.
-
-Neither is picked here (§ 7, Q-1).
+*Why P-α′* (Q-1, closed in the round): R2 committed the tagged S's record only in the step-6 PR, after publish, while phase 1 reads before the tag (L223). Leonardo's cross-read text, P-α′, puts the record set in git before the read with no extra merge: 5.1 prints the manifest's sha256 (Ada builds it, covering the `.json`, the `.md` and the raw logs, Stacy's condition (a)), the set is pushed to a branch right after 5.1, phase 1 cites blob shas, and phase 2 compares them at the step-6 merge (site E2, and site H in Stacy's charter, Stacy's condition (b)). Stacy and Ada can live with it, so it is not a split. P-β (a record-only PR merged before the tag) stays the stronger form, at the cost of one more Peter merge before every tag; nobody now asks for it.
 
 ### Site F — RELEASE-FLOW step 6, the release's other records (a new bullet after L242)
 
@@ -172,9 +173,12 @@ Neither is picked here (§ 7, Q-1).
 ## 3. Not in this ballot
 
 - **The write grants** (`scripts/upgrade-rehearsal/**` for Ada; `tests/upgrade-rehearsal/**` for Leonardo, with Sparky's PC-7 path), **the stream's opening record**, and **the `compare.ts` record-lookup export** (no behaviour change): briefed to another Thurgood session, in parallel. Site D item 6 says the driver imports `compare.ts` and never edits it; that holds with or without the export (R2 § 5: a ten-line copy pinned by a test until it lands).
-- **The `offered:` catalog erratum**: it waits for Ada's `sync` change.
-- **The checks' content**: `pcs.yaml`, PC-1 to PC-12, the overlay and the snapshot are Leonardo's, Ada's, Lina's and Sparky's, in those files. No site names a check's content, so no site depends on Lina's PC-12a–j or on Sparky's tags (§ 7, Q-5).
-- **A judgment-led upgrade run**: R2 § 11's surviving point 1, a question for Peter that R2 leaves "outside this stream's scope, for the standing record". Not here.
+- **The `offered:` catalog erratum**: it waits for Ada's `sync` change. No site names the `offered:` line. Until `sync` prints it, the driver applies flags from Lina's closed allow-list (`--migrate-components`, `--repair-npmrc`, `--repair-tsconfig`, `--repair-mcp-config`, `--migrate-legacy`) matched against the report's prose, in the report's order (R2 § 2.5 step 4), so no step depends on a line that does not exist yet (Lina R1).
+- **The checks' content**: `pcs.yaml`, PC-1 to PC-12, the overlay and the snapshot are Leonardo's, Ada's, Lina's and Sparky's, in those files. No site names a check's content beyond site D item 2's injected copy. Lina's PC-12b/h and PC-12i clarifications, and Fork A registering `button-cta` with `lendly-badge` unchanged (Sparky; Leonardo F-C), change no site (§ 7, Q-5).
+- **The hands-on run at Leg S's retirement** (Peter, 2026-12-27T02:05:41Z): an owed act in the stream's records, owner Leonardo. Retiring Leg S still needs its own recorded rule (site D item 2).
+- **A standing append-only scope for `tests/upgrade-rehearsal/records/**`**: the class option Ada, Stacy and Leonardo support, `expected.tsv` excluded. It is Peter's choice, by its own ballot, and is not drafted here.
+- **The register row for the driver's own decisions**, with a census mode (Ada): filed at the driver PR (§ 6).
+- **A judgment-led run at every major release**: the class option of Peter's cadence ruling, not covered by his words. Not here.
 
 ## 4. Composition with #863 (`2026-11-27-release-records-home-now`, DRAFT R3 at `7a3b6ae57`)
 
@@ -182,25 +186,43 @@ Neither is picked here (§ 7, Q-1).
 - #863 item 2 replaces RELEASE-FLOW step 6's "**Where a release's records live.**" sentence and its three bullets (L234–L237 at its base `3a3bd072b`; the same lines, byte-exact, at `3f44ea527`; VERIFIED, `git diff 3a3bd072b origin/main` changes only L37 of the file) with one line. It lists as unchanged "the list of the release's other fixed-path records".
 - This ballot adds lines elsewhere in step 6 (sites E and F) and outside it. Site F inserts into that unchanged list, after L242. No site of this ballot touches L234–L237, and #863 touches no line this ballot quotes.
 
-**Which lands first**: **#863, on the expected order.** It is at R3, signed by Stacy, waiting on Peter's F-1 and his ratification; this ballot is at R1, with a review round, Stacy's read and two seat questions ahead of it.
+**Which lands first**: **#863, on the expected order.** It is at R3, signed by Stacy, waiting on Peter's F-1 and his ratification; this ballot is at R2, with Stacy's read of R2 and Lina's Q-7 ahead of it.
+
+**One file both touch, at different lines**: site H edits `canonical/agents/stacy.md` L400 (her RELEASE row); #863 item 3 edits L417 of the same file. Neither quotes the other's line, so both apply in either order, but her template unit is then edited and re-signed twice, once per application PR.
 
 **What this ballot's sites assume**: the base `3f44ea527`, where L234–L237 still hold the interim-home text. Every before-text and anchor here is a line #863 leaves unchanged, so the sites apply byte-exact after #863. Only line numbers move: #863 turns four lines into one, so L242 becomes L239, L249 becomes L246, and nothing above L234 moves. The application PR re-reads the anchors at its own base, and the ballots README's edit discipline stops a site whose before-text does not match.
 
-**If the order flips** (this ballot applies first): #863's before-block is still byte-exact, because no site here touches L234–L237. Its line numbers move down by the lines sites A to E add above L234 (one for A, one for B, one for C1, three for E; C2 and E2 replace a line in place, and site D lies below), so its "L234–L237 at `3a3bd072b`" still names the right text at that base. Nothing in either ballot's text changes. The phase-1 line (site E) lives in the RELEASE claims-pass record and names no directory, so it follows whichever home #863's switch makes current. Site F's records are under `tests/`, which #863 does not move.
+**If the order flips** (this ballot applies first): #863's before-block is still byte-exact, because no site here touches L234–L237. Its line numbers move down by the lines sites A to E add above L234 (one for A, one for B, one for C1, three for E; C2 and E2 replace a line in place, and site D lies below), and its L417 in Stacy's charter does not move, because site H changes L400 in place, so its "L234–L237 at `3a3bd072b`" still names the right text at that base. Nothing in either ballot's text changes. The phase-1 line (site E) lives in the RELEASE claims-pass record and names no directory, so it follows whichever home #863's switch makes current. Site F's records are under `tests/`, which #863 does not move.
 
 ## 5. Stacy's charter: does the phase-1 bullet need an edit? (R2 "From Thurgood" item 4)
 
 **For site E, the phase-1 bullet: no.** `canonical/agents/stacy.md` L400, her RELEASE row, reads: "What phase 1 reads, and at which SHA, is RELEASE-FLOW step 6's Phase 1 bullet, not restated here", and "A read, never a gate." (VERIFIED, read at `3f44ea527`). Site E adds to that bullet, and site D item 11 says what her row already says. Her seat follows the bullet without an edit. Stacy read it the same way (pre-draft § 0), and noted that a counting-block line would need an edit; this ballot adds none.
 
-**For P-α's site E2, the phase-2 bullet: yes, one clause.** The same row states what phase 2 reads, in its own words: "Phase 2 reads the committed step-6 record — the rail result and the two-registry record … against the published bytes". Under P-α, phase 2 also reads the committed leg record against the sha256 phase 1 named. Her row would then omit a phase-2 read the law requires, so P-α adds a site H: in L400, after "the two-registry record (each registry's time[<v>], file count and sha1, equal to the publish script's recorded sha1)", insert ", and, from the upgrade leg's activation condition, the leg's `role: S` record committed with the sha256 phase 1 named". **Site H exists only if P-α is chosen.** Its text is mine; under F12′ charter text in a signing range is mine and the seat signs. Under P-β there is no site H.
+**For site E2, the phase-2 bullet: yes, one clause, site H.** The same row states what phase 2 reads in its own words: "Phase 2 reads the committed step-6 record — the rail result and the two-registry record … against the published bytes". Under P-α′, phase 2 also compares the committed leg record set with the blob shas phase 1 cited, so her row would omit a phase-2 read the law requires.
+
+### Site H — `canonical/agents/stacy.md` L400, her RELEASE row
+
+**Before** (a substring of L400, byte-exact at `3f44ea527`):
+
+```
+the two-registry record (each registry's time[<v>], file count and sha1, equal to the publish script's recorded sha1) — against the published bytes
+```
+
+**After**:
+
+```
+the two-registry record (each registry's time[<v>], file count and sha1, equal to the publish script's recorded sha1) — against the published bytes, and, from the upgrade leg's activation condition, each file of the leg's `role: S` record set committed at the blob sha phase 1 cited (RELEASE-FLOW step 6, Phase 2)
+```
+
+Its text is mine: under F12′, charter text in a signing range is Thurgood's, and Stacy signs. Charters carry no dated pointer (ballots README § "Conventions"); the application commit names this ballot. Stacy's cross-read accepts sites E2 and H (X-1, condition (b)).
 
 ## 6. Census and overlap
 
 **Instrument census** (`.kiro/docs/ballots/README.md` § "Conventions"; reader: Stacy):
 - `scripts/release-publish.ts` (register row's commit-held scope; `census: npx tsx scripts/release-publish.ts --census`, covering tag-5.3 only, `governance/classification-map.md` L958). Sites B, C and D name an instrument change to follow (Ada's wiring of the leg into `--dry-run`), so the item is presumptively in scope.
-  `**Census**: exempt — (1) the instrument does not exist at 3f44ea527: the refusal sites C1 and D add is the verdict of scripts/upgrade-rehearsal/driver.ts, absent at that SHA, which release-publish.ts --dry-run would pass through and not compute; ran: none; count: 0, heuristic — no commit at or before 3f44ea527 holds driver.ts and pcs.yaml, so the activation condition selects none`
-  *For the census reader*: whether the wiring is a change to the commit-held scope's own decisions, whose census mode "is built at the first in-scope item that changes one of them" (classification-map L929), is a fair dispute. If Stacy reads it so, the line goes to Peter as the README says, and the wiring PR waits on that mode.
-- `scripts/governance-examples/check.ts` (register row `governance-examples`, `census: npx tsx scripts/governance-examples/check.ts --census`). Site G edits `governance/release-management-system.md`, a file the check loads, so the item is presumptively in scope. It changes the check's corpus, not its code, so I ran the census mode over the corpus both ways (§ 13).
+  `**Census**: exempt — (1) the instrument does not exist at 3f44ea527: sites C1 and D require the wiring to add one decision to release-publish.ts --dry-run, refusing when the leg's verdict refuses, and the code that makes that decision (scripts/upgrade-rehearsal/driver.ts and the wiring) is absent at that SHA; ran: none; count: 0, heuristic — no commit at or before 3f44ea527 holds driver.ts and pcs.yaml, so the activation condition selects none`
+  *R2*: R1's clause "which release-publish.ts --dry-run would pass through and not compute" was wrong; the wiring adds a decision (Stacy X-3 (b); Ada R1). Stacy withdrew her dispute, so nothing goes to Peter. Ada reads the wiring decision itself as on the row's `none` side (classification-map L929, last sentence: its input is the driver's verdict on the 5.1 tarball, which is not kept); Stacy reads ground (1) as true in substance. Either way this ballot's census is unchanged. **Owed, outside this ballot**: the census at the wiring PR, homed with a Trigger as an owed act in the stream's records (Stacy X-3 (a)); a new register row, with a census mode, for the driver's own commit-held decisions (the mode function, `expected.tsv` matching, the tag rules, the basis rule), filed at the driver PR (Ada X-3). The commit-held scope's "waits on the mode" still binds the wiring PR if it changes when `runRelease` runs an existing clone-reading decision; Ada's transcript test shows it does not.
+- `scripts/governance-examples/check.ts` (register row `governance-examples`, `census: npx tsx scripts/governance-examples/check.ts --census`). Site G edits `governance/release-management-system.md`, a file the check loads, so the item is presumptively in scope. It changes the check's corpus, not its code, so I ran the census mode over the corpus both ways (§ 13), and re-ran it at R2 (site G unchanged).
   `**Census**: not in scope — governance-examples (scripts/governance-examples/check.ts) — site G adds no candidate the guard reads: run at 3f44ea527 after npm run build, as committed and with site G applied, --census prints byte-identical output (sha256 0e3af16393b51c38e26e914b3962f312aebd1cbcc1dd0b5c66583f7b873373a7 both ways; 1968 selected over 91 docs; governance/release-management-system.md 0:0:0 both ways), and the guard exits 0 both ways`
 - `scripts/completion-claims/edit-kind-pointers.ts`, `scripts/check-section-citations.ts`: `**Census**: not in scope — edit-kind-pointers and check-section-citations — every site here is their ordinary input (pointers and § citations), read green at application; no rule they implement changes`.
 
@@ -208,48 +230,49 @@ Neither is picked here (§ 7, Q-1).
 
 ## 7. What stays open
 
-**For Peter** (each is also carried in the PR body, where the merge-hold check reads it and holds the merge):
+**For Peter**: nothing at R2.
+- **O-1, closed (RULED)**: Leg S's cadence. Peter, 2026-12-27T02:05:41Z: "Yes, save Stacy's text; go with (i) plus the hands-on run" (§ 1, § 12).
 
-- **O-1** **Open for Peter**: Leg S's cadence. The orchestrator read your 2026-11-30T14:37:39Z "Go with the team's recommendation on all three" as Leg S running **at every release until a recorded retirement** (test01 upgrades for real, or you rule no pre-123 adopter is left). Ada named this a fork and picked neither option, so it was not a team recommendation. Site D item 2 is written on that reading. Confirm it, or rule one hands-on rehearsal at test01's real upgrade instead?
+**Closed in the round** (seat answers spliced in § 11):
+- **Q-1 → P-α′** (Leonardo's cross-read text; Stacy and Ada can live with it): sites C1, D items 10, E, E2 and H.
+- **Q-2, Q-3**: sites B and C2 stand (Leonardo, Ada). Ada's role rule is in site D item 1.
+- **Q-4**: Leonardo's L-1 text for items 5 and 8 (a control removed, or `gates: yes` → `gates: no`, needs Peter's words); mode-function changes stay out of item 8 and are caught by phase 1's recompute by item 4's rule (site E). Stacy and Ada hold the same rule.
+- **Q-5**: Lina and Sparky: no site reads differently (§ 3).
+- **Q-6**: Kenya and Data: Leonardo's L-3 text in site D item 2 takes their amendments and Kenya's tightening.
 
-**Routed to seats** (asked in their R1 reads, § 8; any split goes to Peter as its own `**Open for Peter**:` line, under the one bounded process):
-
-- **Q-1, Leonardo and Stacy**: P-α or P-β for the tagged S's record (site D item 10, site E, and site H under P-α)? If they split, or if either finds P-β's extra merge before every tag is Peter's cost to accept, it goes to him.
-- **Q-2, Leonardo and Ada**: site B says a red at step 2's pre-S run stops nothing there. Is that R2 § 4's intent?
-- **Q-3, Leonardo and Ada**: site C2 says the leg runs at 5.1 only, never at 5.3, so the bytes 5.3 publishes are never upgrade-tested. Is that R2's intent, and can the wiring keep `runRelease`'s publish mode from running it?
-- **Q-4, Leonardo and Stacy**: site D item 8 widens R2's "a check, or a sub-leg" to a sub-check and a platform. Does it also cover (i) a change to the mode function that makes a check block later or on fewer platforms, and (ii) a control set to `uncontrolled`? I left both out.
-- **Q-5, Lina and Sparky**: R2 § 9 left Lina's read of PC-12a–j as written in `pcs.yaml` and of the injected pre-104 copy, and Sparky's read of the overlay's tags (`lendly-cta`, `lendly-badge`) and the bundle step, unconsulted. No site names them, so this ballot does not depend on them. Confirm that no site here reads differently once they are settled.
-- **Q-6, Kenya and Data**: site D item 2's native join ("a native platform joins at the first release after its first green on Spec 132's D4 fixture app", R2 § 4). Unread by either (R2 § 9: "Not blocking").
+**Still routed** (no Peter decision asked):
+- **Q-7, Lina — pending her confirmation**: site D item 2's injected copy, on Leonardo's L-2 text: Input-Radio-Base from `v11.2.1`, replacing test01's own copy, recorded as a replacement. Does a recorded replacement meet her "real snapshot plus one" condition? Leonardo keeps the pre-104 half, so her residual (whether to keep it) is settled and goes to no one else. If she cannot accept the replacement, the item's text comes back to Leonardo; it would reach Peter only as an `**Open for Peter**:` line if the two of them split.
 
 ## 8. Review round: who is asked what
 
+R1's asks are answered (§ 11). R2 asks:
+
 | Seat | Asked |
 |---|---|
-| **Stacy** (required) | The verifiability read: is every site decidable from git and the record without asking me (bound 1)? Site E as her phase-1 read; Q-1; Q-4; the census lines (§ 6, § 13); my § 5 answer. |
-| **Leonardo** | Sites A–G against R2 §§ 4–6; Q-1 to Q-4. |
-| **Ada** | Sites B, C and D items 4, 5, 6, 9 and 10 against what the driver and the wiring will do; Q-2; Q-3; the `release-publish.ts` census line. |
-| **Lina**, **Sparky** | Q-5. |
-| **Kenya**, **Data** | Q-6. |
+| **Stacy** (required) | The verifiability read of R2: sites C1, D (items 1, 4, 5, 8, 10), E, E2 and H against her V-1 to V-5 and E-2 residue; her sign or her objections; the census lines (§ 6, § 13). |
+| **Leonardo** | That sites D and E carry his L-1 to L-3 and cross-read text as he wrote it. |
+| **Lina** | Q-7. |
+| **Ada** | Site D items 1, 9 and 10 (the role rule, the version-list sentence, the timestamp on pre-S records). |
 
 ## 9. Application (after the Status commit)
 
-1. **The Status commit** (record-first): `**Status**: **RATIFIED (Peter, <date>)**` with his words and his answer to O-1, and the README roll entry. Q-1's outcome, P-α or P-β, is named in it; the other bracket is struck before ratification, never at application.
-2. **The application PR** (Thurgood, branch `chore/apply-release-upgrade-leg`): sites A–G (and H under P-α). Its body carries:
+1. **The Status commit** (record-first): `**Status**: **RATIFIED (Peter, <date>)**` with his words, and the README roll entry.
+2. **The application PR** (Thurgood, branch `chore/apply-release-upgrade-leg`): sites A–H. Its body carries:
    - `**Edit kind**: .kiro/hooks/RELEASE-FLOW.md — LAW (.kiro/docs/ballots/2026-12-27-release-upgrade-leg.md)`;
    - `**Edit kind**: governance/release-management-system.md — LAW (.kiro/docs/ballots/2026-12-27-release-upgrade-leg.md)`;
-   - under P-α, `**Edit kind**: canonical/agents/stacy.md — LAW (…)`, with the regenerated and signed surfaces;
+   - `**Edit kind**: canonical/agents/stacy.md — LAW (.kiro/docs/ballots/2026-12-27-release-upgrade-leg.md)`, with the regenerated and signed surfaces (Stacy's confirmation and signature for her RELEASE row's unit);
    - the `**Consulted**:` line from § 8's reads.
-3. **Checks**, pasted with results: `npm test`; `npm run test:scripts`; `npm run -s check:section-citations`; `node scripts/validate-steering-metadata.js`; `npx tsx scripts/completion-claims/edit-kind-pointers.ts --pr <N>`; the census re-run of § 13 at the PR's base; `law-ratified` and `merge-hold` green at the head. Under P-α, also `npm run -s check:122:diff-guard` and `verify-signing-chain.ts --audit --pr <N>`.
+3. **Checks**, pasted with results: `npm test`; `npm run test:scripts`; `npm run -s check:section-citations`; `node scripts/validate-steering-metadata.js`; `npx tsx scripts/completion-claims/edit-kind-pointers.ts --pr <N>`; the census re-run of § 13 at the PR's base; `law-ratified` and `merge-hold` green at the head; `npm run -s check:122:diff-guard`; `npx tsx tools/agent-generator/regrounding/verify-signing-chain.ts --audit --pr <N>` (never `--ci` over main squashes).
 4. **Straggler sweep**, case-sensitive, over `.kiro/hooks/RELEASE-FLOW.md governance canonical/agents canonical/profiles/consumer canonical/shared .kiro/steering`:
    - `a finding, not a release gate`: the recipe's step 6 (true, the trio) and its new step 6a's contrast; any other hit is read for whether it now reads as covering the upgrade leg;
    - `Every 5.1 refusal applies again`: L157 only, as amended by C2;
-   - `upgrade-rehearsal`: sites A–G (and H) only.
+   - `upgrade-rehearsal`: sites A–H only, plus the regenerated renderings of site H.
    Any other hit stops the application.
 5. **Activation is not application.** The law lands before the driver; site D item 1 keeps it silent until a commit holds both files. The first release whose S meets it runs report-only, and every `fail` there is filed under `.kiro/issues/README.md` rule 10 with a `baseline` row (R2 § 5).
 
 ## 10. Recommendation, counter-argument (fold-back applied), residual
 
-**Recommendation**: ratify sites A–G as written once Q-1 is closed and O-1 is answered.
+**Recommendation**: ratify sites A–H as written at R2, once Stacy signs R2 and Lina answers Q-7.
 
 **The counter-argument I ran against it**: this is a release gate written in law before its instrument exists, governed by two data files (`pcs.yaml`, `expected.tsv`) that its owners can edit by an ordinary PR. A gate whose scope is a YAML file can be narrowed by a merge nobody reads as law, and a gate that looks this rigorous earns more trust than a model registry, a self-computed mode and owner-written controls can carry.
 
@@ -258,21 +281,656 @@ Neither is picked here (§ 7, Q-1).
 - Narrowing needs Peter's words in the merge-hold grammar (item 8), so the merge-hold check holds such a PR mechanically and phase 1 lists each narrowing in the delta (site E).
 - The applicable set is read from the tested commit's tree, and the mode is recomputable with `git show` (items 3, 4), so the record's own claims are never the referent.
 - C2 states plainly that the 5.3 bytes are not upgrade-tested, instead of leaving L157 to say they are.
+- R2: a gating check must name a control, a malformed entry counts as `not-run`, and removing a control or flipping `gates` needs Peter's words (items 5, 8); a changed signature, count or scope is a new row (item 6); only the tagged S's record arms (item 4); phase 1 recomputes the mode by item 4's text, never by running the driver (site E); the record set is in git, pushed, before phase 1 reads it (P-α′).
 
 **What survives**:
-1. **Item 8 catches only removals from the applicable set.** A weakened check, a control that no longer bites, or a looser signature keeps every row and narrows nothing item 8 can see. The controls (every gating check must show its control failing in every run) are the only guard, and they are written by the checks' owners. Q-4 asks about two more classes; others will exist.
+1. **Item 8 still misses a weakened check.** A check or a control whose code is loosened keeps every row and every field of `pcs.yaml`, so item 8 cannot see it. The controls, written by the checks' owners, are the only guard. A narrowed mode function is caught only at phase 1, after it merged (Stacy R1, Q-4).
 2. **The gate tests the 5.1 tarball, not the published bytes.** At 15.1.0, 16.0.0 and 16.1.0 those differed (RELEASE-FLOW 5.4). The line in every record says so. It does not close the gap.
 3. **Nothing in this law can stop a release until stage 2's first complete run.** That is Peter's ruled sequence, not a defect, and it should stay in view.
+4. **A check with no control cannot block** (L-1). A real `fail` on such a check is reported and stops nothing. Today PC-7b is the only candidate, and Sparky's control now covers it (jsdom throws `NotSupportedError`, VERIFIED by him).
+5. **Omission.** A 5.1 run whose record set nobody pushes leaves no trace in git (V-2; Ada). The branch makes every pushed attempt enumerable, not every attempt.
+6. **A record set lost before step 6.** The tarball is not kept, so nothing can recover it; phase 2 reads `not re-verified — record lost` (Stacy X-1). Pushing the set right after 5.1 makes this unlikely, not impossible.
+7. **The first native upgrade regression is unguarded.** The first iOS or Android upgrade regression after Spec 132 lands is exposed for at least one release: until a native check is listed, and then for its report-only release (Kenya R1; L-3).
 
 What's your assessment of those risks?
 
 ## 11. Review round record
 
-*(Empty at R1. Seat entries are spliced here as written, each stamped `[SEAT R1]`.)*
+Each seat's answer file is spliced below byte for byte, between its BEGIN and END markers, with its sha256. The files are in `consults-2026-11-27/answers-865-866/`, outside the repo. Stacy's cross-read was saved by the orchestrator on Peter's instruction (its own header says so).
+
+### `leonardo-upgrade-leg-r1.md` (sha256 `67ff74cad44e4cc7575764fabbce2621e5e2d1473226af0fe0542b935d29453a`)
+
+<!-- BEGIN SPLICE leonardo-upgrade-leg-r1.md -->
+# Leonardo: upgrade leg R1 read (owner)
+
+**Read at**: `origin/main` `3f44ea527`, 2026-12-27T01:52Z. I read #909 `2f75912f3`, #907 `57c42d61a` and #908 `12d3c35a4` with `git show`, plus my R2. I also read test01 at `1db44a5` with `git grep` only (its `status` is clean). Nothing in any worktree was written.
+**Labels**: VERIFIED = I read or ran it. UNVERIFIED = nobody has checked it. REASONING = my inference.
+
+## Three new findings (all VERIFIED)
+
+- **F-A. Completeness can be met with nothing in it.** Site D item 4, and #907's `jq`, call a record complete when "the checks that ran equal the applicable set". Until stage 2 adds Leg S checks to `pcs.yaml`, Leg S has no applicable checks, so it passes with zero. The gate could arm on a stage-1 record alone, against Peter's ruling of 14:37:39Z.
+- **F-B. Item 5 says nothing about a control that fails to bite.** R2 § 11 says a gating check whose control did not fail counts as `not-run`, which refuses once armed. Item 5 lists only `fail`, `stale` and `not-run`, so a `broken-check` would pass.
+- **F-C. My R2 gave Fork A the wrong tag.** test01's forks keep the package's tag and its guard: `if (!customElements.get('button-cta')) customElements.define('button-cta', …)` (`ButtonCTA.web.ts` L690). With `lendly-cta`, nothing collides: PC-7a's flipped-order control could never flip, so it would read `broken-check` on every run. The fix: **Fork A registers `button-cta`. Fork B stays `lendly-badge`**, its own component, with no collision. This changes no site (Q-5).
+
+## Fact 1: change the design, keep the rule strict
+
+**Final position**: change R2 § 3, not §§ 5 and 8. Every gating check must have a control that must fail. **A check with no control does not gate.**
+
+- **PC-7b can have a control (REASONING; Sparky confirms).** The control does not need a candidate without the guard. It needs a planted module, loaded after the fork, that calls `customElements.define('button-cta', …)` with no guard. PC-7b must then report the `NotSupportedError`. This works the way PC-7a's flipped order does. If Sparky finds it cannot be built, PC-7b becomes `gates: no`.
+- **Counter-argument, folded in**: the rule pushes any check that cannot be controlled to report-only.
+  - **What survives**: a real fault class that only an uncontrolled check could catch will never block a release.
+  - I accept that. A check that cannot show it bites should not stop a release, and an `uncontrolled` escape would need its own narrowing rule (Q-4 (ii)).
+
+**Ballot site D, replacement text**:
+
+- **Item 4**, its second sentence. Replace "is complete for both legs: … and the mode was `report-only`." with: "is complete for both legs: Leg H, S-auth and S-noauth-pinned each have at least one gating check applicable on web and on package; on each of those, the checks that ran equal the applicable set and none is `not-run`; every gating check's control reads `failed-as-expected`; and the mode was `report-only`." (This covers F-A too.)
+- **Item 5**, after its first sentence, add: "A gating check whose control does not read `failed-as-expected` in that run counts as `not-run`. A check whose entry in `pcs.yaml` names no control does not gate." (This covers F-B.)
+
+**#907, end event items 1–3, replacement text** (B is now known):
+
+> 1. The ballot is ratified and applied: `git show origin/main:.kiro/docs/ballots/2026-12-27-release-upgrade-leg.md | grep -m1 '^\*\*Status'` reads RATIFIED, and `git show origin/main:.kiro/hooks/RELEASE-FLOW.md | grep -c 'ballot 2026-12-27-release-upgrade-leg, site D'` is at least 1.
+> 2. **A `role: S` record is complete for both legs on web and package.** The check is item 4 of RELEASE-FLOW § "The upgrade leg", applied to `pcs.yaml` in the tree of the record's own S, never to what the run wrote. Run it from a checkout of `origin/main` after `npm ci` (`js-yaml` is a dependency). `check.js` is the script below.
+>    ```
+>    for f in $(git ls-tree -r --name-only origin/main tests/upgrade-rehearsal/records | grep '/S-[^/]*\.json$'); do
+>      git show "origin/main:$f" > rec.json; S=$(jq -r .S rec.json)
+>      git show "$S:tests/upgrade-rehearsal/pcs.yaml" > pcs.yaml 2>/dev/null && node check.js && echo "COMPLETE $f"
+>    done
+>    ```
+>    ```js
+>    const y=require("js-yaml"),fs=require("fs");
+>    const r=JSON.parse(fs.readFileSync("rec.json","utf8")),p=y.load(fs.readFileSync("pcs.yaml","utf8"));
+>    const P=["web","package"],legs=["H","S-auth","S-noauth"].filter(l=>!(p.retired||[]).some(x=>x.leg===l));
+>    const want=p.checks.flatMap(c=>c.legs.flatMap(l=>c.platforms.filter(f=>P.includes(f)).map(f=>({c:c.id,l,f,g:c.gates}))));
+>    const got=new Map(r.results.map(x=>[x.check+" "+x.leg+" "+x.platform,x]));
+>    const bad=want.filter(w=>{const x=got.get(w.c+" "+w.l+" "+w.f);return !x||x.result==="not-run"||(w.g&&x.control!=="failed-as-expected")});
+>    const cover=legs.every(l=>P.every(f=>want.some(w=>w.l===l&&w.f===f&&w.g)));
+>    process.exit(r.role==="S"&&r.armed===false&&cover&&bad.length===0?0:1);
+>    ```
+>    The field names are fixed now, and the stage-1 template keeps them: `role`, `S`, `armed` (boolean), `modeInputs`, and `results[]` of `{check, leg, platform, result, control}`. `pcs.yaml` holds `checks[]` of `{id, legs, platforms, gates, control}` and `retired[]` of `{leg, record}`. Retiring Leg S is a `pcs.yaml` edit under item 8, so this one command also covers item 5's "or" branch.
+> 3. **A later release's `role: S` record is armed on that record**: `git show origin/main:<it> | jq -e --arg c "<the COMPLETE path>" '.role=="S" and .armed==true and (.modeInputs|index($c)!=null)'`.
+
+I ran `check.js` on four planted cases in my scratchpad (VERIFIED):
+
+| Case | Exit code |
+|---|---|
+| complete | 0 |
+| Leg H only (F-A) | 1 |
+| Leg S retired | 0 |
+| a `broken-check` control | 1 |
+
+## Fact 2
+
+**Final position**: I confirm `tests/upgrade-rehearsal/pc-7/**`.
+- It holds the jest test the driver copies in, the PC-7a flipped-order entry, the PC-7b unguarded-define control and the PC-7c output scan with its flipped bundle entry.
+- Fork A and Fork B stay in `overlay/`, which is mine.
+- My grant must not overlap it (see #908). Please relay this as my confirmation. I am read-only, so I cannot comment on the PR.
+
+## #909 § 7
+
+- **Q-1: P-α.** Phase 1 reads the record as 5.1 wrote it, which is the same precedent as 5.1's tally. One fold: **the driver prints `record <path> sha256 <h>` in 5.1's output.** Phase 1 then reads the hash from the log it already reads, not from a file handed over, and step 6 commits both the record and the log.
+  - P-β's extra Peter merge before every tag is a real wait, given his pace, and it buys little: the gate is the refusal at 5.1, not the record's commit.
+  - **Residual**: from 5.1 until step 6, the record exists only on the operator's machine. A mismatch is found at phase 2, after the tag.
+  - If Stacy picks P-β, that is a split, and it goes to Peter.
+  - **Final position: P-α, with the printed sha256.**
+- **Q-2.** Yes, this is R2 § 4's intent. A pre-S run tests a branch head, not S, so it can never be the gate. **Final position: site B as written.**
+- **Q-3.** Yes, the leg runs at 5.1 only. A red at 5.3 would leave a pushed tag with nothing published.
+  - Whether `runRelease`'s publish mode can be kept from calling the driver is Ada's to answer. I'd want a test asserting that it never does.
+  - **Residual**: the published bytes are not upgrade-tested. The class fix is for 5.3 to publish 5.1's tarball, or for 5.1 to build the way 5.3 does. That is Ada's and Thurgood's, outside this ballot.
+  - **Final position: C2 as written.**
+- **Q-4.** Widening to a sub-check and a platform: yes.
+  - **(ii), in the form Fact 1 leaves it: yes.** Add "changes a check from gating to non-gating" to item 8.
+  - **(i): no.** Item 4 is law, so a mode function that departs from it is a defect, not a narrowing. That defect is caught only if phase 1 recomputes the mode by item 4's rule. So site E's "the mode, recomputed from the records it names" should add "by § 'The upgrade leg' item 4's rule, not by running the driver". A recompute with the driver's own code agrees with itself.
+  - **Also, in item 6**: "A row whose signature, count or scope is changed is a new row for the basis rule". Without it, a loosened signature narrows the gate unseen. This answers part of Thurgood's residual 1.
+  - **Final position**: item 8 plus the gating flip; the item 6 sentence; the site E clause.
+
+## #907: I accept it with these changes
+
+1. End event items 1–3: the replacement text above. Owed act 1 becomes "only if the ballot's stem changes before ratification".
+2. "Nothing in this record depends on it except the end event's 'or' branch" is not true. O-1 also decides whether Leg S runs at later releases. Replace it with: "If Peter corrects the cadence, Leonardo re-writes the end event by a dated line."
+3. Scope:
+   - stage 1 adds Lina's PC-3b unit test;
+   - stage 2 adds the injected pre-104 copy, the written `.npmrc` and `SANITIZED.md`.
+4. Owed act 5: "each stage's PRs", naming them: Ada's driver, `offered:` line and RS-7 wiring; Sparky's PC-7; Lina's PC-3b test; my `pcs.yaml`, overlay and schema; and the stage-2 PRs.
+5. **A new owed act 6: the one-time check of 25 tags with Peter's read token** (fork 2 (a)). The ballot's drafter note says its result is recorded here, but #907 has no item for it. Done when Ada appends a dated result line (matched or mismatched, per tag) and Peter confirms the token is revoked.
+6. **A new owed act 7: who writes the records** (the standing record's last bullet is wrong).
+   - Records and `expected.tsv` rows land in up to three PRs per release, with different authors: the release PR (pre-S records and rows), a re-cut release PR, and the step-6 PR.
+   - Rule 8 gives a grant one fixing PR, so "one grant per release" does not hold.
+   - Thurgood brings Peter the choice before the first release whose S meets activation: one grant per PR, or a standing append-only scope for `tests/upgrade-rehearsal/records/**` and `expected.tsv`, by its own ballot. **The second is the class option.**
+7. `**Consulted**:` should cite this read.
+
+## #908: my two grants
+
+Rule 8 grants "exactly those paths". Both of my grants list `tests/upgrade-rehearsal/**`, so the prose exclusions (records, fixtures, `pc-7`) bind nothing, and the two grants are identical. **Replace the lists:**
+
+- **Stage 1**: `tests/upgrade-rehearsal/README.md`, `tests/upgrade-rehearsal/pcs.yaml`, `tests/upgrade-rehearsal/expected.tsv`, `tests/upgrade-rehearsal/overlay/**`, `tests/upgrade-rehearsal/schema/**`.
+  - `expected.tsv` holds only its header at this stage. Its rows come at release, under item 6 of #907 above.
+  - Drop "and its first rows".
+- **Stage 2**: `tests/upgrade-rehearsal/fixtures/test01/**`, `tests/upgrade-rehearsal/fixtures/injected/**`, `tests/upgrade-rehearsal/pcs.yaml`.
+  - "Exactly the list Peter confirmed" becomes "the 827 confirmed files, plus the written `.npmrc` (the pin line only) and `SANITIZED.md`: 829 files". As written, those two files would be a finding.
+  - Drop `expected.tsv` from this grant.
+- **Both**: the `**Consulted**:` lines drop "Sparky's PC-7 path lies inside this path".
+- **For Ada's grant**: control fixtures go under her path or are made at run time. None goes under mine, except PC-7's.
+
+**Final position**: #909 is fine to proceed with Fact 1's design-side fix, F-A to F-C, and Q-1 to Q-4 as above. #907 and #908 should be merged only with the changes listed.
+<!-- END SPLICE leonardo-upgrade-leg-r1.md -->
+
+### `stacy-upgrade-leg-r1.md` (sha256 `3b7c2205da8df8e157586cc71e14eda1923c2dfc39d89e1aa49bc3e76392523d`)
+
+<!-- BEGIN SPLICE stacy-upgrade-leg-r1.md -->
+#### [STACY R1] — upgrade leg: #909 § 7 Q-1 and Q-4, verifiability of #909 and #907, the census lines, Fact 1
+
+**Read at**: base `3f44ea527`; #909 `2f75912f3`, #907 `57c42d61a`; design R2. Read only. Under the mirror clause I say what can't be decided and why. I don't supply replacement text.
+
+**Q-1 (P-α or P-β).** P-α leaves the record of the tagged S outside git from phase 1 until the step-6 PR merges, which is after publish. A copy that is lost or differs then surfaces at phase 2, when nothing can be fixed. Under P-β, git holds the record (`<path>@<sha>`) before I read it, and that is the line I asked for at pre-draft. It also needs no charter edit. The 5.1-tally handover is a precedent for P-α (VERIFIED, 16.3.0 pass L52/L61), but it covers a few lines, not a record set with raw logs. P-β costs Peter an extra merge before every tag, and § 7 says that cost is his to accept. **Final position: P-β on verifiability; the pick goes to Peter as his cost.** Under either option, see V-4 for the write grants.
+
+**Q-4 (item 8's reach).** (ii) **Yes.** Changing a control to `uncontrolled` is a field diff in `pcs.yaml`, so git can decide it, and it can arm the gate under Fact 1's fix. Item 8 also misses a class Thurgood didn't list: (iii) a `gates: yes → never` flip, which keeps the row in the applicable set and stops it blocking (UNVERIFIED that the schema will spell it so; R2 § 3 has a "Gates?" column). (i) **Not as a "narrows" test.** Nobody can decide from git that a change to the mode function narrows the gate. Keyed on its file path, the rule would catch every bug fix. My phase-1 "mode recomputed" will recompute from site D item 4's text, not by re-running the driver, so a narrowed function surfaces as a discrepancy routed to Peter. **Final position: (ii) and (iii) in; (i) out of item 8, caught at phase 1. Residual: only at release time, after the change merged.**
+
+**Fact 1.** VERIFIED: R2 § 3 sets PC-7b to `uncontrolled`, and § 5, § 8 and site D item 4 require every control to read `failed-as-expected`. As written, the gate never arms. The control field has three values, so the completeness definition must say how `uncontrolled` counts, whatever Sparky finds for PC-7b. The coupling: if completeness tolerates `uncontrolled`, then setting it has to be a narrowing that needs Peter's words (Q-4 (ii)). Otherwise an owner can arm the gate by editing the file. **Final position: the definition side changes (Leonardo's text), and Q-4 (ii) goes with it. A real PC-7b control from Sparky is welcome, but it doesn't close the class.**
+
+**Census, `release-publish.ts` line: wrong ground, effect probably right.** Ground (1) is "the instrument does not exist at `<sha>`". The registered instrument is `release-publish.ts`, under the commit-held scope's `checks[]`, and it exists at `3f44ea527` (VERIFIED). `driver.ts` is on no register row. The ground that fits is the owner's own field (classification-map L929, last sentence): "A decision added later is on the NOT-none side unless its input is … the release tarball, which is not kept (A11)". The wiring's refusal reads the driver's verdict on the 5.1 tarball, so it falls on the `none` side, which is ground (2). Placing it there is Ada's word to give, not mine. What stays open: if the wiring changes when `runRelease` runs any existing clone-reading decision (C2 needs publish mode not to run the leg), then the wiring PR is an in-scope item on those decisions and waits on their mode. Only that PR's diff can show it. **Final position: re-ground on (2) with Ada's placement in her R1, and it needs no Peter. If it stays on (1), I dispute it, and under the README it goes to Peter.**
+**Census, governance-examples line: VALID, reproduced.** I ran a `git archive` of `3f44ea527` in a scratch repo with `node_modules` linked (lockfile `cmp`-equal) and built it (exit 0). `--census` gives sha256 `0e3af163…73a7` as committed and the same with the site G diff applied (`git apply` clean); `diff` is empty, `release-management-system.md 0:0:0`, and the guard exits 0 both ways. I didn't run the two other not-in-scope lines; I agree with the in-scope call on reading.
+
+**Verifiability, #909** (bound 1: can it be decided from git and the record without asking?)
+- V-1 **The record path collides.** The path is keyed `S-<short-sha>`, items 10 and C1 say "never overwritten", and every attempt keeps its record. A second 5.1 run on an unchanged S (an environment red) has nowhere to go.
+- V-2 **"every earlier S attempt, each with its record"** (C1, E) can't be enumerated. An attempt that wrote no committed record leaves no trace in git, so a missing one reads as no attempt.
+- V-3 **Undefined terms.** Item 4's "ran it completely", which decides whether a single check blocks, is undefined: all its sub-checks? its control `failed-as-expected`? Also undecided: whether a refused attempt's `role: S` record can arm the gate, or only the tagged S's record.
+- V-4 **Grants don't match the PRs.** Records land in the release PR (pre-S), a re-cut PR, and the step-6 PR or a record-only PR. Under rule 8 a grant covers one fixing PR (VERIFIED, README L17), and #907's standing record plans one grant per release. Those PR authors also aren't Leonardo.
+- V-5 **My line lacks control states.** The phase-1 line carries `<p/f/k/n>` but no count of `broken-check` or `uncontrolled` controls. Thurgood's residual 1 makes the controls the only guard, so my read needs those counts on the line.
+- Sites A, F and G and items 1, 6, 7, 9 and 11 can be decided as written. Item 11 is the sentence I asked for.
+
+**Verifiability, #907 end event.** As written, no item is decidable.
+- E-1 Item 1: `git log -- ballots/$B.md` never shows the application commit, because application PRs don't touch the ballot file (VERIFIED: #889 and #887). The commit has to be found from the site pointers in RELEASE-FLOW.
+- E-2 Item 2 reads `.applicable` from the record, which is what the run wrote. Site D item 3 forbids that: the referent is `pcs.yaml` at the tested commit. It never checks that each leg, sub-leg and platform is present, or that the mode was `report-only`. Its `all(...)` passes on an empty list (VERIFIED, `jq -n '[]|all(.=="x")'` → true), so a renamed field gives a silent COMPLETE. Fact 1 also applies, and native `not-run` entries may break `counts["not-run"]==0`.
+- E-3 Item 3: `jq -e '.armed'` exits 0 on the string `"no"` (VERIFIED). R2 § 6's field list has no `armed` field. The check also reads the record's own claim, not a recomputation.
+- E-4 Item 4: `grep -vc '^#'` counts a header line and blank lines as rows.
+- E-5 The clause "the template wins, a dated line replaces the command" needs one condition: the replacement must be shown to fail on a planted incomplete record before anyone relies on it.
+
+**Not re-verified**: the other two census lines (by run); `pcs.yaml` and the schema (they don't exist yet).
+<!-- END SPLICE stacy-upgrade-leg-r1.md -->
+
+### `ada-upgrade-leg-r1.md` (sha256 `4399fbd5b40e94e9c8d3666c9735a4b2495bce6f264ba0470f95576fbd49a63e`)
+
+<!-- BEGIN SPLICE ada-upgrade-leg-r1.md -->
+# Ada: the upgrade leg's R1 round (read only)
+
+**Seat**: Ada. **Read at**: `origin/main` `3f44ea527`; #909 at `2f75912f3`, #908 at `12d3c35a4`, #906 at `a9f69e56c`; design R2; my `ada-upgrade-leg-asks.md`. I wrote only this file (2026-12-27, `date -u` 01:48Z).
+
+## Q-2: does a red at the pre-S run (site B) stop nothing?
+- **Yes. That is R2 § 4's intent.** R2 § 4 refuses only at 5.1, and pre-S runs exist to find reds and stale rows early. VERIFIED by reading.
+- **The wiring needs one rule from git**, so that nobody has to assert the role:
+  - `role: S` when the target is an ancestor of `origin/main` and tag `v<version>` does not exist;
+  - `role: pre-S` when the target is not on `origin/main` (step 2 already allows that, with a warning: RELEASE-FLOW L132, VERIFIED);
+  - otherwise the leg does not run, and a line says so.
+- At pre-S, the dry run's exit never depends on the leg. A driver crash is recorded as `not-run`, with its reason.
+- **Final position**: site B is right. I ask Thurgood for one sentence in site D that names the role rule, so that Stacy can check a record's role from git.
+
+## Q-3: does the leg run at 5.1 only (site C2)?
+- **Intent: yes.** A refusal at 5.3 would come after the tag is pushed.
+- **The wiring can keep publish mode from running it.** VERIFIED: `BuildArgs` is `'dry-run' | 'publish'` (`release-publish.ts` L96–102), and `runRelease` branches on `args.mode` (L353).
+  - The call goes in the dry-run path, after pack-assert and the publish-path floor.
+  - A unit test, run through `deps`, shows that publish and census modes never call the driver.
+- **Class option** (Stacy's and Thurgood's to place; not mine): the leg record carries the 5.1 sha1, and 6b records the published sha1. One phase-2 field, `5.3 sha1 equal | differs`, would replace the fixed disclaimer with a fact computed at each release. Cost: one field.
+- **Final position**: C2 is right, and the wiring will exclude 5.3, pinned by a test.
+
+## Fact for site D items 4, 6 and 9 (VERIFIED)
+- **The 5.1 clone is depth 1** (`git fetch -q --depth 1`, L401). These all need full history and tags:
+  - the tag rules: `firedState` walks first-parent history;
+  - the `baseline`-basis check;
+  - the check that a waiver's commit is an ancestor of S;
+  - stage 2's registry, built from the `v11`–`v12` tags.
+
+  `compareRepo` refuses a shallow clone; `makeRecordLookup` does not check.
+- **So the driver reads git by SHA from the operator's checkout:**
+  - it refuses if that repo is shallow;
+  - it requires that repo's S to equal the clone's HEAD;
+  - it records the ref state it read: the `origin/main` sha and an `ls-remote --tags` hash.
+
+  No site text changes.
+- **Site D item 4 repeats Fact 1** ("every control reads `failed-as-expected`"). The mode function is mine, and I can't write it until Leonardo picks a side.
+
+## #908: my two grants
+- **The paths are right. One defect.** The discipline clause requires the fixing PR's diff to be "a subset of the list … apart from the records the owner already owns". The stage-1 PR carries the wiring (`scripts/release-publish.ts`, my standing scope). As written, that clause fails it.
+  - **Fix**: add "apart from paths in the grantee's standing write scope, each named in the PR body", or list `scripts/release-publish.ts`.
+- **Stage 1 in one PR: yes, and no new instrument is needed.** Rule 8 gives the grant to "the fixing PR's branch … until that PR merges". The unit branch can run across 4.5–6 sessions, with `--subtask` checkpoints.
+- **Order**:
+  1. #906 merges first, so the ten-line copy never exists.
+  2. The `offered:` line and the catalog export (below), in their own PR under my standing scope. Lina reviews it. It ships to adopters and needs a CHANGELOG line.
+  3. The stage-1 PR, with the driver and the wiring together. The wiring must not land after `driver.ts`: once `driver.ts` and `pcs.yaml` are both on `main`, site B binds the next step-2 dry run.
+- **The PR order is free between mine and Leonardo's `pcs.yaml` PR.** Whichever merges second pastes a report-only dry run of its head.
+- **If review wants a split**, the instrument already exists: successor grants, filed by Thurgood. Each costs one record PR that Peter merges.
+- **Final position**: stage 1 in one PR, and stage 2 likewise, once the subset clause is fixed.
+
+## `SYNC_COMPLETE_ALL_CLEAR` (VERIFIED)
+- **Where it is**: a module-local constant at `index.ts` L838, built from `ALL_CLEAR_MESSAGE` (exported at `Reporter.ts` L50). Copying that formula into the driver would bring back the duplicated-derivation drift.
+- **Plan**:
+  - Move it into `Reporter.ts`, the catalog, as an export that `index.ts` imports. The output does not change, and `sync`'s golden tests pin it. It rides in the `offered:` PR.
+  - The driver loads both constants from the candidate's installed `dist/cli/sync/Reporter.js` by absolute path. The file ships (`dist/**/*.js`), and an absolute file path bypasses `exports`, the same way `consumer.ts` L435 loads `loadConfig`.
+  - If the export is missing, PC-3a and PC-3b read `not-run`, with that reason. The driver never falls back to a literal.
+- **Final position**: export it from the catalog, in the `offered:` PR.
+
+## #906: does `makeRecordLookup`'s signature serve the driver?
+- **It serves S as it stands**: at 5.1, `base = { kind: 'none' }` and `ground = S`. VERIFIED: the lookup reads only `base.kind` and `base.sha`.
+- **Pre-S fits badly.** There, the merge base should be `readable`, so that a re-rule in the release PR stops a lapse, as the harness reads it. But `BaseState`'s readable arm requires five fields only the harness uses (`lists`, `pins`, `protectedSet`, `changedPaths`, `recordText`). The driver would have to fabricate them or cast.
+- **Ask**: type the parameter as `{ kind: 'none' } | { kind: 'unreadable' } | { kind: 'readable'; sha: string }`. `BaseState` stays assignable, and `compareRepo`'s call does not change.
+- **Final position**: merge #906 with that narrower type. Without it, it still works, with a cast at pre-S.
+
+## The census line (asked by the ballot § 8; Stacy reads it)
+- **Right for the ballot.** The ballot changes no decision of `release-publish.ts`.
+- **The wiring PR adds a decision**: refusing on the leg's verdict. That verdict mixes live input (registry installs) with commit-held input (the mode, `expected.tsv`, the tag rules).
+- I'll write its census line in that PR, with a `--census` mode for the driver's commit-held parts (UNVERIFIED cost, about 0.25).
+- **Final position**: Thurgood's exempt line is right; the census is owed at the wiring PR.
+
+## Counter-argument, after fold-back
+- **The objection**: one stage-1 PR spanning 5–7 sessions is a large diff to review.
+- **Folded in**: it cannot gate before stage 2's first complete run, so it gets at least one report-only release first.
+- **What survives**: a report-only release does not test the mode function itself. The record states a mode, and nothing re-derives it until arming. Phase 1's "mode recomputed" has to be a real recomputation from the named records, not a read of the field. That is Stacy's line to hold.
+<!-- END SPLICE ada-upgrade-leg-r1.md -->
+
+### `lina-upgrade-leg-r1.md` (sha256 `a3c86eb344c427555ede5c4863db1c2de440c9752d394a8ffa337fb75a81e3c9`)
+
+<!-- BEGIN SPLICE lina-upgrade-leg-r1.md -->
+# Lina: upgrade leg R1 (Q-5; sync and Migration in #909's sites)
+
+Read only. Read at `origin/main` `3f44ea527`'s tree (working checkout) plus tags `v11.2.1`, #909's ballot at `2f75912f3`, R2 §§ 2.4, 2.5, 9 and the PC-12 row. V = verified in code or tags; U = unverified.
+
+## Q-5, part 1: PC-12a–j as R2 writes them
+
+R2's PC-12 row carries my ten assertions, with Ada's correction to 4, as I wrote them in the pre-draft. Two things in R2's wording I would change, neither touching a ballot site:
+
+1. **PC-12b and PC-12h depend on the version list, not only on a token.** V: `Migration.ts` L416 lists versions with `npm view @3fn/core versions --json`; if it returns nothing, the range is empty, nothing is fetched, and every unmatched file is `cannot-tell`. V: if the oldest listed version is newer than the floor `11.0.0` (L424), forks also become `cannot-tell`, never `modified`. So S-auth must serve a version list that **includes 11.0.0 and every version up to the installed one**, and the tarballs for them. R2 § 2.5 step 0 says "own npm cache"; a cache alone does not answer `npm view`. Ada's git-tag registry would (V: tags `v11.0.0`, `v11.2.0`, `v11.2.1`, `v11.3.0` … exist; `v11.1.0` does not, which is harmless, since the floor is a lower bound and the list need not be dense). Please state in `pcs.yaml` that PC-12b/h are **not-run, not pass,** if the list or a tarball fetch fails (`fetchLog`/`failed` is in the assessment), so a registry failure cannot read as a clean S-auth.
+2. **PC-12i (`core/` warning before and after)** is a log line from the component-index load, not from `sync`. The check needs to name the command whose output carries it (the MCP probe or the build), or it will grep the wrong stream. U: which command prints it; Ada's driver has to pick one and PC-12i should say so.
+
+Final position: PC-12a–j stand as R2 writes them with those two clarifications. No ballot site depends on them.
+
+## Q-5, part 2: the injected pre-104 copy (R2 § 2.4)
+
+R2's boundary is right (V): `v11.2.1`'s `init.ts` never mentions `rewriteBuildImports`, so `loadTransform` returns the **identity** for it (L173–L199), and its components import `../../../build/tokens` (V: `Avatar-Base/avatar.tokens.ts` L21). So an untransformed copy from `v11.2.1` hashes as `unmodified` against `11.2.1` and is removed under `--migrate-components`. That is the pre-104 side of PC-12h. Requirements for the injection to prove anything:
+
+- **Pick a component whose `.ts` files contain a build import**, and so differ between the identity form and the transformed form. `Avatar-Base` does (V). A component with no build import would pass on both sides and prove nothing.
+- **Pick a name that test01 does not already hold under `core/`**, or the injection overwrites a real copy and the record stops being "the real snapshot, plus one". U: test01's name list; the intake compares against `git ls-tree v11.2.1 src/components/core/`.
+- **Copy all of the component's files** from the tag, `__tests__` excluded (L228 skips it), or the verdict is `modified` with deleted files rather than `unmodified`.
+- **Expected result**: `unmodified`, `matchedVersion` 11.2.1, removed by the flag. It matches at 11.2.1 even though 11.3.0–11.8.x have an unknown transform, because a match beats a poisoned version (L497 order). If it comes back `cannot-tell`, that is the registry-list failure above, not a migration fault.
+- **R2 § 2.4's last sentence is only half right.** It says the injection "matches no public version" and so exercises `cannot-tell`. V: this one matches `11.2.1`, so it exercises the **unmodified** path, on the identity branch. To exercise `cannot-tell` on S-auth you need a second injection, a copy edited by one byte from a version in 11.3.0–11.8.x (unknown transform, so it can never be called modified or unmodified there) or a copy unlisted by any version. I would not add it unless Leonardo wants that path covered in S-auth; S-noauth already covers `cannot-tell` for every copy. Correct the sentence either way.
+
+Final position: the injection is sound as R2 designs it, with the four conditions above and the sentence corrected. Cost: about an hour inside Leonardo's 0.75–1 session estimate.
+
+## Anything in #909's sites that touches `sync` or Migration
+
+V: no site changes `sync` or Migration behaviour. Two touch points only:
+
+- **The `offered:` catalog erratum** (the ballot's L175) waits for Ada's `sync` change; I own the closing lines it would sit beside. Until it lands, R2 step 4 cannot read an `offered:` line; the driver falls back to my pre-draft's closed allow-list against the report's prose. State that fallback in the ballot, or step 4 reads as depending on a line that does not exist yet. U: whether that is already in the ballot's text.
+- **PC-3's two closing strings** are mine to confirm: `ALL_CLEAR_MESSAGE` (`Reporter.ts` L50) and `SYNC_COMPLETE_ALL_CLEAR` (`index.ts` L838, not exported; Ada's question). A grep for the first string matches both, since the second contains the first as a suffix. Nothing in the ballot restates either string.
+
+Final position: no site reads differently once my read is settled, subject to the `offered:` fallback sentence above. Q-5 is answered for Lina.
+
+## Counter-argument, folded
+
+**Counter**: asking the leg to prove the pre-104 side with a hand-injected copy tests my assertion, not an adopter state; no pre-123 adopter holds a pre-104 copy, since test01's first commit is after the boundary.
+**Folded**: the injection is recorded as `injected` and its PC-12h result is named as coming from it (R2 § 2.4).
+**Surviving**: it tests that Migration still handles a state nobody now holds, at a session's cost, in a leg whose purpose is real adopters. Cutting PC-12h's pre-104 half and writing "pre-104 side not covered, no adopter holds it" is defensible. That is a fork for Peter/Leonardo; I lean to keep it, because the code path is cheap to break and the leg is the only thing that would notice.
+<!-- END SPLICE lina-upgrade-leg-r1.md -->
+
+### `sparky-upgrade-leg-r1.md` (sha256 `b2ade3fa1c7f1397ed840db09d3aa50c93b0295d6eb6b52b278a2f77bea330e7`)
+
+<!-- BEGIN SPLICE sparky-upgrade-leg-r1.md -->
+# Sparky: upgrade leg R1 (Q-5 web half, Fact 2, Fact 1)
+
+Read: brief, #909 § 7, R2 §§ 2.3, 3, 9, 10. Code at origin/main.
+
+## Q-5, the overlay's tags: one real problem
+- VERIFIED: the package registers `button-cta` behind a guard (`ButtonCTA.web.ts` L688-689). The guard is on that tag name only.
+- VERIFIED: R2 § 9 sets fork A's tag to `lendly-cta`.
+- **Consequence (reasoning)**: a fork registering `lendly-cta` never collides with the package's `button-cta`. PC-7a's order check and its flipped-order control would then pass or flip vacuously, because the package could not "win" a tag it never defines. F-7's failure is the same tag name defined twice, the fork first. Fork A must define `button-cta` itself (it is a copy of the prior release's source, so it already does, unchanged), as test01's real forks do. That is a name collision by design, which is what PC-7 exists to test.
+- Fork B `lendly-badge` (an adopter's own component, no package tag of that name) is right as it is. It exercises "yours" and not PC-7. `overlay-manifest.json` should list `button-cta` for fork A and `lendly-badge` for fork B, with a field saying which tags collide with the package. PC-7 reads the colliding ones only.
+- Fix owner: Leonardo (overlay). Cost: none, it is a naming change before the overlay is written.
+- Layout: no preference beyond R2. One thing I need: the fork's module must be importable without side effects other than its own define, so the test controls import order.
+- Bundle step: esbuild of a page script importing fork A, then `@3fn/core`. Right. One caveat, UNVERIFIED: esbuild preserves import order for side-effect imports, but a `sideEffects: false` field on the package could let it drop or reorder the package import. PC-7c would catch that, which is the point of running it. The planted flipped-order bundle for PC-7c's control comes from the same esbuild config with the import lines swapped; I build it in the test, not Leonardo in the overlay.
+- Does any #909 site read differently once settled? No. No site names tags. The only change is in R2 § 9 and the manifest.
+
+## Fact 2, my path
+`tests/upgrade-rehearsal/pc-7/**` is acceptable. It holds the jest test, the planted flipped-order and unguarded-stub fixtures, and the control cases. Boundaries: Leonardo owns `overlay/` (I only read the manifest); Ada's driver copies the test file from `pc-7/` into the consumer (R2 step 8) and records `assertionsRan`. I need Ada's step hook and her copy-source path stated in her grant. One fixing PR is enough, about 0.75 to 1.25 sessions.
+
+## Fact 1, can PC-7b have a control that must fail?
+Yes, if the control targets the check's detector rather than the candidate. Plant a small unguarded module in `pc-7/` that calls `customElements.define('button-cta', Stub)` unconditionally, import it after the fork, and assert that the check reports the `NotSupportedError`. That control must fail as the check, so it is `failed-as-expected`. If it throws nothing, the detector is broken (`broken-check`).
+- UNVERIFIED: that jsdom throws `NotSupportedError` on a double define. I expect it does (it implements the registry's duplicate-name check), but I have not run it; I will confirm it first thing, and if it does not, PC-7b stays `uncontrolled`.
+- What it does not prove: that the real candidate lacks or keeps the guard. A real unguarded candidate cannot be produced, which is R2's "a throw needs a candidate without the guard". The control proves the detector can see the failure, and no more. The record should say so.
+- This removes the contradiction on the control side: PC-7b becomes `failed-as-expected` and § 8's end-event `jq` passes as written. The other route (exempting PC-7b from the end event) works too. Which side changes is Leonardo's call. I would take mine, since it keeps a real control instead of a named exception.
+
+## Counter-argument
+A planted stub tests my own test's wiring, not the product. If the end event only needs the word "controlled", a stub control is weaker than an honest `uncontrolled` with a reason. What survives: the stub shows the detector works, so a PC-7b that never throws is a result with a meaning. But it adds a fixture to keep. Cheap, but not free. A fork for Leonardo and Stacy, not mine to pick.
+
+**Final position**: Q-5: no site changes, but fork A must register `button-cta`, not `lendly-cta`, or PC-7 is vacuous; `lendly-badge` is fine. Fact 2: `tests/upgrade-rehearsal/pc-7/**` is right. Fact 1: yes, PC-7b can carry a planted unguarded-stub control that must fail, pending my first-run check that jsdom throws; the alternative (exempt PC-7b) is Leonardo's and Stacy's call.
+<!-- END SPLICE sparky-upgrade-leg-r1.md -->
+
+### `kenya-upgrade-leg-r1.md` (sha256 `c2982812b0986be344192d35c0ba8a9ec43ba76e0d89d0d86d69315fbba31685`)
+
+<!-- BEGIN SPLICE kenya-upgrade-leg-r1.md -->
+# Kenya, upgrade leg R1 (iOS lane)
+
+**Seat**: Kenya. Read only; nothing written but this file.
+
+## Q-6: the native join rule (R2 § 4; ballot site D item 2)
+
+Rule as drafted: iOS joins "at the first release after its first green on Spec 132's D4 fixture app", until then `not-run (no native claim)`, outside the applicable set.
+
+**Position: accept the rule's shape, with two amendments to the wording.**
+
+1. **Outside the applicable set is right.** VERIFIED: nothing iOS-side can run the leg today. The D4 app is not built (132 is at design-outline; `design-outline.md` L51-53 say Q12/Q13 and the range numbers are provisional until it builds). So `not-run (no native claim)` is the true state, and it must never block web or package.
+2. **"First green on D4" is under-defined (amend).** D4 is a fixture app build and a render lane. Its first green says the app compiles and renders. It does not say an *upgrade* of an iOS consumer works. What the upgrade leg would test on iOS is whether a consumer's pinned `DesignerPunk` Swift module/manifest, regenerated by `npx designerpunk generate`, still compiles after the candidate's upgrade sequence. That is a different check from D4's. Wording: "joins at the first release after its first green on a Spec 132 D4 run **that built the fixture app from a generate run of a released tarball**" (or the equivalent: the D4 green must be on the generate path the leg exercises). If Leonardo and Ada judge D4's green already covers that, I accept the shorter text; I cannot confirm that from the outline. UNVERIFIED.
+3. **Who writes the PC list for iOS is unnamed (amend).** `pcs.yaml` rows applicable to `ios` need an owner at join time. Name it: Kenya authors the iOS rows, Leonardo owns the file. Otherwise the join release arrives with no applicable checks and the "complete" test passes vacuously.
+4. **Runner constraint.** An iOS leg needs a macOS runner and the pinned Xcode from `harness/pins.yaml`. Any iOS row in the leg takes that pin; it must not carry its own. Say so at the join, and say the leg does not move `harness/pins.yaml`'s `ios:` section (my repair-only grant).
+
+**Counter-argument to my own position.** Keeping iOS out until D4 is green could mean the first iOS upgrade regression ships unseen, because D4 is green only on a fresh app. Residual (survives): yes, the first iOS-adopter upgrade after 132 lands is exposed for at least one release. Cheaper than a leg that cannot run, but it is a real window; the ballot should name it, not call it "no claim" silently. **Final position: Q-6 accept with amendments 2-4; amendment 2 is a fork for Leonardo/Ada (shorter or longer join condition), not mine to pick.**
+
+## #906: `compare.ts` `makeRecordLookup` (charter review)
+
+- Charter: `compare.ts` is Thurgood's; I review changes outside Kotlin-named declarations. `GitReader` and `makeRecordLookup` are not Kotlin-named, so this is mine to read.
+- VERIFIED from `gh pr diff 906`: the body of the lookup moves verbatim from `compareRepo` into an exported function (`record` was a closure over `git`, `headSha`, `base`, `ground`; all four now parameters); `compareRepo` calls `makeRecordLookup(git, headSha, base, ground)` in its place; `GitReader` gains `export`. The removed and added bodies match line for line (`rootText`, `ruledInDiff`, `firedState`, cache, archive/missing branches).
+- **No behaviour change for the iOS lane. Final position: no objection.** The iOS lane reaches `compare.ts` through `SwiftParseInput` and the tag rules; both go through the same `record` function, still built once per `compareRepo` call with the same arguments and cache lifetime. `parse-swift.ts` and `probe-swift.ts` are not touched.
+- UNVERIFIED: I did not run the suite. The three new tests cover each `where` state and the cache; the third asserts agreement with `compareRepo` on an archived tag, on the iOS tokens context, which is the case I care about. I would want the CI run of the iOS contexts at the PR head cited, since a refactor of shared code is exactly where "every iOS context green" should be on the record.
+- Minor: exporting `GitReader` widens the surface for the upgrade driver beyond the lookup. Not an iOS concern; Ada's call.
+
+## Not asked, noted
+
+- Fact 1 (R2's end-event contradiction on PC-7b): web/package; outside my lane, no view.
+<!-- END SPLICE kenya-upgrade-leg-r1.md -->
+
+### `data-upgrade-leg-r1.md` (sha256 `79a28e8429b76b0913396c7c0e63c8ce681b3a0505dc2ebc1291f186664e9109`)
+
+<!-- BEGIN SPLICE data-upgrade-leg-r1.md -->
+# Data, upgrade leg R1 (Android lane)
+
+Read: #909 § 7 Q-6 and site D item 2; R2 § 4; #906's diff at `a9f69e56c` against base `3f44ea527`. Read only; nothing written elsewhere.
+
+## Q-6: the native join rule for Android
+
+The rule: "a native platform joins at the first release after its first green on Spec 132's D4 fixture app", otherwise `not-run (no native claim)`, and native stays outside the applicable set.
+
+- **I accept the rule for Android, with one point to make exact.** The "outside the applicable set" half is what protects web and package, and it is the half I care about. I can live with the join half.
+- **UNVERIFIED**: whether a D4 fixture app has a green on Android today. I did not check Spec 132's state, and I won't assume one.
+- **Ambiguity I need closed before the rule is law**: "its first green on the D4 fixture app" does not say which green counts. It could be the `harness-android-*` required checks, which I own and which are not an upgrade test. It could be a D4 build from a pre-123 consumer upgraded in place. Only the second says anything about an upgrade. If the first is meant, Android would join the gate by a green that never exercised the upgrade path. I read R2 as meaning the D4 app's own green, and the ballot text should say "the D4 fixture app's first green on Android" and name the check or record that carries it, so the join is decidable from git (Stacy's bound 1).
+- **Who sets the join**: the join is a fact I report, not a decision I take. I propose that it is recorded in the same `expected.tsv`/record vocabulary as the per-check baseline (the platform's first complete report-only `S` record), so my part is to supply the D4 green and the lane owner (me) does not edit the mode function.
+- **Android-specific cost to name**: the first Android baseline needs a JDK, the Gradle resolve and the pinned `compileSdk`/`minSdk` from `harness/pins.yaml`. An environment-only red here (runner image, JDK, registry host) is mine to repair under the native-lane-ownership ballot, and it would show up in the leg as `not-run`. Once Android is applicable, a `not-run` blocks 5.1, so an infra red in my lane would refuse a tag with no PR author at fault. That is the cost of joining. I would ask that the ballot say a `not-run` from an infra cause on a native platform follows the same refusal as any other, so nobody expects a quiet exemption.
+- **Counter-argument**: the cleaner position is that Android never joins until Peter says so, because a gate that an environment-only red can close is a poor gate. The surviving residual is that a later release is the cheapest moment to learn this, in report-only mode, before arming for that platform. The per-check baseline rule (R2 § 5) already makes the first release on a platform report-only, so the risk is bounded.
+
+**Final position (Q-6)**: no objection to the rule. Change the join text to name the D4 green's carrier (check name or record) and say an infra-caused `not-run` on a native platform refuses 5.1 like any other.
+
+## #906: charter review of the `compare.ts` change
+
+- **VERIFIED by reading the diff**: the change hoists the `record` closure out of `compareRepo` into `makeRecordLookup(git, headSha, base, ground)`, and `compareRepo` calls it once at the same point with the same four values. The body is moved without edits. The cache stays per call, and `compareRepo` builds one lookup, so cache scope is the same. The only other change is `class GitReader` becoming `export class GitReader`. Behaviour is unchanged.
+- **VERIFIED for my lane**: `scripts/harness/parse-kotlin.ts` imports only `KOTLIN_COMPILE_TASKS`, `parseKey`, and types from `./compare`. `harness/android/lane.ts` imports types only. `probe-kotlin.ts` does not import it. None of these touches `GitReader`, the record lookup, or `compareRepo`. A new export cannot change them.
+- **Charter scope**: I review `compare.ts` outside Swift-named declarations. The two touched declarations are not Swift-named, so the review is mine, and I have no objection.
+- **UNVERIFIED**: I did not run the test suite; the three added tests read as correct against the code. `firedState` is already exported with a `GitReader` parameter, so exporting the class only closes an existing gap.
+- **One note, not a blocker**: `makeRecordLookup` takes `BaseState`, which is exported (L561). Fine.
+
+**Final position (#906)**: no behaviour change for the Android lane; no objection.
+<!-- END SPLICE data-upgrade-leg-r1.md -->
+
+### `leonardo-upgrade-leg-r1-cross.md` (sha256 `9ebe80e8dddfa368affdacf5d1cf9783ceff179e6137d2d0cb81ac14b0c727bd`)
+
+<!-- BEGIN SPLICE leonardo-upgrade-leg-r1-cross.md -->
+# Leonardo: upgrade leg R1 cross-read (X-1, X-2)
+
+**Read**: every R1 answer (`stacy-`, `ada-`, `lina-`, `sparky-`, `kenya-`, `data-`, and mine), plus RELEASE-FLOW L139–L142 and L218–L226 at `3f44ea527`. Read only.
+
+## X-1: when the tagged S's record is committed
+
+**Stacy's point stands, and it changes my position.** Under P-α, the record set, raw logs included, sits outside git from 5.1 until after publish. A lost or altered copy is found only at phase 2. My printed sha256 binds the bytes, but it leaves them on one machine.
+
+**What I now propose, P-α′** (no extra merge, and in git before the read):
+1. Right after 5.1, the operator commits the leg's `role: S` record set to a branch, `records/upgrade-leg-<v>-S`, and **pushes it**.
+2. Phase 1 reads it from that pushed commit and cites it as `<path> blob <blob-sha>`.
+   - A blob sha is git's own content address, so it survives the step-6 squash.
+   - If GitHub has deleted the branch, the commit is still reachable through `refs/pull/<n>/head`, as long as a PR was opened from the branch.
+3. The set lands on `main` in the step-6 PR. Phase 2 checks `git rev-parse <merge>:<path>` against each cited blob sha.
+   - This keeps P-α's site E2, and site H (Stacy's charter clause).
+
+**What P-α′ fixes and what it leaves**:
+- It removes "outside git" and "lost before phase 2".
+- What survives against P-β: the record is not on `main`, and nobody has reviewed or merged it before the tag. If Stacy's bound needs a merged commit, not just a pushed one, P-α′ does not meet it.
+
+**Final position**: P-α′.
+- I **can live with P-β**. It is the stronger form of verifiability, and its only cost is Peter's extra merge before each tag.
+- If Stacy doesn't accept P-α′, the pick goes to Peter, with P-α′ and P-β side by side and each one's cost.
+
+## X-2: what "complete" means for a check with no control
+
+**Stacy's point stands, and it changes my position.** My rule ("no control, no gate") throws away a real `fail`. A control guards against a **false pass**. An uncontrolled check that fails is still evidence, and blocking on it is worth keeping. Her coupling closes the escape I was guarding against: setting `uncontrolled` needs Peter's words. So the definition changes. Sparky's stub control for PC-7b is still welcome, but it doesn't close the class.
+
+**One text, which I offer for both of us.** Stacy's mirror clause means the drafting is mine; the read is hers.
+
+- **Site D item 4**, from its second sentence: "It is armed at a release when the `role: S` record of an earlier release's tagged S (`v<V>^{}`), in that S's tree, is complete for both legs:
+  - Leg H, S-auth and S-noauth-pinned each have at least one gating check applicable on web and on package;
+  - on each of those, the checks that ran equal the applicable set, and none is `not-run`;
+  - each gating check's control reads `failed-as-expected`, or reads `uncontrolled` where that check's entry in `pcs.yaml` names no control;
+  - and the mode was `report-only`.
+
+  A refused attempt's record never arms the gate. It is one record, never a combination across releases. If Leg S is retired before such a record exists, complete means Leg H alone. Once armed, a check blocks on a platform only when such a record **ran it completely** there: every sub-check on every applicable leg, none `not-run`, its control as above." This also closes Stacy's V-3.
+- **Item 5**, add: "A gating check whose control reads `broken-check`, or reads `uncontrolled` where `pcs.yaml` names a control, counts as `not-run`."
+- **Item 8**, its list becomes: "removes a check, a sub-check, a leg, a sub-leg or a platform from the applicable set; removes the control that a check's entry in `pcs.yaml` names; changes a check from gating to non-gating; or retires Leg S".
+- **Mode-function changes stay out of item 8.** Site E's clause becomes: "the mode, recomputed from the records it names by § 'The upgrade leg' item 4's rule; never read from the record's own field, and never by running the driver". This is Ada's residual and Stacy's (i).
+- **#907's `check.js`** changes one predicate. A gating check passes when its control is `uncontrolled` and its `pcs.yaml` entry has no control, or when it reads `failed-as-expected`. `w.g&&x.control!=="failed-as-expected"` becomes `w.g&&x.control!==(w.n?"uncontrolled":"failed-as-expected")`, where `n:!c.control` is carried in `want`. The check also keeps only the tagged S's record (`git rev-parse v<V>^{}` equals `.S`).
+  - Per Stacy's E-5, the four planted cases are re-run before anyone relies on the check, with a fifth case added: an uncontrolled check with no control in `pcs.yaml` must still read complete.
+
+**Residual**: an uncontrolled check's `pass` proves nothing, and a complete record can now contain one. Peter's words gate each control's removal, and phase 1's line counts `uncontrolled` (Stacy's V-5), so this stays visible, not hidden.
+
+**Final position**: the joint text above.
+- I can live with Stacy's position as she stated it. This text is meant to be hers, put in words.
+- If she can't accept "a refused attempt's record never arms the gate", that clause can come out with no effect on anything else.
+<!-- END SPLICE leonardo-upgrade-leg-r1-cross.md -->
+
+### `stacy-upgrade-leg-r1-cross.md` (sha256 `53e58eb7b076215cc778f45c2cbf046b90b1a33c802d6a457272ed569f8dcb26`)
+
+<!-- BEGIN SPLICE stacy-upgrade-leg-r1-cross.md -->
+#### [STACY R1-cross] — upgrade leg, X-1 to X-5
+**Read**: all seven R1 answers. Read only. I wrote no ballot or record text. Where a text is asked for, I accept or reject the owner's text and name what it still fails to decide (mirror clause).
+
+*(Saved by the orchestrator, verbatim from Stacy's hand-back, on Peter's instruction received 2026-12-27T02:05:41Z: "Yes, save Stacy's text". The auto-mode classifier had denied Stacy's own write of this file.)*
+
+**X-1 (Q-1). Final position: P-α, with Leonardo's printed sha256. I can live with it, so this is not a split.** I'm moving for a reason that is new since my R1: the hash now comes from 5.1's own output line, so it is no longer a file someone hands over. My P-β case was that the evidence must last between 5.1 and step 6. The gate is the 5.1 refusal; the record's commit never was the gate. Conditions that keep it decidable:
+- (a) the printed line covers every file of the record set: `.json`, `.md` and the raw logs.
+- (b) sites E2 and H apply, so phase 2 compares the committed copy with the hash phase 1 named, and a mismatch is a finding routed to Peter.
+Residual, for the ballot's § 10: if the record is lost before step 6, nothing can recover it, because the tarball is not kept. The row then reads `not re-verified — record lost`.
+
+**X-2. Final position: Leonardo's text is the one text, and I accept it.** Under it, a check with no control does not gate. Making a control `uncontrolled` is therefore a move from gating to non-gating, which item 8, with his addition, makes need Peter's words. So an owner can no longer arm the gate by editing a file. I also accept his item 6 sentence and his site E clause, "by item 4's rule, not by running the driver". Ada's residual is mine to hold: my recompute will be independent of the driver, and `check.js` is a cross-check, not my referent.
+What the text still leaves undecided: a `pcs.yaml` entry with `gates: yes` and no control. Item 5 says it does not gate, but item 4 and `check.js` (through `w.g`) count it as gating, so the gate can never arm. That fails in the safe direction, but the two items disagree. The fix is one rule for that state, worded by Leonardo.
+
+**X-3. Final position: dispute withdrawn; it does not go to Peter.** Ada's answer is stronger than my ground (2), which would have exempted the decision for good. She gives the wiring PR its census line and a `--census` mode for the driver's commit-held parts. That makes ground (1) true in substance: the code that makes the decision is absent at `3f44ea527`. Two conditions:
+- (a) the census owed at the wiring PR gets a home with a trigger: a #907 owed act or the stage-1 row.
+- (b) Thurgood's clause "would pass through and not compute" is contradicted by Ada, since the wiring adds a decision. The wording is his to fix, and it does not change the ground.
+The commit-held scope's rule, "waits on the mode", still binds the wiring PR if it changes when `runRelease` runs an existing clone-reading decision.
+
+**X-4. I agree with F-A and F-B.** F-A is the same vacuous-truth class as my E-2. Leonardo's text closes my E-1, E-3 and the vacuous `all` in E-2. His four planted cases are not re-run by me. Still missing:
+- **V-1**: a second 5.1 run on the same S still collides on `S-<short-sha>`.
+- **V-2**: earlier S attempts still can't be enumerated from git.
+- **V-3**: per-check "ran it completely" is still undefined. It is also still undecided whether a refused attempt's `role: S` record can arm; `check.js` counts it.
+- **V-5**: F-B folds `broken-check` into `not-run`, so my phase-1 line needs a separate control count.
+- **E-2 residue**: `check.js` takes S from the record's own `.S`, not checked against the filename's short-sha or against `main`. It takes report-only from `.armed===false`, the record's own claim. Duplicate result keys collapse in the `Map`, so the last entry wins. A `retired[]` entry's record is not checked to resolve.
+- **E-4**: the `grep -vc '^#'` row count is unchanged.
+
+**X-5. Final position: a standing append-only scope is the right class answer for `records/**`, but not for `expected.tsv`.**
+- Append-only can be decided at each merge: added files only (`--diff-filter=A`), zero deletions, and paths under `records/<v>/` for the release's own `<v>`.
+- `expected.tsv` is the gate's exception list, not evidence; a row there narrows the gate. It stays under per-act grants, with items 6 and 7 read at phase 1.
+- For the class, the same scope should cover `tests/onboarding-trio/records/**`.
+Strongest counter-argument: append-only governs the shape of a write, not whether the record is true. A standing scope also removes Peter's grant merge, the one act that names who may write the evidence my audit reads. Only the S record has a hash bound to a log. Pre-S and refused-attempt records rest on their author alone. That is a residual, and the choice is Peter's, by its own ballot.
+I agree with Ada's #908 subset-clause fix, which names standing-scope paths in the PR body. It can be decided from the PR body and the charter.
+<!-- END SPLICE stacy-upgrade-leg-r1-cross.md -->
+
+### `ada-upgrade-leg-r1-cross.md` (sha256 `f182f88fdb397409df6ed748c73ed680aa363272efc5d176dc4680f0d72ecca0`)
+
+<!-- BEGIN SPLICE ada-upgrade-leg-r1-cross.md -->
+# Ada: upgrade leg R1 cross-read (X-1, X-3, X-4, X-5)
+
+**Seat**: Ada. I read all seven R1 answers, and checked `governance/classification-map.md` L929 at `3f44ea527`. Read only; I wrote only this file. **Labels**: VERIFIED (I read it), REASONING (my inference), UNVERIFIED (nobody checked).
+
+## X-1: P-α or P-β, from the driver's side
+- **Neither option changes the driver in substance.** The driver writes the same record set either way. Who commits that set, and when, is outside the driver.
+- **One thing I'll build under both options:**
+  - The driver writes a manifest listing each file of the record set with its sha256, raw logs included.
+  - 5.1's output prints `record <path> sha256 <manifest-hash>`, as Leonardo asks. Hashing only the `.json` would leave the logs unbound.
+  - Cost: about 0.1 session. X-5 below uses the same hash.
+- **Stacy's V-1 is mine, and it applies under both options.**
+  - The problem: `S-<short-sha>` collides when 5.1 runs again on the same S.
+  - The fix: `S-<short-sha>-<UTC yyyymmddThhmmssZ>`, which is never reused.
+- **Stacy's V-2 is not decidable from what the driver writes.** An attempt whose record nobody commits leaves nothing in git. Only the commit rules can close it.
+- **Final position**: no preference between P-α and P-β. I can live with either.
+
+## X-3: the census line
+- **I give the word, on ground (2).** The sentence is mine (L929, VERIFIED): "A decision added later is on the NOT-none side unless its input is state of the kind named first, or the release tarball, which is not kept (A11)".
+- **Why ground (2) holds**: the wiring adds one decision: refuse when the driver refuses. Its input is the driver's verdict on the 5.1 tarball, and that tarball is not kept. The verdict also depends on live registry reads. Both put the decision on the `none` side.
+- **Stacy's open point, made decidable**: the wiring PR moves no existing decision.
+  - The call is added in dry-run mode only, after pack-assert and the publish-path floor.
+  - A test shows that the `deps.run` transcript for publish and census modes is identical before and after the PR. The same holds for dry-run up to the new call.
+- **Correction to my R1**: I said a census was "owed at the wiring PR". More exactly:
+  - The wiring decision itself is `none`.
+  - What is owed is a register row, with a census mode, for the driver's own commit-held decisions: the mode function, `expected.tsv` matching, the tag rules and the basis rule. That row is filed at the driver PR. `driver.ts` is on no row today (Stacy).
+- **Final position**: re-ground Thurgood's line on (2).
+
+## X-4: F-A, F-B and Leonardo's replacement text
+- **I agree with F-A and F-B.** Leonardo's item 4 closes F-A: no leg × platform may be empty of gating checks. His item 5 closes F-B: a control that does not bite counts as `not-run`.
+- **"No control, no gate" also meets Stacy's coupling.** Setting a check to `uncontrolled` becomes a gating-to-non-gating flip. That flip is in item 8, so it needs Peter's words.
+- **What it still misses:**
+  1. **V-1**: the path collision. Fixed driver-side, as in X-1.
+  2. **V-2**: unenumerable attempts. Open.
+  3. **V-3 (a)**: "ran it completely", in the per-check blocking rule, is still undefined. Proposed: "every sub-check ran and not one is `not-run`, and its control reads `failed-as-expected`".
+  4. **V-3 (b)**: which earlier record can arm. Proposed: "the record of the S that release's tag names" (`git rev-parse v<v>^{commit}`). Otherwise a report-only S that was re-cut arms the gate.
+  5. **V-5**: the phase-1 line carries no counts of `broken-check` or `uncontrolled`. The driver will write those counts.
+  6. **E-4**: `expected.tsv`'s row count still counts the header and blank lines. Not addressed.
+  7. **E-5**: Leonardo ran his script on planted cases. The condition still has to be written for any later replacement of the command.
+  8. **A name mismatch (VERIFIED by reading)**: item 4 says `S-noauth-pinned`, while `check.js` and the phase-1 line say `S-noauth`. The driver writes one enum, so one spelling must win. I propose `S-noauth-pinned` in the data and the short form only on the line.
+  9. **Retirement in `check.js` (REASONING; I did not run it)**: `want` is built from `c.legs` and never filtered by `retired`. A retirement written `{leg: "S"}` matches neither `S-auth` nor `S-noauth`. His "Leg S retired → 0" case passes only if retirement also edits each check's `legs`. The rule for which it is should be stated.
+  10. **E-3, second half**: end-event item 3 still reads the record's own `armed`. Item 4's rule recomputes nothing there.
+- **I accept Leonardo's record field names** (`role`, `S`, `armed`, `modeInputs`, `results[]`). I add `attempt` (the timestamp) and `manifestSha256`.
+- **Final position**: take his item 4 and item 5 text, plus items 3, 4, 8 and 9 of the list above.
+
+## X-5: a standing append-only scope for records
+- **Yes for `tests/upgrade-rehearsal/records/**`, not for `expected.tsv`.**
+  - Records are never overwritten, so "added only" is mechanically checkable: under that path, every entry of `git diff --name-status` is `A`.
+  - `expected.tsv` is not append-only. Stale rows must be removed (fork 1), and adding or removing a row is the gate's narrowing surface. It stays under items 6 and 8, written by its owner.
+- **Strongest counter-argument: the scope that writes records is the scope that can arm the gate.** The mode arms from committed `role: S` records, so a fabricated "complete" record added under that scope arms it. Append-only limits edits. It does not stop a forged record, or a red one left out.
+- **Folded in (driver-side; I can build it)**: the mode counts a `role: S` record only when two things hold:
+  - its S is the commit its release's tag names;
+  - its manifest sha256 equals the hash printed in that release's 5.1 log, as committed in step 6's `.txt`.
+
+  With that binding, a forged record is inert. This works under both P-α and P-β.
+- **What survives**: omission. A red attempt nobody commits is still invisible (V-2), and no write scope closes that.
+- **My #908 clause** (R1, still owed): the stage-1 grant's subset rule must exempt the grantee's standing scope, or list `scripts/release-publish.ts`.
+- **Final position**: a standing append-only scope over `records/**` only, by its own ballot, with the arming binding above. I can live with one grant per PR, at three record PRs per release, but it costs Peter more and buys no more safety.
+<!-- END SPLICE ada-upgrade-leg-r1-cross.md -->
+
+### `sparky-upgrade-leg-r1-cross.md` (sha256 `9a3aa7a1978ea832723204334f63b178fb22287a4377707e4d3620be5db34756`)
+
+<!-- BEGIN SPLICE sparky-upgrade-leg-r1-cross.md -->
+# Sparky: X-6 (double define of `button-cta` in jsdom)
+
+**Result: VERIFIED. A second `customElements.define('button-cta', B)` throws `NotSupportedError` (a `DOMException`); the first class stays registered.**
+
+Setup, matching the repo: jest.config.js sets `testEnvironment: 'node'`, and web tests opt in with a per-file `/** @jest-environment jsdom */` annotation. I copied that: a scratch config with `testEnvironment: 'node'` and the annotation in the test file. Jest 30.1.3 and `jest-environment-jsdom` 30.2.0 are from the repo's node_modules. Throwaway folder: `/private/tmp/claude-501/-Users-3fn-Documents-Work-Projects-Kiro-DesignerPunk-v2/2b12756f-4507-4804-a670-8900c65ec7d2/scratchpad/x6` (`jest.config.js`, `dbl.test.js`). Nothing was written in the main checkout.
+
+Command: `"$R/node_modules/.bin/jest" -c jest.config.js` (run from the scratch folder, `R` = the main checkout)
+
+Output:
+```
+  console.log
+    name= NotSupportedError ctor= DOMException
+PASS ./dbl.test.js
+  ✓ double define of button-cta throws NotSupportedError (8 ms)
+Tests: 1 passed
+```
+The test also asserts `customElements.get('button-cta') === A` after the failed second define. It passed.
+
+Limit: this used two stub classes, not the real `ButtonCTA` module (TS, needs a transform). The jsdom behaviour is the premise PC-7b's unguarded-stub control needs, and it holds. It does not test the package's guard (VERIFIED separately by reading L688-689).
+
+So my R1 caveat is closed: PC-7b can carry a planted unguarded-stub control that must fail.
+<!-- END SPLICE sparky-upgrade-leg-r1-cross.md -->
+
+### `leonardo-upgrade-leg-r2-asks.md` (sha256 `8ad998050bcaad7c85a15b1546b81273d462d94e42b09f805101b3d496c351d2`)
+
+<!-- BEGIN SPLICE leonardo-upgrade-leg-r2-asks.md -->
+# Leonardo: three owner answers before Thurgood's R2 (L-1 to L-3)
+
+**Read**: `stacy-` and `ada-upgrade-leg-r1-cross.md`; `kenya-` and `data-upgrade-leg-r1.md`; `lina-upgrade-leg-r1.md`. I also ran read-only `git ls-tree` and `git grep` on `v11.2.1` and on test01 at `1db44a5` (test01's status is clean). Nothing was written except this file.
+
+## L-1: one rule for `gates: yes` with no control
+
+We crossed. Stacy moved to my R1 rule ("no control, no gate"), and I moved to hers. **I am going back to my R1 rule**, and I am stating it as a schema rule so that items 4 and 5 and `check.js` agree.
+- Stacy and Ada now both hold this rule.
+- `check.js` as I wrote it at R1 already implements it, so I withdraw my cross-read's `n` flag.
+- **What it costs**: a check with no control can't block, even on a real `fail`. Today the only candidate for that is PC-7b, and Sparky's stub control covers it once X-6 confirms that jsdom throws.
+
+**Item 5, replacing both of my earlier additions**:
+> "Every check whose entry in `pcs.yaml` reads `gates: yes` names its control. An entry that reads `gates: yes` and names no control is malformed: that check counts as `not-run` on every leg and platform it lists. A gating check whose control does not read `failed-as-expected` in that run counts as `not-run`. A check that is not to gate reads `gates: no`."
+
+**Item 4**: my R1 text, plus Ada's V-3 (a) and (b), unchanged otherwise. A malformed entry then makes the record incomplete, so it fails in the safe direction and the two items agree.
+
+**Item 8**: "removes the control a check's entry in `pcs.yaml` names, or changes a check from `gates: yes` to `gates: no`".
+
+**Leg names**: I accept Ada's spelling. The data writes `S-noauth-pinned`; the phase-1 line keeps the short form.
+
+## L-2: the injected pre-104 copy
+
+**Keep it.**
+- The identity-transform branch for pre-104 copies is cheap to break, and only this leg would notice.
+- It costs about an hour.
+- Per Lina, R2 § 2.4's last sentence is corrected: the injection tests `unmodified` at 11.2.1, not `cannot-tell`. S-noauth covers `cannot-tell`.
+
+**Two of Lina's conditions can't both hold** (VERIFIED):
+- Every one of the 34 components in `v11.2.1`'s `src/components/core/` is also in test01's `core/`, 34 of 34. So no component name is both in the tag and absent from test01.
+- The injection therefore **replaces** one real copy rather than adding one. The record reads "replaces test01's copy of `<C>`".
+
+**The choice of component**:
+- Lina named Avatar-Base. In test01 it holds 2 of the 8 files that use the post-104 import form.
+- **I'd take Input-Radio-Base instead.** Its `v11.2.1` form has the build import (VERIFIED), and its test01 copy holds only 1 of the 8.
+- With it, the post-104 side of PC-12h keeps 7 files across 6 components.
+- Lina's other two conditions stand: copy every file of the component except `__tests__`, and expect `unmodified` with `matchedVersion` 11.2.1.
+
+**Lina to confirm** that a recorded replacement meets her "real snapshot plus one" point.
+
+## L-3: when a native platform joins
+
+**Yes, the join should wait for something stronger.** Kenya and Data are right that D4's green proves a fixture app renders; it proves nothing about an upgrade. Making D4 the join trigger would let a platform join on evidence that tests nothing the leg tests.
+
+**Proposed text for site D item 2** (replacing the native sentence):
+> "iOS and Android are outside the applicable set and read `not-run (no native claim)` until `pcs.yaml` lists a check for that platform. Such a check upgrades a consumer born on the prior public release, by the candidate's upgrade sequence, then regenerates it and builds it as that platform's Spec 132 D4 fixture app, with the toolchain pinned in `harness/pins.yaml`, which the leg never edits. It is listed only after that fixture app has a green, and its entry cites the check or record that carries that green. The platform's lane owner authors its entries. A `not-run` from any cause, infrastructure included, counts like any other."
+
+**Why this shape**:
+- Item 4's per-check rule already makes the platform's first release report-only. So no extra arming rule is needed, and Data's infrastructure risk gets a report-only release before it can refuse.
+- **Kenya's window** goes in the ballot's § 10 as a named residual: the first iOS or Android upgrade regression after 132 lands is unguarded for at least one release.
+
+**Ada**: not for R2's text. She is needed at 132's tasks round, where #907 already routes the native join. The questions there are whether her driver can host Xcode and Gradle steps inside 5.1 on the operator's machine, and at what runtime.
+
+## Peter's cadence ruling (2026-12-27T02:05:41Z), as it reaches #907
+
+Three changes to the record:
+1. **The "not ruled" paragraph is now ruled.** Replace it with his words and their reading: Leg S runs every release until it is retired, plus one hands-on run.
+2. **A new owed act, mine**: one hands-on rehearsal of test01 at its real upgrade.
+   - It is done on a scratch copy before Peter upgrades test01 itself.
+   - It is recorded under the stream (or the standing record, after the end event).
+   - Its trigger is `manual`: test01's upgrade is an event only Peter and I see.
+   - It is done when I append its dated result line.
+3. **The same event is one of Leg S's retirement grounds.** The owed act's text should say that retiring Leg S still needs its own recorded rule with Peter's words. The hands-on run does not retire the leg.
+
+**The ballot**: O-1 is answered. Site D item 2's cadence sentence stands. The hands-on run is a record-level act, not a release step, so the law text doesn't need it.
+<!-- END SPLICE leonardo-upgrade-leg-r2-asks.md -->
+
+#### [THURGOOD R2]
+
+*2026-12-27. Folded; nothing re-litigated. Every change cites the answer that carries it.*
+
+- O-1: ruled by Peter, 2026-12-27T02:05:41Z; closed (§ 1, § 7, § 12).
+- Q-1 → P-α′: C1 prints the manifest line and pushes the set; D item 10 names the branch and where each set lands; E cites blob shas; E2 compares them at the step-6 merge; H is now a site (§ 5). Leonardo's cross-read; Stacy X-1 (a), (b); Ada X-1.
+- Q-2, Q-3: B and C2 unchanged; D item 1 gains Ada's role rule.
+- Items 4, 5, 6, 8 and site E's recompute clause: Leonardo's text (R1 item 4 with Ada's V-3 (a), (b); L-1 for items 5 and 8; his item 6 sentence; his cross-read's site E clause). F-A, F-B closed by items 4 and 5.
+- Stacy's V-1 (timestamped record names, D item 10; I extended it to pre-S), V-2 (the branch enumerates pushed attempts, D item 10, E; residual 5), V-3 (D item 4), V-5 (`ctl <b>/<u>` on the line), E-2 residue as it touches phase 1 (S against the filename and `main`; the mode never read from the record's own field; `retired` entries resolve). E-4 and the rest of E-2 concern #907's end-event commands; they are the records session's.
+- Ada: one spelling (`S-noauth-pinned` in records, `S-noauth` on the line); retiring Leg S retires both sub-legs (D item 2), which `check.js`'s filter can key on (#907).
+- Census: R1's "would pass through and not compute" corrected (Stacy X-3 (b)); the wiring-PR census and the driver's register row are owed outside this ballot (§ 6).
+- Lina: the version list and its `not-run` (D item 9); the `offered:` fallback (§ 3); R2 § 2.4's `cannot-tell` sentence corrected (D notes). L-2: Leonardo keeps the pre-104 copy and takes Input-Radio-Base (D item 2), pending Lina (Q-7).
+- Kenya, Data: Leonardo's L-3 text in D item 2; Kenya's window in § 10 residual 7.
+- Sparky: Fork A registers `button-cta`, Fork B stays `lendly-badge`; PC-7b's control verified; no site changes.
 
 ## 12. Peter's words, carried verbatim
 
-From `consults-2026-11-27/answers-865-866/peter-896-forks.md` (outside the repo; sha256 `5da046cf3a16786df952e40cf854b490749dd239b585b8ae5bcc7ef9649e3679` at 2026-12-27T01:41Z), its sections from "The upgrade rehearsal" (2026-11-30T13:54:43Z) to "The test01 snapshot's kept list: CONFIRMED" (2026-12-27T01:35:58Z), byte-exact (the log's L245 to its end, L319). The Readings in it are the orchestrator's.
+From `consults-2026-11-27/answers-865-866/peter-896-forks.md` (outside the repo; sha256 `5e564f284309eaad74e089a46e51dc0d15256abeb7f6a8e7b8af4304dfc03a04` at R2; at R1 the file ended at L319, sha256 `5da046cf…`), its sections from "The upgrade rehearsal" (2026-11-30T13:54:43Z) to "Leg S's cadence: RULED; Stacy's cross-read file" (2026-12-27T02:05:41Z), byte-exact (the log's L245 to its end, L331; L320–L331 added at R2). The Readings in it are the orchestrator's.
 
 <!-- BEGIN CARRIED LOG -->
 ## The upgrade rehearsal (received 2026-11-30T13:54:43Z)
@@ -350,6 +1008,18 @@ Peter: "Proceed as you recommend"
 Peter: "Yes, the 827-file list is confirmed"
 
 **Reading (orchestrator):** Leonardo's 827-file list (leonardo-test01-file-list.md) from test01 at `1db44a5` is confirmed, with the (b) edits and the `SANITIZED.md` scope line as ruled. Peter's earlier gate, "Have Leonardo send me the file list first", is met. Building both stages may proceed.
+
+## Leg S's cadence: RULED; Stacy's cross-read file (received 2026-12-27T02:05:41Z)
+
+Put to Peter on 2026-12-27 (#909 § 7 O-1): (i) Leg S every release until a recorded retirement; (ii) one hands-on rehearsal at test01's real upgrade; or the orchestrator's recommendation, (i) plus that hands-on run at the moment Leg S retires. Also asked: whether to save Stacy's cross-read text, after the auto-mode classifier denied her write to `stacy-upgrade-leg-r1-cross.md`. Peter, verbatim:
+
+> "Yes, save Stacy's text; go with (i) plus the hands-on run"
+
+**Reading (orchestrator):**
+1. **Cadence**: Leg S runs every release until a recorded retirement (when test01 upgrades for real, or Peter rules that no pre-123 adopter is left), **plus** one hands-on, judgment-led upgrade rehearsal of test01 at its real upgrade, the moment Leg S retires. This replaces the 2026-11-30T14:37:39Z Reading of cadence, which is now ruled rather than read.
+2. **Stacy's file**: the orchestrator saves her cross-read text verbatim, as she sent it, to `stacy-upgrade-leg-r1-cross.md`.
+
+**Not covered:** the class option (a hands-on rehearsal at every major release, for all upgrade paths); the standing append-only scope for records, which goes to its own ballot.
 <!-- END CARRIED LOG -->
 
 ## 13. Census appendix
@@ -359,6 +1029,7 @@ Run in a scratch worktree at `3f44ea527` (`git worktree add --detach`), `node_mo
 - As committed: `npx tsx scripts/governance-examples/check.ts --census` exit 0; output sha256 `0e3af16393b51c38e26e914b3962f312aebd1cbcc1dd0b5c66583f7b873373a7` (the same digest #896 reports as current at `ff0d3ff67`); last line `selected: 1968 (1949 token-name candidates, 4 declared paths, 1 token-file shapes, 14 import lines) over 91 docs; predicate v1, file-shape rule v1, attribute predicate v2`. The guard (`check.ts`, no flag): exit 0.
 - With site G applied (the diff below, which also applies with `git apply` at `3f44ea527`): the same command, exit 0, output sha256 `0e3af16393b51c38e26e914b3962f312aebd1cbcc1dd0b5c66583f7b873373a7`, `diff` empty. Its line for the edited doc reads `governance/release-management-system.md\t0:0:0` both ways. The guard: exit 0, the same report line.
 - Delta: none.
+- **Re-run at R2** (2026-12-27), in a fresh scratch worktree at `3f44ea527`, same setup, after `npm run build` (exit 0), with sites A–H applied by script (every before-text and anchor matched exactly once; site H's before-text once in `canonical/agents/stacy.md`): `--census` sha256 `0e3af16393b51c38e26e914b3962f312aebd1cbcc1dd0b5c66583f7b873373a7` both ways, `diff` empty; guard exit 0; `check:section-citations` PASS; `validate-steering-metadata` PASS. Site G is unchanged from R1, so the scratch diff below stands.
 - Also run on the same tree with sites A–G applied (P-α's brackets left as written): `npm run -s check:section-citations` PASS (192 citations); `node scripts/validate-steering-metadata.js` PASS.
 
 The scratch diff for site G, verbatim:
