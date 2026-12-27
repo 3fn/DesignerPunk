@@ -13,8 +13,8 @@
 
 ## What the path is for
 
-- **`fixtures/test01/**`**: the confirmed test01 snapshot at `1db44a5` with the (b) replacements, its `SANITIZED.md` (with the scope line Peter's 2026-12-27T01:35:17Z answer asked for) and the written `.npmrc`. The extent is **the 827 confirmed files** ("Yes, the 827-file list is confirmed", 2026-12-27T01:35:58Z) **plus the written `.npmrc` (the pin line only) and `SANITIZED.md`: 829 files**. A file outside those is a claims-pass finding.
-- **`fixtures/injected/**`**: the injected pre-104 copy, which replaces one of test01's real copies (the record says which; Leonardo's answer L-2 takes Input-Radio-Base, Lina to confirm).
+- **`fixtures/test01/**`**: the confirmed test01 snapshot at `1db44a5` with the (b) replacements, its `SANITIZED.md` (with the scope line Peter's 2026-12-27T01:35:17Z answer asked for) and the written `.npmrc`. The extent is **the 827 confirmed files** ("Yes, the 827-file list is confirmed", 2026-12-27T01:35:58Z) **plus the written `.npmrc` (the pin line only) and `SANITIZED.md`: 829 files**, and it is decided from git: the paths are listed, one per line, in `.kiro/issues/2026-12-27-upgrade-leg-test01-kept-paths.md` as it stood at the activating merge (`git show <activating merge>:<that path>`). The stage-2 PR's `git diff --name-only` under `tests/upgrade-rehearsal/fixtures/test01/` equals that list, and its body cites the list by that path. A file outside it is a claims-pass finding.
+- **`fixtures/injected/**`**: the injected pre-104 copy, which replaces one of test01's real copies (the record says which; Leonardo's answer L-2 takes Input-Radio-Base, which Lina confirmed in `lina-upgrade-leg-r2-l2.md`). **The committed injected copy is byte-equal to `git archive v11.2.1 src/components/core/Input-Radio-Base`** (all files except `__tests__`, dotfiles included), and the intake shows it (the archive's file list and their hashes against the committed ones).
 - **`pcs.yaml`**: the rows stage 2 adds (PC-12 and the S legs).
 
 **Not in the grant**:
