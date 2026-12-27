@@ -1060,7 +1060,7 @@ export interface RepoOptions {
   results: ContextResults;
 }
 
-class GitReader {
+export class GitReader {
   constructor(private readonly repo: string) {}
 
   run(args: string[]): string {
@@ -1091,6 +1091,42 @@ class GitReader {
     if (listed !== path) return null;
     return this.run(['show', `${rev}:${path}`]);
   }
+}
+
+/**
+ * The record lookup the tag rules read (design § 3): a record as the head holds it, by file name,
+ * cached per call. `base` is the merge base as read, narrowed to the two fields the lookup reads (`kind` and, when readable, `sha`; `BaseState` is assignable, and `{ kind: 'none' }` is a run with none) and
+ * `ground` the commit whose first-parent history the Trigger rules read. Hoisted out of
+ * `compareRepo` and exported for `scripts/upgrade-rehearsal/**` (no behaviour change).
+ */
+export function makeRecordLookup(
+  git: GitReader,
+  headSha: string,
+  base: { kind: 'none' } | { kind: 'unreadable' } | { kind: 'readable'; sha: string },
+  ground: string,
+): (name: string) => RecordInfo {
+  const cache = new Map<string, RecordInfo>();
+  const record = (name: string): RecordInfo => {
+    const hit = cache.get(name);
+    if (hit) return hit;
+    let info: RecordInfo;
+    const rootText = git.fileAt(headSha, `${ISSUES_DIR}/${name}`);
+    if (rootText !== null) {
+      const { line, token } = triggerOf(rootText);
+      const baseRoot = base.kind === 'readable' ? git.fileAt(base.sha, `${ISSUES_DIR}/${name}`) : null;
+      // Ruled in this diff: the record is new at the head, or its Trigger line changed. A
+      // re-rule stops a lapse (README rule 11), so such a record has not fired.
+      const ruledInDiff = base.kind === 'readable' && (baseRoot === null || triggerOf(baseRoot).line !== line);
+      const fired = token === null || ruledInDiff ? null : firedState(git, ground, `${ISSUES_DIR}/${name}`, token);
+      info = { where: 'root', text: rootText, token, fired };
+    } else {
+      const archived = git.fileAt(headSha, `${ISSUES_DIR}/archive/${name}`);
+      info = archived !== null ? { where: 'archive', text: archived, token: null, fired: null } : { where: 'missing', text: null, token: null, fired: null };
+    }
+    cache.set(name, info);
+    return info;
+  };
+  return record;
 }
 
 /**
@@ -1141,27 +1177,7 @@ export function compareRepo(o: RepoOptions): Report {
   // The tag rules' history: the merge base's first-parent line (main, the ground issues-owned.sh
   // reads), or the head's when there is no merge base.
   const ground = baseSha ?? headSha;
-  const cache = new Map<string, RecordInfo>();
-  const record = (name: string): RecordInfo => {
-    const hit = cache.get(name);
-    if (hit) return hit;
-    let info: RecordInfo;
-    const rootText = git.fileAt(headSha, `${ISSUES_DIR}/${name}`);
-    if (rootText !== null) {
-      const { line, token } = triggerOf(rootText);
-      const baseRoot = base.kind === 'readable' ? git.fileAt(base.sha, `${ISSUES_DIR}/${name}`) : null;
-      // Ruled in this diff: the record is new at the head, or its Trigger line changed. A
-      // re-rule stops a lapse (README rule 11), so such a record has not fired.
-      const ruledInDiff = base.kind === 'readable' && (baseRoot === null || triggerOf(baseRoot).line !== line);
-      const fired = token === null || ruledInDiff ? null : firedState(git, ground, `${ISSUES_DIR}/${name}`, token);
-      info = { where: 'root', text: rootText, token, fired };
-    } else {
-      const archived = git.fileAt(headSha, `${ISSUES_DIR}/archive/${name}`);
-      info = archived !== null ? { where: 'archive', text: archived, token: null, fired: null } : { where: 'missing', text: null, token: null, fired: null };
-    }
-    cache.set(name, info);
-    return info;
-  };
+  const record = makeRecordLookup(git, headSha, base, ground);
 
   const head: HeadState = {
     lists: readLists(headSha),

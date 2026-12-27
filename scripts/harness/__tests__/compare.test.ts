@@ -23,10 +23,13 @@ import {
   KotlinParseResult,
   Report,
   SwiftParseInput,
+  GitReader,
+  RecordInfo,
   compareRepo,
   formatFailure,
   formatKey,
   main,
+  makeRecordLookup,
   parseKey,
   parseList,
   parsePins,
@@ -897,5 +900,53 @@ describe('the command line and the run file\'s checks', () => {
     expect(status).toBe(1);
     expect(lines).toContain('FAIL input: checks[0] needs a non-empty string name, a boolean ok and a string detail');
     expect(lines[lines.length - 1]).toBe('harness-verdict: harness-ios-tokens FAIL (input)');
+  });
+});
+
+// ------------------------------------------------------------------------------------------
+// The record lookup export (the upgrade leg's driver imports it; no behaviour change)
+// ------------------------------------------------------------------------------------------
+
+describe('makeRecordLookup (exported from the lookup compareRepo uses)', () => {
+  const FIRES = '2026-01-07-fires-record.md';
+  const world = (): Repo =>
+    buildRepo({
+      base: { [`.kiro/issues/${FIRES}`]: record('`path:fires/**`') },
+      history: [{ 'fires/x.txt': 'x\n' }],
+    });
+
+  it('returns each state the head holds, as compareRepo reads it', () => {
+    const repo = world();
+    const g = new GitReader(repo.dir);
+    const lookup = makeRecordLookup(g, repo.head, { kind: 'none' }, repo.head);
+    const open: RecordInfo = lookup(OPEN);
+    expect(open).toEqual({ where: 'root', text: record('`path:never/**`'), token: 'path:never/**', fired: null });
+    expect(lookup(MANUAL).token).toBe('manual');
+    expect(lookup(CLOSED)).toEqual({ where: 'archive', text: record('`path:never/**`'), token: null, fired: null });
+    expect(lookup('2026-01-31-no-such-record.md')).toEqual({ where: 'missing', text: null, token: null, fired: null });
+    expect(lookup(FIRES).fired).toMatch(/^FIRED@[0-9a-f]+$/);
+  });
+
+  it('caches per call: the same object comes back for the same name', () => {
+    const repo = world();
+    const lookup = makeRecordLookup(new GitReader(repo.dir), repo.head, { kind: 'none' }, repo.head);
+    expect(lookup(OPEN)).toBe(lookup(OPEN));
+  });
+
+  it('agrees with compareRepo on a tag whose record is archived', () => {
+    const repo = buildRepo({ head: { [LIST('harness-ios-tokens')]: `# fixture list\n${K1}\t2\t${CLOSED}\n` } });
+    const lookup = makeRecordLookup(new GitReader(repo.dir), repo.head, { kind: 'none' }, repo.head);
+    expect(lookup(CLOSED).where).toBe('archive');
+    const r = run(repo, iosTokens());
+    expect(red(r).join('\n')).toMatch(/archive/i);
+  });
+
+  it('takes the narrowed base: a readable base with a sha alone re-rules a record new at the head', () => {
+    const repo = buildRepo({ head: { [`.kiro/issues/2026-01-08-new-record.md`]: record('`path:fires/**`') }, history: [{ 'fires/x.txt': 'x\n' }] });
+    const g = new GitReader(repo.dir);
+    const lookup = makeRecordLookup(g, repo.head, { kind: 'readable', sha: repo.base }, repo.base);
+    expect(lookup('2026-01-08-new-record.md')).toMatchObject({ where: 'root', token: 'path:fires/**', fired: null });
+    const noBase = makeRecordLookup(g, repo.head, { kind: 'none' }, repo.head);
+    expect(noBase('2026-01-08-new-record.md').token).toBe('path:fires/**');
   });
 });
